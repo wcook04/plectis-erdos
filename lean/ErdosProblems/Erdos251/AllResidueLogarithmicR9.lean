@@ -341,7 +341,11 @@ theorem specialCount_bound (R N : ℕ) (hR : 0 < R) :
     specialCount N ≤ R + N / R + 1 := by
   classical
   have hcard : specialCount N = (indexSlice c 0 N).card := by
-    simpa only [specialCount, Special, supportSlice, Nat.zero_add, Nat.Ico_zero_eq_range]
+    have hcount : specialCount N = ((range N).filter (fun n => n ∈ Set.range c)).card := by
+      unfold specialCount Special
+      rfl
+    rw [hcount]
+    simpa only [supportSlice, Nat.zero_add, Nat.Ico_zero_eq_range]
       using supportSlice_card c allResidueCentre_strictMono 0 N
   rw [hcard]
   have hsub : indexSlice c 0 N ⊆ range (R + N / R + 1) := by
