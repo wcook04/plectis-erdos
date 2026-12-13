@@ -15840,7 +15840,7 @@
           "path": "formalization.yaml",
           "line_start": 1,
           "line_end": 60,
-          "excerpt_sha256": "sha256:bb070333daf46e5f40547611447c25a4dcd9e3800c78e56f867b10b522594659"
+          "excerpt_sha256": "sha256:1ff63d6c9f79e308622a334cc3460c023fe201282f4db45a25c515db2ca8a837"
         },
         {
           "path": "verification/comparator.json",
@@ -15858,7 +15858,7 @@
           "path": "docs/EXTERNAL_VERIFICATION.md",
           "line_start": 4,
           "line_end": 14,
-          "excerpt_sha256": "sha256:1e1a5fa9880d3afe8abc919f056e66a33f629e4d449809358d51d4acf696f60a"
+          "excerpt_sha256": "sha256:39eb7d5f896d008d080f11b523586949f615ae2f1fcdf36b5bee5f7c8dc60a23"
         }
       ],
       "relation": "Implemented advice to classify each selected result, expose exact statements, proof provenance, novelty status, sorry count, axiom budget, and boundaries in formalization.yaml, and to provide a cheap Comparator inspection route with an altered-statement rejection fixture. The current public surface has evolved beyond the original interface count; the durable implementation is the manifest-plus-Comparator pattern and its explicit scope ceiling.",

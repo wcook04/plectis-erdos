@@ -964,10 +964,10 @@ Exact source locations:
 
 Public implementation or evidence coordinates:
 
-- [formalization.yaml](../../formalization.yaml#L1-L60) — lines `1–60`; excerpt `sha256:bb070333daf46e5f40547611447c25a4dcd9e3800c78e56f867b10b522594659`
+- [formalization.yaml](../../formalization.yaml#L1-L60) — lines `1–60`; excerpt `sha256:1ff63d6c9f79e308622a334cc3460c023fe201282f4db45a25c515db2ca8a837`
 - [verification/comparator.json](../../verification/comparator.json#L1-L40) — lines `1–40`; excerpt `sha256:8b08466c661aa5a0f1977d62d091fd0a355dd90ba5d7d74a51ca6c578639737f`
 - [verification/comparator-negative-mismatch.json](../../verification/comparator-negative-mismatch.json#L1-L13) — lines `1–13`; excerpt `sha256:43aca5f4da7f5f42baf826e53324c045e4fa11acd20ffd1743609e20b5084157`
-- [docs/EXTERNAL\_VERIFICATION.md](../../docs/EXTERNAL_VERIFICATION.md#L4-L14) — lines `4–14`; excerpt `sha256:1e1a5fa9880d3afe8abc919f056e66a33f629e4d449809358d51d4acf696f60a`
+- [docs/EXTERNAL\_VERIFICATION.md](../../docs/EXTERNAL_VERIFICATION.md#L4-L14) — lines `4–14`; excerpt `sha256:39eb7d5f896d008d080f11b523586949f615ae2f1fcdf36b5bee5f7c8dc60a23`
 
 <a id="source-correspondence-002"></a>
 

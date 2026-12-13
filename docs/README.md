@@ -15,7 +15,7 @@ also checks the separate total-variation bound. Independent human review of
 correspondence with the 1958 wording has not been recorded. The other seven
 targets remain open in this Lean corpus. JenW1N’s external Lean proof settles
 #269 with multiplicities. Comparator checks selected statements, axioms and
-kernel acceptance. It cannot assess novelty or historical correspondence. The papers report intermediate results and the
+kernel acceptance. It does not assess novelty or historical correspondence. The papers report intermediate results and the
 approaches that stopped, with enough of the record preserved for somebody
 else to inspect the argument and continue from it.
 

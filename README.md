@@ -73,7 +73,7 @@ also checks the separate total-variation bound. Independent human review of
 correspondence with the 1958 wording has not been recorded. The other seven
 targets remain open in this Lean corpus. JenW1N’s external Lean proof settles
 #269 with multiplicities. Comparator checks selected statements, axioms and
-kernel acceptance. It cannot assess novelty or historical correspondence.
+kernel acceptance. It does not assess novelty or historical correspondence.
 
 [ani's original counterexample](https://www.erdosproblems.com/forum/thread/1041#post-8861)
 is credited in the [#1041 case study](docs/case-studies/formal-conjectures-1041.md).

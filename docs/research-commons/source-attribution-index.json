@@ -126222,7 +126222,7 @@
     "public_source_credit": "Names and direct citations are retained for published literature, software and public contributions. Source identity, exact local use, and mathematical correspondence are separate."
   },
   "source_registry": "docs/research-commons/source-attributions.json",
-  "source_registry_sha256": "sha256:60e9d7c02a27f2168443f2d7347958935fb8ad4ac1bbdfcea4b3abe5c6dcb8eb",
+  "source_registry_sha256": "sha256:2ed819be94dd104ebe181c737a3416cafd40dc2c0ce3e298af6ed3b082112778",
   "sources": [
     {
       "artifact_coordinates": [
@@ -127197,11 +127197,11 @@
     {
       "artifact_coordinates": [
         {
-          "excerpt_sha256": "sha256:bb070333daf46e5f40547611447c25a4dcd9e3800c78e56f867b10b522594659",
+          "excerpt_sha256": "sha256:1ff63d6c9f79e308622a334cc3460c023fe201282f4db45a25c515db2ca8a837",
           "line_end": 60,
           "line_start": 1,
           "path": "formalization.yaml",
-          "sha256": "sha256:65706f42894b177fe15c1162873c16b1de0825cebf2eb2f180fb679f719632f1"
+          "sha256": "sha256:08e04d4871f0c319c0db8b72682f147c5c73b04d42d8f1d33176c15f1d710242"
         },
         {
           "excerpt_sha256": "sha256:8b08466c661aa5a0f1977d62d091fd0a355dd90ba5d7d74a51ca6c578639737f",
@@ -127218,16 +127218,16 @@
           "sha256": "sha256:43aca5f4da7f5f42baf826e53324c045e4fa11acd20ffd1743609e20b5084157"
         },
         {
-          "excerpt_sha256": "sha256:1e1a5fa9880d3afe8abc919f056e66a33f629e4d449809358d51d4acf696f60a",
+          "excerpt_sha256": "sha256:39eb7d5f896d008d080f11b523586949f615ae2f1fcdf36b5bee5f7c8dc60a23",
           "line_end": 14,
           "line_start": 4,
           "path": "docs/EXTERNAL_VERIFICATION.md",
-          "sha256": "sha256:7afd3451dd72ac196dd6edbd0d24e58e61890cc8dc28fb9b51c4b6cd0a068b30"
+          "sha256": "sha256:fd16640a429b2556e130e8f7671b9b58f830ecbc5b5cdb9bedeaa754c54fa39e"
         }
       ],
       "artifact_links": [
         {
-          "excerpt_sha256": "sha256:bb070333daf46e5f40547611447c25a4dcd9e3800c78e56f867b10b522594659",
+          "excerpt_sha256": "sha256:1ff63d6c9f79e308622a334cc3460c023fe201282f4db45a25c515db2ca8a837",
           "line_end": 60,
           "line_start": 1,
           "path": "formalization.yaml"
@@ -127245,7 +127245,7 @@
           "path": "verification/comparator-negative-mismatch.json"
         },
         {
-          "excerpt_sha256": "sha256:1e1a5fa9880d3afe8abc919f056e66a33f629e4d449809358d51d4acf696f60a",
+          "excerpt_sha256": "sha256:39eb7d5f896d008d080f11b523586949f615ae2f1fcdf36b5bee5f7c8dc60a23",
           "line_end": 14,
           "line_start": 4,
           "path": "docs/EXTERNAL_VERIFICATION.md"
@@ -127329,14 +127329,14 @@
           "line_end": 216,
           "line_start": 159,
           "path": "formalization.yaml",
-          "sha256": "sha256:65706f42894b177fe15c1162873c16b1de0825cebf2eb2f180fb679f719632f1"
+          "sha256": "sha256:08e04d4871f0c319c0db8b72682f147c5c73b04d42d8f1d33176c15f1d710242"
         },
         {
           "excerpt_sha256": "sha256:cb49ade0a57a20d0355d24a8ebc443b2be0b82e0f3c2bdd61f361abe2913a17b",
           "line_end": 544,
           "line_start": 534,
           "path": "docs/EXTERNAL_VERIFICATION.md",
-          "sha256": "sha256:7afd3451dd72ac196dd6edbd0d24e58e61890cc8dc28fb9b51c4b6cd0a068b30"
+          "sha256": "sha256:fd16640a429b2556e130e8f7671b9b58f830ecbc5b5cdb9bedeaa754c54fa39e"
         }
       ],
       "artifact_links": [

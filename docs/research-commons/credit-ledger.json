@@ -236,7 +236,7 @@
       "anchor": "credit-correspondence-001",
       "artifacts": [
         {
-          "excerpt_sha256": "sha256:bb070333daf46e5f40547611447c25a4dcd9e3800c78e56f867b10b522594659",
+          "excerpt_sha256": "sha256:1ff63d6c9f79e308622a334cc3460c023fe201282f4db45a25c515db2ca8a837",
           "line_end": 60,
           "line_start": 1,
           "path": "formalization.yaml"
@@ -254,7 +254,7 @@
           "path": "verification/comparator-negative-mismatch.json"
         },
         {
-          "excerpt_sha256": "sha256:1e1a5fa9880d3afe8abc919f056e66a33f629e4d449809358d51d4acf696f60a",
+          "excerpt_sha256": "sha256:39eb7d5f896d008d080f11b523586949f615ae2f1fcdf36b5bee5f7c8dc60a23",
           "line_end": 14,
           "line_start": 4,
           "path": "docs/EXTERNAL_VERIFICATION.md"
@@ -402,5 +402,5 @@
   "naming_policy": "Every entry starts with the name withheld. A name appears only after that person confirms the public name they want, and an entry stays anonymous if they ask. Private messages stay outside this repository.",
   "schema": "plectis-credit-ledger/1",
   "source_registry": "docs/research-commons/source-attributions.json",
-  "source_registry_sha256": "sha256:60e9d7c02a27f2168443f2d7347958935fb8ad4ac1bbdfcea4b3abe5c6dcb8eb"
+  "source_registry_sha256": "sha256:2ed819be94dd104ebe181c737a3416cafd40dc2c0ce3e298af6ed3b082112778"
 }

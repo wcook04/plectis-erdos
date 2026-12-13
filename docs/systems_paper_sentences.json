@@ -145,8 +145,8 @@
       "start_line": 1,
       "end_line": 36557,
       "kind": "supplied_snapshot",
-      "sha256": "60e9d7c02a27f2168443f2d7347958935fb8ad4ac1bbdfcea4b3abe5c6dcb8eb",
-      "excerpt_sha256": "60e9d7c02a27f2168443f2d7347958935fb8ad4ac1bbdfcea4b3abe5c6dcb8eb",
+      "sha256": "2ed819be94dd104ebe181c737a3416cafd40dc2c0ce3e298af6ed3b082112778",
+      "excerpt_sha256": "2ed819be94dd104ebe181c737a3416cafd40dc2c0ce3e298af6ed3b082112778",
       "custody_note": "Reviewed 10 October 2026: every attribution content field and cited excerpt digest is unchanged; only line_start/line_end coordinates moved after acknowledgement withdrawal and the consent-rule insertion. Regenerated 3 November 2026 by the corpus and attribution builders after the #257 register line edit; whole-file binding refreshed."
     },
     {
@@ -479,8 +479,8 @@
       "start_line": 1,
       "end_line": 147,
       "kind": "source",
-      "sha256": "33fbcef0d367b1df70580ba87be87fab69d00b754fcbb7d2d64f7cf51382d966",
-      "excerpt_sha256": "33fbcef0d367b1df70580ba87be87fab69d00b754fcbb7d2d64f7cf51382d966",
+      "sha256": "0ec56381eb34ba611394f5ebe55e0f5047893e4da55e9900cee398c8bd0b9254",
+      "excerpt_sha256": "0ec56381eb34ba611394f5ebe55e0f5047893e4da55e9900cee398c8bd0b9254",
       "custody_note": "Reviewed 12 October 2026 after adding the introductory #257 paper and current video links. The four reader-guide warrants still hold: paper-first reading, selected-result conditions, examples and hypothesis changes at reader-selected depth, and one-problem/cross-paper routes. Removed only repeated encouragement following the synthesis link to preserve the reader budget. No systems-paper sentence, mathematical claim, or execution evidence changed. On 21 October 2026, Codex rechecked this binding after replacing only the #257 video URL with the current public edition. The reader-guide warrants and all other source text are unchanged. Later on 21 October 2026, Codex refreshed this binding for the webcam-corrected video edition; only the #257 YouTube URL changed. The four reader-guide warrants and all prose remain unchanged. On 22 October 2026, Codex rebound the unchanged reader-guide warrants to the face-safe corrected #257 upload; only its video URL changed."
     },
     {
@@ -565,8 +565,8 @@
       "path": "docs/ARCHITECTURE.md",
       "start_line": 1,
       "end_line": 313,
-      "sha256": "f7e97fed57b4d063603a0a68c26a4507014558f67f40f58be0c1b7cd76e2b680",
-      "excerpt_sha256": "f7e97fed57b4d063603a0a68c26a4507014558f67f40f58be0c1b7cd76e2b680",
+      "sha256": "16cc6f22b6faa2843bcadaa0e30b2255f0109919fdc56ce92e83d05a8c947ea0",
+      "excerpt_sha256": "16cc6f22b6faa2843bcadaa0e30b2255f0109919fdc56ce92e83d05a8c947ea0",
       "custody": "Current public architecture guide inspected after reader-entry reorganization and addition of the Formal Conjectures source owner on 8 October 2026. Routing, authority, evidence responsibilities and validation boundaries retained; this binding covers the full guide. No new mathematical or performance claim."
     },
     {
@@ -866,7 +866,7 @@
       "path": "docs/research-commons/source-attributions.json",
       "start_line": 16125,
       "end_line": 16173,
-      "sha256": "60e9d7c02a27f2168443f2d7347958935fb8ad4ac1bbdfcea4b3abe5c6dcb8eb",
+      "sha256": "2ed819be94dd104ebe181c737a3416cafd40dc2c0ce3e298af6ed3b082112778",
       "excerpt_sha256": "8e826af82fe4e34d97e2987871af9dbcdac012c299aeca4bd95c0c6e87bf7d2c",
       "custody": "Public attribution inventory, marked bibliography_only. Used for feature attribution, not for its conflicting first-publication chronology. Direct claims are checked against the enclosed original v2 in this pass.",
       "custody_note": "Reviewed 10 October 2026: the cited excerpt is byte-identical to the starting public main; surrounding attribution coordinates changed."
@@ -951,8 +951,8 @@
       "start_line": 1,
       "end_line": 42,
       "kind": "source",
-      "sha256": "a01bd61f155a0bd22ff83478f7963a646c475e1163a9b5188a21400fa2dd469e",
-      "excerpt_sha256": "db59d600e297e529c176d8469280be045baaa79e8afad4935ee5fa7c805077c1",
+      "sha256": "8afdaac0a93ba96362b130f4d4d5145fbab04b4c81393de657651e5dca1b787e",
+      "excerpt_sha256": "ed5a125ad8e1e6847d9208fd817c6d0fdd359d00a4da34140da035ca831b6255",
       "custody_note": "13 December 2026. The opening still credits ani for the construction and records the historical review boundary. The seven remaining targets refer to local Lean coverage. JenW1N’s independent proof settles the mathematical question for #269."
     }
   ],
