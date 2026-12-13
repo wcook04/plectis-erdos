@@ -1,6 +1,6 @@
 # Complete registered-claim view
 
-Snapshot: `sha256:8cd671a884a32481d046fca22ff1ae15ef6276fe17db17ee44a0ae2e544ee229`
+Snapshot: `sha256:eb49c9a84b3a1d3d0ba013c288d8d9eb563d9fc65feb0a4c08bfdebb09b8fde0`
 
 Generated navigation over pinned owner bytes, not a new mathematical authority. Status strings are owner-reported, compilation is not replayed here, dependencies are not implications, and unbound relation text is excluded from inference.
 
