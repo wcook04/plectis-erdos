@@ -127201,7 +127201,7 @@
           "line_end": 60,
           "line_start": 1,
           "path": "formalization.yaml",
-          "sha256": "sha256:61a2f00aab6f7405cefbe7188d8d92e3c9ed8e6b4d8f96b2b9c43ce022c9d873"
+          "sha256": "sha256:65706f42894b177fe15c1162873c16b1de0825cebf2eb2f180fb679f719632f1"
         },
         {
           "excerpt_sha256": "sha256:8b08466c661aa5a0f1977d62d091fd0a355dd90ba5d7d74a51ca6c578639737f",
@@ -127222,7 +127222,7 @@
           "line_end": 14,
           "line_start": 4,
           "path": "docs/EXTERNAL_VERIFICATION.md",
-          "sha256": "sha256:62748957360969473d7b8468253c9ac859f6e87c5d5379593d049dabbda3d0ad"
+          "sha256": "sha256:7afd3451dd72ac196dd6edbd0d24e58e61890cc8dc28fb9b51c4b6cd0a068b30"
         }
       ],
       "artifact_links": [
@@ -127329,14 +127329,14 @@
           "line_end": 216,
           "line_start": 159,
           "path": "formalization.yaml",
-          "sha256": "sha256:61a2f00aab6f7405cefbe7188d8d92e3c9ed8e6b4d8f96b2b9c43ce022c9d873"
+          "sha256": "sha256:65706f42894b177fe15c1162873c16b1de0825cebf2eb2f180fb679f719632f1"
         },
         {
           "excerpt_sha256": "sha256:cb49ade0a57a20d0355d24a8ebc443b2be0b82e0f3c2bdd61f361abe2913a17b",
           "line_end": 544,
           "line_start": 534,
           "path": "docs/EXTERNAL_VERIFICATION.md",
-          "sha256": "sha256:62748957360969473d7b8468253c9ac859f6e87c5d5379593d049dabbda3d0ad"
+          "sha256": "sha256:7afd3451dd72ac196dd6edbd0d24e58e61890cc8dc28fb9b51c4b6cd0a068b30"
         }
       ],
       "artifact_links": [
