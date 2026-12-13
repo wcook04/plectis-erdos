@@ -4,7 +4,7 @@
 
 # Reading edition
 
-Edition fingerprint `3e9e8ae375655a4e`. Papers CC-BY-4.0, Will Cook, 2026. Source: <https://github.com/wcook04/plectis-erdos>. Website: <https://wcook04.github.io/practical-formal-verification/maths/>.
+Edition fingerprint `16808c104c1fb1fd`. Papers CC-BY-4.0, Will Cook, 2026. Source: <https://github.com/wcook04/plectis-erdos>. Website: <https://wcook04.github.io/practical-formal-verification/maths/>.
 
 Read the mathematics with your own AI model, or without one, and without a clone. All three files come from one builder and one set of sources, so they agree with the papers and with each other.
 
@@ -12,7 +12,7 @@ Read the mathematics with your own AI model, or without one, and without a clone
 |---|---|---:|
 | [plectis-reading-edition.md](plectis-reading-edition.md) | Start here. Introduction, research instruction, the cross-problem paper in full, the opening sections and references of each short paper, and one worked example in full. [Raw](https://raw.githubusercontent.com/wcook04/plectis-erdos/main/docs/reading-edition/plectis-reading-edition.md) | 356 KB |
 | [plectis-short-papers.md](plectis-short-papers.md) | The same front matter with the cross-problem paper and all eight short papers in full. [Raw](https://raw.githubusercontent.com/wcook04/plectis-erdos/main/docs/reading-edition/plectis-short-papers.md) | 622 KB |
-| Complete edition | All 18 papers below. Written on demand, because it repeats `docs/papers/full-text/`. | 3,368 KB |
+| Complete edition | All 18 papers below. Written on demand, because it repeats `docs/papers/full-text/`. | 3,373 KB |
 
 ```sh
 python3 scripts/build_reading_edition.py --complete plectis-complete-edition.md
@@ -40,8 +40,8 @@ Start with the [weighted #257 changed-hypothesis task](weighted-257-task.md): on
 | #257 | [Irrationality criteria for Lambert subseries](../../docs/papers/full-text/erdos-257-mersenne-support-subseries.md) | short paper | 88 KB | [raw](https://raw.githubusercontent.com/wcook04/plectis-erdos/main/docs/papers/full-text/erdos-257-mersenne-support-subseries.md) |
 | #257 | [Reciprocal Mersenne Subseries](../../docs/papers/full-text/erdos257-mersenne-reasoning-surface.md) | longer record | 605 KB | [raw](https://raw.githubusercontent.com/wcook04/plectis-erdos/main/docs/papers/full-text/erdos257-mersenne-reasoning-surface.md) |
 | #257 | [Why certain sums of 1/(2^n-1) are irrational](../../docs/papers/full-text/erdos257-expository-sums-never-fractions.md) | expository paper | 53 KB | [raw](https://raw.githubusercontent.com/wcook04/plectis-erdos/main/docs/papers/full-text/erdos257-expository-sums-never-fractions.md) |
-| #269 | [Distinct running least common multiples](../../docs/papers/full-text/erdos-269-three-prime-running-lcm.md) | short paper | 55 KB | [raw](https://raw.githubusercontent.com/wcook04/plectis-erdos/main/docs/papers/full-text/erdos-269-three-prime-running-lcm.md) |
-| #269 | [Running least common multiples: distinct values and multiplicities](../../docs/papers/full-text/erdos269-running-lcm-reasoning-surface.md) | longer record | 262 KB | [raw](https://raw.githubusercontent.com/wcook04/plectis-erdos/main/docs/papers/full-text/erdos269-running-lcm-reasoning-surface.md) |
+| #269 | [Distinct running least common multiples](../../docs/papers/full-text/erdos-269-three-prime-running-lcm.md) | short paper | 56 KB | [raw](https://raw.githubusercontent.com/wcook04/plectis-erdos/main/docs/papers/full-text/erdos-269-three-prime-running-lcm.md) |
+| #269 | [Running least common multiples: distinct values and multiplicities](../../docs/papers/full-text/erdos269-running-lcm-reasoning-surface.md) | longer record | 267 KB | [raw](https://raw.githubusercontent.com/wcook04/plectis-erdos/main/docs/papers/full-text/erdos269-running-lcm-reasoning-surface.md) |
 | #1041 | [Paths in Polynomial Lemniscates: A Degree-Seven Counterexample and Radial Connections](../../docs/papers/full-text/erdos-1041-lemniscate-newton-flow.md) | short paper | 64 KB | [raw](https://raw.githubusercontent.com/wcook04/plectis-erdos/main/docs/papers/full-text/erdos-1041-lemniscate-newton-flow.md) |
 | #1041 | [Paths in Polynomial Lemniscates: A Degree-Seven Counterexample and Radial Connections](../../docs/papers/full-text/erdos1041-lemniscate-reasoning-surface.md) | longer record | 284 KB | [raw](https://raw.githubusercontent.com/wcook04/plectis-erdos/main/docs/papers/full-text/erdos1041-lemniscate-reasoning-surface.md) |
 | #1049 | [Hankel Determinants of Geometric Moments and Rational Lambert Values](../../docs/papers/full-text/erdos-1049-rational-base-lambert.md) | short paper | 62 KB | [raw](https://raw.githubusercontent.com/wcook04/plectis-erdos/main/docs/papers/full-text/erdos-1049-rational-base-lambert.md) |

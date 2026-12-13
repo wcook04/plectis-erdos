@@ -3,15 +3,15 @@
 
 # Scope of this release
 
-Using the degree-seven polynomial constructed by the erdosproblems.com
-contributor ani, Lean proves that every preconnected strict-lemniscate set
-containing two distinct roots has one-dimensional Hausdorff measure greater
-than two. This refutes the exact Formal Conjectures path-image-length
-statement; the separate total-variation bound is also checked. The other
-seven targets remain open. Independent human review of correspondence with
-the 1958 wording has not been recorded. Comparator checks only selected exact
-statements, axioms and kernel acceptance; it does not assess novelty or
-historical correspondence.
+For #1041, Lean uses erdosproblems.com contributor ani’s degree-seven
+polynomial to prove that every preconnected strict-lemniscate set containing
+two distinct roots has one-dimensional Hausdorff measure greater than two.
+This refutes the exact Formal Conjectures path-image-length statement. Lean
+also checks the separate total-variation bound. Independent human review of
+correspondence with the 1958 wording has not been recorded. The other seven
+targets remain open in this Lean corpus. JenW1N’s external Lean proof settles
+#269 with multiplicities. Comparator checks selected statements, axioms and
+kernel acceptance. It cannot assess novelty or historical correspondence.
 
 The reported small-parameter family is not formalised. This release does not
 prove Erdős #68, #243, #249, #251, #257, #269, or #1049. Claims use only the

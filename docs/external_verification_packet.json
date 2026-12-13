@@ -2,7 +2,7 @@
   "schema": "erdos-external-verification-packet/1",
   "scope": "all_eight_public_problem_programmes",
   "purpose": "Disclose the checked frontier for each of the eight public problem programmes, and isolate a small Comparator-executable review unit with a separately declared statement and axiom budget.",
-  "boundary": "Using the degree-seven polynomial constructed by the erdosproblems.com contributor ani, Lean proves that every preconnected strict-lemniscate set containing two distinct roots has one-dimensional Hausdorff measure greater than two. This refutes the exact Formal Conjectures path-image-length statement; the separate total-variation bound is also checked. The other seven targets remain open. Independent human review of correspondence with the 1958 wording has not been recorded. Comparator checks only selected exact statements, axioms and kernel acceptance; it does not assess novelty or historical correspondence.",
+  "boundary": "For #1041, Lean uses erdosproblems.com contributor ani’s degree-seven polynomial to prove that every preconnected strict-lemniscate set containing two distinct roots has one-dimensional Hausdorff measure greater than two. This refutes the exact Formal Conjectures path-image-length statement. Lean also checks the separate total-variation bound. Independent human review of correspondence with the 1958 wording has not been recorded. The other seven targets remain open in this Lean corpus. JenW1N’s external Lean proof settles #269 with multiplicities. Comparator checks selected statements, axioms and kernel acceptance. It cannot assess novelty or historical correspondence.",
   "review_status": "self-assessed and agent-checked; no human mathematical peer review is claimed",
   "automation": {
     "posture": "Substantial language-model and agent assistance was used in formalisation, proof engineering, checking, and exposition.",
@@ -828,7 +828,7 @@
       "original_source": "ErdosProblems/Erdos269/RestrictedFloorSum.lean",
       "wrapper_declaration": "Erdos249257.ExternalVerification.no_positive_reducedCarry_of_cofinalLocalWindowEscape",
       "statement": "Under the denominator-dependent cofinal local-window residue-escape predicate, no positive reduced carry can satisfy the exact multiplier recurrence together with its short bound.",
-      "boundary": "The representative assumes b,m : ℕ → ℕ, shortBound : ℕ → ℕ → ℕ, CofinalLocalWindowEscape b m shortBound, and for each positive B coprime to 30 a positive integer-valued d with d(n+1) = (b n : ℤ) d(n) − (B : ℤ) (m n : ℤ) and Int.natAbs (d n) ≤ shortBound B n; it then gives False. The representative remains a conditional consumer for arbitrary words. For the actual three-prime word, the rationality-to-reduced-carry bridge is established separately; the source-specific cofinal escape producer is not proved. This is not a #269 endpoint or irrationality proof, and no actual-series identification, novelty, priority, significance, or external-review claim is made. It is one conditional window-carry family, distinct from the finite residue, rank-two, and weighted-phase observer families.",
+      "boundary": "The representative assumes b,m : ℕ → ℕ, shortBound : ℕ → ℕ → ℕ, CofinalLocalWindowEscape b m shortBound, and for each positive B coprime to 30 a positive integer-valued d with d(n+1) = (b n : ℤ) d(n) − (B : ℤ) (m n : ℤ) and Int.natAbs (d n) ≤ shortBound B n; it then gives False. The representative remains a conditional consumer for arbitrary words. For the actual three-prime word, the rationality-to-reduced-carry bridge is established separately; the local proof takes source-specific cofinal escape as a hypothesis. This is not a #269 endpoint or irrationality proof, and no actual-series identification, novelty, priority, significance, or external-review claim is made. It is one conditional window-carry family, distinct from the finite residue, rank-two, and weighted-phase observer families.",
       "canonical_claim_status": "comparator_interface_not_registered_as_canonical_claim",
       "local_proof_provenance": "proved_in_this_repository",
       "novelty_status": "unassessed_no_priority_claim"
@@ -1571,7 +1571,7 @@
             "ErdosProblems.Erdos269.leastPositiveResidue",
             "ErdosProblems.Erdos269.no_positive_absorbedCarry_of_cofinalLocalWindowEscape"
           ],
-          "boundary": "The representative assumes b,m : ℕ → ℕ, shortBound : ℕ → ℕ → ℕ, CofinalLocalWindowEscape b m shortBound, and for each positive B coprime to 30 a positive integer-valued d with d(n+1) = (b n : ℤ) d(n) − (B : ℤ) (m n : ℤ) and Int.natAbs (d n) ≤ shortBound B n; it then gives False. The absorbed-carry bridge additionally assumes smoothFactor ≠ 0, c n = smoothFactor * d n, and the corresponding exact absorbed recurrence, then cancels that factor to the same reduced consumer. The representative remains a conditional consumer for arbitrary words. For the actual three-prime word, the rationality-to-reduced-carry bridge is established separately; the source-specific cofinal escape producer is not proved. This is not a #269 endpoint or irrationality proof, and no actual-series identification, novelty, priority, significance, or external-review claim is made. It is one conditional window-carry family, distinct from the finite residue, rank-two, and weighted-phase observer families."
+          "boundary": "The representative assumes b,m : ℕ → ℕ, shortBound : ℕ → ℕ → ℕ, CofinalLocalWindowEscape b m shortBound, and for each positive B coprime to 30 a positive integer-valued d with d(n+1) = (b n : ℤ) d(n) − (B : ℤ) (m n : ℤ) and Int.natAbs (d n) ≤ shortBound B n; it then gives False. The absorbed-carry bridge additionally assumes smoothFactor ≠ 0, c n = smoothFactor * d n, and the corresponding exact absorbed recurrence, then cancels that factor to the same reduced consumer. The representative remains a conditional consumer for arbitrary words. For the actual three-prime word, the rationality-to-reduced-carry bridge is established separately; the local proof takes source-specific cofinal escape as a hypothesis. This is not a #269 endpoint or irrationality proof, and no actual-series identification, novelty, priority, significance, or external-review claim is made. It is one conditional window-carry family, distinct from the finite residue, rank-two, and weighted-phase observer families."
         },
         {
           "id": "weighted_phase_carry_observer",
@@ -1585,7 +1585,7 @@
             "ErdosProblems.Erdos269.residueDigit_mem_interval",
             "ErdosProblems.Erdos269.finite_realisedSpan_of_factorisation"
           ],
-          "boundary": "The recurrence supplies a finite residue coordinate but leaves an uncontrolled integral quotient coboundary; it proves neither a finite-state quotient nor a literal infinite realised span. Finite realised span requires an explicit factorisation through a finite-dimensional function-faithful observer, and scalar evaluation alone is insufficient. No irrationality conclusion follows from this observer alone. The actual rationality-to-positive-reduced-carry bridge is established separately; cofinal local-window escape remains open."
+          "boundary": "The recurrence supplies a finite residue coordinate but leaves an uncontrolled integral quotient coboundary; it proves neither a finite-state quotient nor a literal infinite realised span. Finite realised span requires an explicit factorisation through a finite-dimensional function-faithful observer, and scalar evaluation alone is insufficient. No irrationality conclusion follows from this observer alone. The actual rationality-to-positive-reduced-carry bridge is established separately. A local proof of cofinal local-window escape is still required."
         },
         {
           "id": "three_prime_finite_search",
@@ -1783,9 +1783,9 @@
   "source_owner": "docs/claims.json::external_verification_packet",
   "problem_index": {
     "owner": "docs/problem_index_source.json",
-    "owner_digest": "sha256:608a1cd1ad2401d5995d284f33355e43a52787aff05a4d28db6c42e27fc1070b",
+    "owner_digest": "sha256:b4e1a267468f7d52a852734b147a6418d48ea910f94be4c300a8a344ced8d1ad",
     "projection": "docs/problems.json",
-    "projection_digest": "sha256:131d897d99eb4de075e7e4c4269f3431005638e6028519a813944b13dcb8d904",
+    "projection_digest": "sha256:5e0bb56c0a1174793b34ca20d78c6938b3849361c30cfce191c2db5884aa1f49",
     "schema": "erdos249257-problem-index/1",
     "problem_count": 8,
     "authority_posture": "navigation_projection_not_Lean_proof_authority_and_not_a_reviewed_claim_registry",
@@ -2505,7 +2505,7 @@
         "erdos_number": 269,
         "short_title": "Three-prime running least common multiples",
         "status": "open",
-        "question": "For a finite set of at least two primes, is the sum of reciprocals of the running least common multiples of the smooth numbers irrational? This library treats the three-prime case.",
+        "question": "JenW1N proved irrationality of the running-LCM sum with multiplicities for every finite set of at least two primes. Why does Steve Fan’s two-prime factorisation fail for three primes?",
         "library_root": "ErdosProblems.lean",
         "claim_registry_status": "registered_declarations",
         "claim_registration": {
@@ -2519,7 +2519,7 @@
           ],
           "boundary": "Only the listed claim rows carry their recorded public status; other declarations are not promoted by module membership or a kernel build.",
           "programme_status": "open",
-          "programme_statement": "For every finite set P of at least two primes, the distinct-height sum D_P (each running LCM value of the P-smooth integers counted once) is irrational (res:distinct-height-all; ordinary proof checked by a second AI agent, no human review), as Erdős asserted without an argument in 1973; for |P| = 2 it follows from Hecke-Mahler transcendence, and D_{2,3,5} is Lean-checked (res:distinct-height-235; Comparator not yet run). Each single-prime sub-sum E_p of the catalogue sum is irrational (res:single-prime-subsums; same evidence class as D_P). The catalogue sum for three or more primes is unresolved in this release: for {2,3,5} the rationality-to-positive-reduced-carry bridge is checked, and the remaining endpoint is cofinal local-window escape, equivalently exclusion of the integral branch."
+          "programme_statement": "For every finite set P of at least two primes, the distinct-height sum D_P (each running LCM value of the P-smooth integers counted once) is irrational (res:distinct-height-all; ordinary proof checked by a second AI agent, no human review), as Erdős asserted without an argument in 1973; for |P| = 2 it follows from Hecke-Mahler transcendence, and D_{2,3,5} is Lean-checked (res:distinct-height-235; Comparator not yet run). Each single-prime sub-sum E_p of the catalogue sum is irrational (res:single-prime-subsums; same evidence class as D_P). JenW1N proved irrationality of the sum with multiplicities for all such P. Conjectures.io approved that separate Lean proof on 12 December 2026. It includes an extra initial 1. The open status here records the absence of a local replay. The {2,3,5} residue criterion then gives cofinal local-window escape as a consequence of the external theorem."
         },
         "directory": "lean/ErdosProblems/Erdos269",
         "modules": [
@@ -2612,8 +2612,8 @@
           "Irrationality of the distinct-height sum for {2,3,5}, which counts each running value once."
         ],
         "what_is_not_checked": [
-          "Irrationality of the repeated sum, or transcendence, in any three-prime case.",
-          "CofinalLocalWindowEscape for those actual words; it is an explicit hypothesis of the checked consumer, not a theorem.",
+          "A local replay of JenW1N’s external proof for the repeated sum, or a proof of transcendence in any three-prime case.",
+          "A local proof of CofinalLocalWindowEscape for the actual words. The checked carry argument takes it as a hypothesis.",
           "A proof that the actual three-channel word satisfies the block-null, anchor, or factorisation hypotheses of the migrated abstract consumers.",
           "The infinite limit of the jump expansion; only its finite core is checked.",
           "Any unbounded denominator exclusion. The finite certificates exclude denominators below an explicit bound and no further."
@@ -2621,7 +2621,7 @@
         "open_obligations": [
           {
             "id": "actual_local_window_residue_escape",
-            "statement": "For every positive B coprime to 30 and every starting index, produce a later actual {2,3,5} window whose least positive forcing residue exceeds the exact denominator-dependent carry bound."
+            "statement": "Formalise the {2,3,5} consequence of JenW1N’s theorem. For every positive B coprime to 30 and every starting index, produce a later window whose least positive forcing residue exceeds the denominator-dependent carry bound."
           },
           {
             "id": "nonstationary_analytic_theorem",

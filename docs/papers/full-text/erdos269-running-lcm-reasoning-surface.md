@@ -8,7 +8,7 @@
 
 </div>
 
-We study the running least common multiples of integers whose prime factors belong to a fixed finite set. For $`\{2,3,5\}`$, a five-map argument proves irrationality of the sum over distinct running LCMs. Two-prime sums reduce to a transcendental Hecke–Mahler value. For the repeated three-prime sum we give an equivalent residue criterion, whose arithmetic condition remains open. Complete ordinary arguments for general sums over distinct running LCMs and prime-power subseries are retained as remarks awaiting formalisation.
+For three primes the reciprocal of the running least common multiple factors into functions of pairs of exponents. These pairs overlap. Fixing one exponent gives a matrix of infinite rank in the other two. Even summing over that exponent gives a matrix of infinite rank. A carry in the third prime exponent explains both assertions. We also prove irrationality along each shifted prime-power sequence and, by a different argument, for the sum over distinct running least common multiples. For the full sum with repetitions, JenW1N has proved irrationality for every finite set of at least two primes. We relate that theorem to a residue criterion and explain where the two-prime proof of transcendence uses the product.
 
 <a id="long269:sec:problem"></a>
 
@@ -19,11 +19,38 @@ Let $`P`$ be a finite set of at least two primes, and let $`\mathcal S_P`$ consi
 \operatorname{L}(x)=\operatorname{lcm}\{u\in\mathcal S_P:u\le x\},\qquad
  \operatorname{H}_P(x)=\prod_{p\in P}p^{\lfloor\log_p x\rfloor}.
 ```
-Every integer in this finite set divides $`\operatorname{H}_P(x)`$, and the set contains the largest power of each prime in $`P`$ below or equal to $`x`$. Their product therefore equals the least common multiple: $`\operatorname{L}(x)=\operatorname{H}_P(x)`$. The value changes only at a positive prime power. Summing its distinct reciprocals gives
+Each integer in the defining set divides $`\operatorname{H}_P(x)`$, and the largest power of each prime in $`P`$ up to $`x`$ belongs to the set. These powers are pairwise coprime, so $`\operatorname{L}(x)=\operatorname{H}_P(x)`$. Write $`a_1<a_2<\cdots`$ for the elements of $`\mathcal S_P`$. The height changes precisely at the positive powers of primes in $`P`$. Thus the two natural sums are
 ``` math
-\mathcal D_P=1+\sum_{\substack{t=p^n\\p\in P,\ n\ge1}}\frac1{\operatorname{H}_P(t)}.
+\mathcal R_P=\sum_{n\ge1}\frac1{[a_1,\ldots,a_n]}
+             =\sum_{u\in\mathcal S_P}\frac1{\operatorname{H}_P(u)},\qquad
+ \mathcal D_P=1+\sum_{p\in P}\sum_{n\ge1}\frac1{\operatorname{H}_P(p^n)} .
 ```
-We begin with an irrationality result for three primes.
+Erdős Problem #269 asks about $`\mathcal R_P`$, with every repetition counted \[erdosgraham1980, p. 65\]\[erdos1988, p. 106\]. The numbering is Bloom’s \[erdosproblems\]. Both sums converge since $`\operatorname{H}_P(u)\ge u`$ for $`u\in\mathcal S_P`$ and $`\sum_{u\in\mathcal S_P}1/u=\prod_{p\in P}(1-1/p)^{-1}`$.
+
+<a id="what-changes-at-a-third-prime"></a>
+
+#### What changes at a third prime?
+
+For two primes Fan \[fan2026comment\] factored the summand at $`p^iq^j`$ into its values at $`p^i`$ and $`q^j`$. Take instead $`P=\{2,3,5\}`$. Already at $`6`$ there are two ways to see the effect of $`5`$:
+``` math
+\operatorname{H}_P(5)=\operatorname{H}_P(6)=60,\qquad
+ \operatorname{H}_P(2)\operatorname{H}_P(3)=2\cdot6=12 .
+```
+Thus $`5`$ and $`6`$ together contribute $`2/60`$ to $`\mathcal R_P`$ and $`1/60`$ to $`\mathcal D_P`$. The product on the right misses a factor of $`5`$. Although $`5`$ divides neither input, the cutoff $`2\cdot3`$ has passed $`5`$.
+
+There is still an exact product. Put $`\operatorname{K}(i,j,k)=1/\operatorname{H}_P(p^iq^jr^k)`$ for $`P=\{p,q,r\}`$. Then
+``` math
+\operatorname{K}(i,j,k)=
+ \frac{\operatorname{K}(i,j,0)\operatorname{K}(i,0,k)\operatorname{K}(0,j,k)}
+      {\operatorname{K}(i,0,0)\operatorname{K}(0,j,0)\operatorname{K}(0,0,k)} .
+```
+All six factors use the same three primes. Each exponent now occurs in two numerator factors, so the three sums cannot be taken independently as in Section [4](#long269%3Asec%3Atwo-prime). Could a finite sum of products do better? Section [7](#long269%3Asec%3Arank) answers this question, including the case in which one exponent has already been summed out.
+
+<a id="what-is-known-about-the-values"></a>
+
+#### What is known about the values?
+
+JenW1N’s Lean proof \[jenw1n269\], approved by Conjectures.io on 12 December 2026, proves irrationality of $`\mathcal R_P`$ for every finite $`P`$ with $`|P|\ge2`$. Section [13.1](#long269%3Along%3Ahistory) identifies the series in that proof. The distinction between $`\mathcal R_P`$ and $`\mathcal D_P`$ matters here. Neither irrationality follows merely by deleting or restoring repeated terms.
 
 <div id="long269:res:distinct-height-235" class="theorem">
 <p class="evidence-marks"><a href="https://github.com/wcook04/plectis-erdos/blob/436f55ebdafa67e4af0fff79f621c13f2ded12bf/lean/ErdosProblems/Erdos269/DistinctHeightIrrationality.lean#L689">Lean</a></p>
@@ -36,17 +63,10 @@ The proof in Section [2](#long269%3Asec%3Adistinct-235) gives the primes three 
 
 Erdős asserted the general conclusion for every finite $`P`$ with $`|P|\ge2`$ in his letter of 1 January 1973, without printing a proof \[erdos1974letter, p. 335\]. The theorem above is a special case of that assertion. The general argument in Section [5.1](#long269%3Asec%3Adistinct-all) compares nearby tails and finds an isolated interchange of jumps on a torus. We retain it as an ordinary argument awaiting formalisation, with its intermediate claims stated as remarks. The specialised five-map proof is independent of that argument.
 
-The question in Erdős Problem #269 retains multiplicities. If $`a_1<a_2<\cdots`$ enumerates $`\mathcal S_P`$, it asks about
-``` math
-\mathcal R_P=\sum_{n\ge1}\frac1{[a_1,\ldots,a_n]}
-             =\sum_{u\in\mathcal S_P}\frac1{\operatorname{L}(u)}
-```
-\[erdosgraham1980, p. 65\]\[erdos1988, p. 106\]; the numbering is Bloom’s \[erdosproblems\]. For $`P=\{2,3,5\}`$, the integers $`5`$ and $`6`$ both have running LCM $`60`$. They contribute $`2/60`$ to $`\mathcal R_P`$ and $`1/60`$ to $`\mathcal D_P`$. Thus Theorem [1](#long269%3Ares%3Adistinct-height-235) concerns the sum over distinct values, whereas the problem concerns the sum with multiplicity. The arguments in this paper leave $`\mathcal R_P`$ unresolved when $`P`$ is finite and $`|P|\ge3`$.
-
-For two primes the conclusion is stronger.
+For two primes the product gives a stronger conclusion for both sums.
 
 <div id="long269:res:lead-two-prime" class="theorem">
-<p class="evidence-marks"><a href="https://github.com/wcook04/plectis-erdos/blob/b4d9b60327e3c4d4cc50acb37e62268788cd77e0/evidence/erdos269-running-lcm-reasoning-surface.md#long269-res-lead-two-prime">Lean†</a></p>
+<p class="evidence-marks"><a href="https://github.com/wcook04/plectis-erdos/blob/462b2df00db7472239f15514c43533f2fa417a59/evidence/erdos269-running-lcm-reasoning-surface.md#long269-res-lead-two-prime">Lean†</a></p>
 
 **Theorem 2** (two-prime transcendence). *Let $`p`$ and $`q`$ be distinct primes. Then $`\mathcal R_{\{p,q\}}`$ and $`\mathcal D_{\{p,q\}}`$ are transcendental.*
 
@@ -58,13 +78,9 @@ Fan’s post of 26 June 2026 gave the finite-prime running-LCM identity, the fac
 
 Retaining multiplicities preserves the bases but changes the numerators. The repeated tails satisfy $`X_{a+1}=b_aX_a-m_a`$, with $`b_a\in\{2,6,10,30\}`$, while both $`m_a`$ and $`X_a`$ grow quadratically. The preceding finite-tail repetition argument no longer applies. Rationality would still make every sufficiently late $`BX_a`$ integral, where $`B`$ is the denominator part coprime to $`30`$. A finite segment excludes such an integer tail when its least positive residue exceeds the quadratic bound. Irrationality is equivalent to finding these segments for every $`B`$ beyond every prescribed onset. The finite computations do not establish either unbounded quantifier.
 
-The five-map proof comes first. Sections [3](#long269%3Asec%3Alcm) and [4](#long269%3Asec%3Atwo-prime) then supply the running LCM geometry and two-prime formulae. For general distinct sums, Section [5.1](#long269%3Asec%3Adistinct-all) uses comparison of two tails rather than recovery from one; the finite-state, subseries and linear-flow extensions follow as ordinary arguments pending formalisation. Section [7](#long269%3Asec%3Arank) separates exact kernel rank from approximation. For the repeated target, Sections [8](#long269%3Asec%3Ablocks)–[10](#long269%3Asec%3Aescape) derive the coefficients, bounds and residue criterion; the remaining sections distinguish finite certificates from missing arithmetic inputs. Section [\[long269:sec:proof-sources\]](#long269%3Asec%3Aproof-sources) records formal coverage. The [short paper](../../../paper/269/erdos-269-three-prime-running-lcm.pdf#nameddest=r4-five-map-theorem) concentrates on the five-map theorem and the [repeated-tail criterion](../../../paper/269/erdos-269-three-prime-running-lcm.pdf#nameddest=r4-repeated-criterion).
+For the distinct values, Section [5.1](#long269%3Asec%3Adistinct-all) compares two tails. Section [8](#long269%3Asec%3Ablocks) returns to the multiplicities. The equivalence in Section [10](#long269%3Asec%3Aescape) turns the external irrationality theorem into a statement about finite segments, without giving an effective search bound. Section [\[long269:sec:proof-sources\]](#long269%3Asec%3Aproof-sources) records the scope of the formal proofs. The [short paper](../../../paper/269/erdos-269-three-prime-running-lcm.pdf#nameddest=r4-five-map-theorem) gives the five-map argument and the [residue criterion](../../../paper/269/erdos-269-three-prime-running-lcm.pdf#nameddest=r4-repeated-criterion).
 
-We use $`\mathbb{N}=\{0,1,2,\ldots\}`$ for exponents and braces for fractional parts. In the finite-geometry section and in the kernel calculation, $`P=\{p,q,r\}`$ consists of three pairwise distinct primes, $`\operatorname{H}=\operatorname{H}_P`$, and
-``` math
-\operatorname{K}(i,j,k)=\operatorname{H}(p^iq^jr^k)^{-1}.
-```
-The other sections specify their prime sets separately. For $`\{2,3,5\}`$, $`\mathcal S_P`$ consists of the usual $`5`$-smooth integers. This fixed support differs from a varying smoothness bound in $`\Psi(x,y)`$ \[hildebrand1986\]. Tijdeman and Meijer \[tijdemanmeijer1974, Sections 1–4\] and the two-prime study of Languasco, Luca, Moree and Togbé \[languasco2025\] give the relevant lattice-counting context; the estimates below use no smooth-number density asymptotic or gap theorem. Kovač and Tao \[kovactao2024\] study other unit-fraction series by elementary methods, without providing an input to these proofs.
+We use $`\mathbb{N}=\{0,1,2,\ldots\}`$ for exponents and braces for fractional parts. In three-prime calculations we abbreviate $`\operatorname{H}_P`$ to $`\operatorname{H}`$. For $`\{2,3,5\}`$, $`\mathcal S_P`$ consists of the usual $`5`$-smooth integers. This fixed support differs from a varying smoothness bound in $`\Psi(x,y)`$ \[hildebrand1986\]. Tijdeman and Meijer \[tijdemanmeijer1974, Sections 1–4\] and the two-prime study of Languasco, Luca, Moree and Togbé \[languasco2025\] give the relevant lattice-counting context; the estimates below use no smooth-number density asymptotic or gap theorem. Kovač and Tao \[kovactao2024\] study other unit-fraction series by elementary methods, without providing an input to these proofs.
 
 **Keywords.** irrationality; transcendence; least common multiple; smooth numbers; Cantor series; separated rank. **MSC 2020.** 11J72 (primary); 11A05, 11N25, 68V20 (secondary).
 
@@ -193,7 +209,7 @@ We first describe which smooth integers contribute the same running value. The L
 The smooth numbers up to $`x`$ are indexed by the exponent triples $`(i,j,k)`$ with $`i\le\lfloor\log_p x\rfloor`$, $`j\le\lfloor\log_q x\rfloor`$, $`k\le\lfloor\log_r x\rfloor`$ and $`p^{i}q^{j}r^{k}\le x`$. The coordinate bounds alone need not describe the prefix: each prime-power factor may be at most $`x`$ while their product exceeds $`x`$. For instance, at $`x=6`$ the factors $`4`$, $`3`$ and $`5`$ satisfy their coordinate bounds, but the corresponding smooth number is $`60`$.
 
 <div id="long269:res:lcm" class="theorem">
-<p class="evidence-marks"><a href="https://github.com/wcook04/plectis-erdos/blob/436f55ebdafa67e4af0fff79f621c13f2ded12bf/lean/ErdosProblems/Erdos269/PaperCompleteR20/RealCutoffs.lean#L49">Lean</a> · <a href="https://github.com/wcook04/plectis-erdos/blob/b4d9b60327e3c4d4cc50acb37e62268788cd77e0/evidence/erdos269-running-lcm-reasoning-surface.md#long269-res-lcm-comparator">Comparator</a></p>
+<p class="evidence-marks"><a href="https://github.com/wcook04/plectis-erdos/blob/436f55ebdafa67e4af0fff79f621c13f2ded12bf/lean/ErdosProblems/Erdos269/PaperCompleteR20/RealCutoffs.lean#L49">Lean</a> · <a href="https://github.com/wcook04/plectis-erdos/blob/462b2df00db7472239f15514c43533f2fa417a59/evidence/erdos269-running-lcm-reasoning-surface.md#long269-res-lcm-comparator">Comparator</a></p>
 
 **Theorem 3** (the running least common multiple). *Let $`p,q,r`$ be pairwise distinct primes and $`x\ge1`$. Then $`\operatorname{L}(x)=\operatorname{H}(x)`$.*
 
@@ -217,7 +233,7 @@ So $`\operatorname{L}(6)=4\cdot3\cdot5=60`$, which exceeds $`6`$: the running va
 Say that $`x`$ and $`y`$ lie in the same *logarithmic cell* when $`\lfloor\log_b x\rfloor=\lfloor\log_b y\rfloor`$ for each of $`b=p,q,r`$. By Theorem [3](#long269%3Ares%3Alcm) the running value depends on $`x`$ only through the three integer logarithms, so it is constant on cells and moves only where one logarithm moves.
 
 <div id="long269:res:cell" class="proposition">
-<p class="evidence-marks"><a href="https://github.com/wcook04/plectis-erdos/blob/b4d9b60327e3c4d4cc50acb37e62268788cd77e0/evidence/erdos269-running-lcm-reasoning-surface.md#long269-res-cell">Lean</a> · <a href="https://github.com/wcook04/plectis-erdos/blob/b4d9b60327e3c4d4cc50acb37e62268788cd77e0/evidence/erdos269-running-lcm-reasoning-surface.md#long269-res-cell-comparator">Comparator</a></p>
+<p class="evidence-marks"><a href="https://github.com/wcook04/plectis-erdos/blob/462b2df00db7472239f15514c43533f2fa417a59/evidence/erdos269-running-lcm-reasoning-surface.md#long269-res-cell">Lean</a> · <a href="https://github.com/wcook04/plectis-erdos/blob/462b2df00db7472239f15514c43533f2fa417a59/evidence/erdos269-running-lcm-reasoning-surface.md#long269-res-cell-comparator">Comparator</a></p>
 
 **Proposition 4** (constancy and jump ratios). *If $`x,y\ge1`$ lie in the same logarithmic cell then $`\operatorname{L}(x)=\operatorname{L}(y)`$, and the same holds for the kernel at two smooth points of one cell. If $`\lfloor\log_p y\rfloor=\lfloor\log_p x\rfloor+1`$ while the other two logarithms agree, then $`\operatorname{L}(y)=p\,\operatorname{L}(x)`$, and similarly with $`q`$ or $`r`$ in place of $`p`$.*
 
@@ -232,7 +248,7 @@ Say that $`x`$ and $`y`$ lie in the same *logarithmic cell* when $`\lfloor\log_b
 <span id="long269:res:jump" label="long269:res:jump"></span>
 
 <div id="long269:res:count" class="proposition">
-<p class="evidence-marks"><a href="https://github.com/wcook04/plectis-erdos/blob/436f55ebdafa67e4af0fff79f621c13f2ded12bf/lean/ErdosProblems/Erdos269/PaperR7BasicAssembly.lean#L69">Lean</a> · <a href="https://github.com/wcook04/plectis-erdos/blob/b4d9b60327e3c4d4cc50acb37e62268788cd77e0/evidence/erdos269-running-lcm-reasoning-surface.md#long269-res-count-comparator">Comparator</a></p>
+<p class="evidence-marks"><a href="https://github.com/wcook04/plectis-erdos/blob/436f55ebdafa67e4af0fff79f621c13f2ded12bf/lean/ErdosProblems/Erdos269/PaperR7BasicAssembly.lean#L69">Lean</a> · <a href="https://github.com/wcook04/plectis-erdos/blob/462b2df00db7472239f15514c43533f2fa417a59/evidence/erdos269-running-lcm-reasoning-surface.md#long269-res-count-comparator">Comparator</a></p>
 
 **Proposition 5** (jump count). *Let $`n\ge0`$. The set of the first $`n`$ positive powers of $`p`$, of $`q`$ and of $`r`$ has exactly $`3n`$ elements, and adjoining the common origin $`1`$ gives exactly $`3n+1`$.*
 
@@ -247,7 +263,7 @@ Say that $`x`$ and $`y`$ lie in the same *logarithmic cell* when $`\lfloor\log_b
 The later tail estimates use two elementary counting facts. Write $`\mathcal B(h_p,h_q,h_r)`$ for the exponent triples with $`i\le h_p`$, $`j\le h_q`$ and $`k\le h_r`$, and $`F(H)`$ for the points of this box whose running LCM equals $`H`$.
 
 <div id="long269:res:fibre" class="proposition">
-<p class="evidence-marks"><a href="https://github.com/wcook04/plectis-erdos/blob/436f55ebdafa67e4af0fff79f621c13f2ded12bf/lean/ErdosProblems/Erdos269/ThreePrimeRunningLcm.lean#L407">Lean</a> · <a href="https://github.com/wcook04/plectis-erdos/blob/b4d9b60327e3c4d4cc50acb37e62268788cd77e0/evidence/erdos269-running-lcm-reasoning-surface.md#long269-res-fibre-comparator">Comparator</a></p>
+<p class="evidence-marks"><a href="https://github.com/wcook04/plectis-erdos/blob/436f55ebdafa67e4af0fff79f621c13f2ded12bf/lean/ErdosProblems/Erdos269/ThreePrimeRunningLcm.lean#L407">Lean</a> · <a href="https://github.com/wcook04/plectis-erdos/blob/462b2df00db7472239f15514c43533f2fa417a59/evidence/erdos269-running-lcm-reasoning-surface.md#long269-res-fibre-comparator">Comparator</a></p>
 
 **Proposition 6** (grouping equal running LCMs). *For every box $`\mathcal B`$,*
 ``` math
@@ -266,7 +282,7 @@ The later tail estimates use two elementary counting facts. Write $`\mathcal B(h
 Now fix an interval $`[\lambda,\eta)`$ with $`0\le\lambda<\eta`$ and write $`\mathcal S`$ for the exponent triples of $`\mathcal B(h_p,h_q,h_r)`$ whose value $`p^iq^jr^k`$ lies in it. In the next lemma, the exponents $`a,a'`$ are nonnegative integers, and $`w\ge0`$ is the product of the fixed factors.
 
 <div id="long269:res:short" class="lemma">
-<p class="evidence-marks"><a href="https://github.com/wcook04/plectis-erdos/blob/436f55ebdafa67e4af0fff79f621c13f2ded12bf/lean/ErdosProblems/Erdos269/PaperCompleteR20/RealBaseShortInterval.lean#L10">Lean</a> · <a href="https://github.com/wcook04/plectis-erdos/blob/b4d9b60327e3c4d4cc50acb37e62268788cd77e0/evidence/erdos269-running-lcm-reasoning-surface.md#long269-res-short-comparator">Comparator</a></p>
+<p class="evidence-marks"><a href="https://github.com/wcook04/plectis-erdos/blob/436f55ebdafa67e4af0fff79f621c13f2ded12bf/lean/ErdosProblems/Erdos269/PaperCompleteR20/RealBaseShortInterval.lean#L10">Lean</a> · <a href="https://github.com/wcook04/plectis-erdos/blob/462b2df00db7472239f15514c43533f2fa417a59/evidence/erdos269-running-lcm-reasoning-surface.md#long269-res-short-comparator">Comparator</a></p>
 
 **Lemma 7** (uniqueness in a short interval). *Let $`b\ge1`$ and $`\eta\le b\,\lambda`$. If $`b^{a}w`$ and $`b^{a'}w`$ both lie in $`[\lambda,\eta)`$ then $`a=a'`$.*
 
@@ -281,7 +297,7 @@ Now fix an interval $`[\lambda,\eta)`$ with $`0\le\lambda<\eta`$ and write $`\ma
 The short-interval condition says that multiplying by the omitted base moves a point beyond the interval. It holds for $`[L,2L)`$ when that base is at least two. A wider interval need not have this property: $`1`$ and $`2`$ both lie in $`[1,3)`$ and have the same odd part. Thus the ratio bound, not just finiteness of the interval, permits the injective projection.
 
 <div id="long269:res:drop" class="proposition">
-<p class="evidence-marks"><a href="https://github.com/wcook04/plectis-erdos/blob/436f55ebdafa67e4af0fff79f621c13f2ded12bf/lean/ErdosProblems/Erdos269/PaperCompleteR20/RealCutoffs.lean#L285">Lean</a> · <a href="https://github.com/wcook04/plectis-erdos/blob/b4d9b60327e3c4d4cc50acb37e62268788cd77e0/evidence/erdos269-running-lcm-reasoning-surface.md#long269-res-drop-comparator">Comparator</a></p>
+<p class="evidence-marks"><a href="https://github.com/wcook04/plectis-erdos/blob/436f55ebdafa67e4af0fff79f621c13f2ded12bf/lean/ErdosProblems/Erdos269/PaperCompleteR20/RealCutoffs.lean#L285">Lean</a> · <a href="https://github.com/wcook04/plectis-erdos/blob/462b2df00db7472239f15514c43533f2fa417a59/evidence/erdos269-running-lcm-reasoning-surface.md#long269-res-drop-comparator">Comparator</a></p>
 
 **Proposition 8** (counting a block by two coordinates). *<span id="long269:res:shell" label="long269:res:shell"></span> If $`\eta\le r\,\lambda`$ then $`\#\mathcal S\le(h_p+1)(h_q+1)`$, and if $`\eta\le p\,\lambda`$ then $`\#\mathcal S\le(h_q+1)(h_r+1)`$. If moreover $`\eta\le r\,\lambda`$ and $`h_p\le h_q\le h_r`$ with $`h_p+h_q+h_r=j`$, then $`9\,\#\mathcal S\le(j+3)^{2}`$.*
 
@@ -308,24 +324,27 @@ Let $`P=\{p,q\}`$ with $`p<q`$, and put $`L_{p,q}(t)=p^{\lfloor\log_p t\rfloor}q
  \qquad
  \mathcal R_{\{p,q\}}=\sum_{i,j\ge0}\frac1{L_{p,q}(p^iq^j)}.
 ```
-We first express the contribution from powers of $`q`$ in terms of that from powers of $`p`$. The repeated kernel then factors, and this relation puts both factors in a single transcendental parameter. This is the factorisation and Hecke–Mahler reduction credited to Fan in the introduction.
+Two facts enter Fan’s argument \[fan2026comment\]. One survives for any finite set of primes. To see it, put $`E_s=\sum_{n\ge0}1/\operatorname{H}_P(s^n)`$ for $`s\in P`$. When the running LCM jumps from $`Q`$ to $`sQ`$, its reciprocal drops by $`(s-1)/(sQ)`$. Summing these drops from the initial value $`1`$ down to zero gives
+
+<a id="long269:eq:drop"></a>
+
+``` math
+\begin{equation}
+\label{long269:eq:drop}
+ \sum_{s\in P}(s-1)(E_s-1)=1,\qquad
+ \mathcal D_P=1+\sum_{s\in P}(E_s-1).
+\end{equation}
+```
+The subtraction removes the initial $`1`$ in each $`E_s`$. The product formula for $`\mathcal R_P`$ takes a different form once a third prime is present.
 
 <div class="proof">
 
-*Proof of Theorem [2](#long269%3Ares%3Alead-two-prime).* Set
+*Proof of Theorem [2](#long269%3Ares%3Alead-two-prime).* Set $`\theta=\log p/\log q`$, $`x=1/p`$, $`y=1/q`$ and $`m_n=\lfloor n\theta\rfloor`$. We have $`0<\theta<1`$ and $`\theta`$ is irrational since $`p`$ and $`q`$ have no common positive power. Now
 ``` math
-\theta=\frac{\log p}{\log q},\qquad x=\frac1p,\qquad y=\frac1q,\qquad
- m_n=\lfloor n\theta\rfloor,\qquad \delta_n=m_{n+1}-m_n .
+A=E_p=\sum_{n\ge0}x^ny^{m_n},\qquad
+ B_\ast=E_q-1=\frac{1-(p-1)(A-1)}{q-1}.
 ```
-Here $`0<\theta<1`$, and $`\theta`$ is irrational, since a rational value would give $`p^{b}=q^{a}`$ for positive integers $`a,b`$. Consequently $`\delta_n\in\{0,1\}`$. Put
-``` math
-A=\sum_{n\ge0}x^ny^{m_n},
- \qquad
- B_\ast=\sum_{n\ge0}\delta_nx^ny^{m_n+1} .
-```
-The initial value and the positive powers of $`p`$ contribute $`A`$, since $`L_{p,q}(p^n)=p^nq^{m_n}`$. A power of $`q`$ lies strictly between $`p^n`$ and $`p^{n+1}`$ exactly when $`\delta_n=1`$, it is then $`q^{m_n+1}`$, and its post-jump reciprocal is $`x^ny^{m_n+1}`$; so the positive powers of $`q`$ contribute $`B_\ast`$ and $`\mathcal D_{\{p,q\}}=A+B_\ast`$. All these series converge absolutely.
-
-Since $`y^{m_{n+1}}-y^{m_n}=\delta_ny^{m_n}(y-1)`$, an index shift gives $`A-1-xA=x(y-1)B_\ast/y`$, so $`B_\ast=\bigl((p-1)A-p\bigr)/(1-q)`$ and
+The second equality for $`B_\ast`$ follows from the drop identity. Hence $`\mathcal D_{\{p,q\}}=A+B_\ast`$, or
 
 <a id="long269:eq:two-prime-affine"></a>
 
@@ -335,11 +354,13 @@ Since $`y^{m_{n+1}}-y^{m_n}=\delta_ny^{m_n}(y-1)`$, an index shift gives $`A-1-x
  \mathcal D_{\{p,q\}}=\frac{(q-p)A+p}{q-1} .
 \end{equation}
 ```
-At a smooth point, $`\log_p(p^iq^j)=i+j/\theta`$ and $`\log_q(p^iq^j)=j+i\theta`$, so $`L_{p,q}(p^iq^j)=p^{\,i+\lfloor j/\theta\rfloor}q^{\,j+m_i}`$ and absolute convergence permits the factorisation
+The exponent of $`p`$ in $`L_{p,q}(p^iq^j)`$ is $`i+\lfloor j/\theta\rfloor`$, and that of $`q`$ is $`j+m_i`$. Therefore
 ``` math
-\mathcal R_{\{p,q\}}=A\sum_{j\ge0}y^jx^{\lfloor j/\theta\rfloor}.
+L_{p,q}(p^iq^j)=
+ \underbrace{p^i q^{m_i}}_{L_{p,q}(p^i)}
+ \underbrace{p^{\lfloor j/\theta\rfloor} q^j}_{L_{p,q}(q^j)} .
 ```
-For $`j\ge1`$, the index $`n=\lfloor j/\theta\rfloor`$ is precisely the one for which $`p^n<q^j<p^{n+1}`$; the inequalities are strict because distinct primes have no common positive power. This interval contains at most one power of $`q`$, since $`p<q`$. Thus $`\delta_n=1`$ and $`j=m_n+1`$. Conversely, every $`n`$ with $`\delta_n=1`$ contains that unique power of $`q`$. The second factor is therefore $`1+B_\ast`$, giving
+On summing the reciprocals we obtain $`\mathcal R_{\{p,q\}}=E_pE_q=A(1+B_\ast)`$, or
 
 <a id="long269:eq:two-prime-quadratic"></a>
 
@@ -351,7 +372,7 @@ For $`j\ge1`$, the index $`n=\lfloor j/\theta\rfloor`$ is precisely the one for 
 \end{equation}
 ```
 
-It remains to prove that $`A`$ is transcendental. For the Hecke–Mahler series
+We next prove that $`A`$ is transcendental. For the Hecke–Mahler series
 ``` math
 F_\theta(x,y)=\sum_{n\ge1}\sum_{k=1}^{\lfloor n\theta\rfloor}x^ny^k
 ```
@@ -375,7 +396,9 @@ So $`F_\theta(x,y)`$ is transcendental, and [\[long269:eq:hecke-mahler-boundary\
 
 <span id="long269:res:two-prime-transcendence" label="long269:res:two-prime-transcendence"></span><span id="long269:res:two-prime-repeated-transcendence" label="long269:res:two-prime-repeated-transcendence"></span> A product of two transcendental numbers need not be transcendental. What proves the repeated sum transcendental is its nonconstant quadratic expression in the single value $`A`$, not the factorisation by itself. The value theorem adds no unverified hypothesis in this two-prime case: distinct primes give an irrational slope and the displayed reciprocal arguments satisfy its size conditions. Primality is stronger than the calculation needs. For coprime integers $`1<p<q`$, enumerate the monoid $`\{p^iq^j:i,j\ge0\}`$, not all integers supported on the prime factors of $`pq`$. Unique exponent pairs, the running-LCM product and the irrationality of $`\log p/\log q`$ still hold, so both identities and transcendence conclusions remain valid. For example, this applies to generators $`4,9`$. By contrast, the monoid generated by $`4,8`$ has running LCM $`8`$ at the cutoff $`8`$, not $`4^{\lfloor\log_4 8\rfloor}8^{\lfloor\log_8 8\rfloor}=32`$; its slope is rational as well. The coprime extension was already noted in the forum discussion (Section [13.1](#long269%3Along%3Ahistory)).
 
-A third prime introduces an additional floor term that cannot be separated in this way; Section [7](#long269%3Asec%3Arank) makes that obstruction precise. For the sums over distinct running LCMs, the next section proves irrationality for every finite set of primes by an elementary argument that uses no value theorem.
+The same quadratic has a second use. If $`\mathcal R_{\{p,q\}}`$ were rational, clearing denominators in [\[long269:eq:two-prime-quadratic\]](#long269%3Aeq%3Atwo-prime-quadratic) would give a nonzero integral polynomial of degree two vanishing at $`A`$. The two-prime part of JenW1N’s proof \[jenw1n269\] uses the polynomial identity formalised here and rules out such a quadratic directly by rational approximation. That suffices for irrationality. The value theorem above gives transcendence.
+
+For three primes, [\[long269:eq:drop\]](#long269%3Aeq%3Adrop) gives, for instance, $`(E_2-1)+2(E_3-1)+4(E_5-1)=1`$ on $`\{2,3,5\}`$. Thus even irrational prime-power sums admit exact cancellation. Section [7](#long269%3Asec%3Arank) explains why the product step also changes.
 
 <a id="long269:sec:distinct"></a>
 
@@ -731,9 +754,9 @@ We compare the two normalisations before considering the sums over pure prime po
 Y_{a+1}=b_aY_a-\mu_{\tau_a},\qquad
  X_{a+1}=b_aX_a-m_a.
 ```
-The first identity is Remark [14](#long269%3Ares%3Adistinct-height-blocks)(ii); the second is Theorem [29](#long269%3Ares%3Aactual-orbit), with the notation of Section [8](#long269%3Asec%3Ablocks). The five types give only the coefficients $`1,3,9,13`$, whereas the weighted block counts satisfy $`m_a=\Theta((a+1)^2)`$ by Lemma [30](#long269%3Ares%3Aliteral-triangle). Consequently $`X_a>m_a/30`$ is unbounded. Under rationality the integral values $`BX_a`$ need not repeat, and the maps $`y\mapsto(m_a+y)/b_a`$ form an infinite family depending on $`a`$. Even equality of two tails would not identify their later coefficients. The residue criterion in Section [10](#long269%3Asec%3Aescape) compares an endpoint residue with a quadratic bound instead. The example after Proposition [51](#long269%3Along%3Awindowconsumer) shows the limit of an argument using just bases and growth: the same bases admit quadratic numerators $`\widehat m_a`$ with $`\sum_a\widehat m_a/P_{a+1}=9`$.
+The first identity is Remark [14](#long269%3Ares%3Adistinct-height-blocks)(ii); the second is Theorem [32](#long269%3Ares%3Aactual-orbit), with the notation of Section [8](#long269%3Asec%3Ablocks). The five types give only the coefficients $`1,3,9,13`$, whereas the weighted block counts satisfy $`m_a=\Theta((a+1)^2)`$ by Lemma [33](#long269%3Ares%3Aliteral-triangle). Consequently $`X_a>m_a/30`$ is unbounded. Under rationality the integral values $`BX_a`$ need not repeat, and the maps $`y\mapsto(m_a+y)/b_a`$ form an infinite family depending on $`a`$. Even equality of two tails would not identify their later coefficients. The residue criterion in Section [10](#long269%3Asec%3Aescape) compares an endpoint residue with a quadratic bound instead. The example after Proposition [54](#long269%3Along%3Awindowconsumer) shows the limit of an argument using just bases and growth: the same bases admit quadratic numerators $`\widehat m_a`$ with $`\sum_a\widehat m_a/P_{a+1}=9`$.
 
-The two-tail proof of Remark [9](#long269%3Ares%3Adistinct-height-all) stops at the same place. Over the prime powers the repeated sum is $`\mathcal R_P=\sum_{k\ge0}c_k/Q_k`$, where $`c_k`$ counts the smooth integers in $`[t_k,t_{k+1})`$, with $`t_0=1`$. The two tails after $`t_k`$ and after $`t_kp^n`$ still have words that differ by rearranging chains, and a rational value still makes the scaled tails integers of one denominator. But the scaled tails are unbounded, as the $`X_a`$ are, and Remark [11](#long269%3Ares%3Adp-blocks) needs every tail in $`(0,1)`$: the integer $`f(\sigma_i)-f(\sigma'_i)`$ is shown to vanish because it equals a difference of two tails. With unbounded tails that step fails, the digits $`c_k`$ move with the rearrangement as well, and equality of two tails no longer forces agreement on each rearranged run. The irrationality of $`\mathcal R_P`$ for $`|P|\ge3`$ remains open.
+The two-tail proof of Remark [9](#long269%3Ares%3Adistinct-height-all) stops at the same place. Over the prime powers the repeated sum is $`\mathcal R_P=\sum_{k\ge0}c_k/Q_k`$, where $`c_k`$ counts the smooth integers in $`[t_k,t_{k+1})`$, with $`t_0=1`$. The two tails after $`t_k`$ and after $`t_kp^n`$ still have words that differ by rearranging chains, and a rational value still makes the scaled tails integers of one denominator. But the scaled tails are unbounded, as the $`X_a`$ are, and Remark [11](#long269%3Ares%3Adp-blocks) needs every tail in $`(0,1)`$: the integer $`f(\sigma_i)-f(\sigma'_i)`$ is shown to vanish because it equals a difference of two tails. With unbounded tails that step fails, the digits $`c_k`$ move with the rearrangement as well, and equality of two tails no longer forces agreement on each rearranged run. The proof of irrationality in \[jenw1n269\] takes a different route.
 
 <a id="prime-power-subseries."></a>
 
@@ -765,7 +788,7 @@ the sub-sum of $`\mathcal R_P`$ over the terms at which the smooth integer is a 
 
 </div>
 
-With three primes $`\mathcal R_P`$ is therefore the product of the three single-prime sums twisted by the carries $`\kappa`$, and the plain product $`E_pE_qE_r`$ differs from it.
+Each carry can only decrease the reciprocal. At least one decreases it strictly, since we can choose $`i,j`$ independently with both $`\{i\log_r p\}`$ and $`\{j\log_r q\}`$ greater than $`1/2`$. Taking $`k=0`$ gives $`\kappa_r(i,j)=1`$. Thus $`\mathcal D_P<\mathcal R_P<E_pE_qE_r`$, the first inequality coming from the extra mixed terms.
 
 <div id="r3-prime-subseries">
 
@@ -779,51 +802,42 @@ With three primes $`\mathcal R_P`$ is therefore the product of the three single-
 
 For $`P=\{p,q\}`$, $`E_p`$ is $`A`$ or $`1+B_\ast`$ in the proof of Theorem [2](#long269%3Ares%3Alead-two-prime), an affine function of the Hecke–Mahler value $`F_\theta(1/p,1/q)`$ with nonzero slope; for $`p<q`$, $`E_p=p/(p-1)-(q-1)F_\theta(1/p,1/q)`$ by [\[long269:eq:hecke-mahler-boundary\]](#long269%3Aeq%3Ahecke-mahler-boundary). It is transcendental by the theorem of Bugeaud and Laurent \[bugeaudlaurent2023, Theorem 1.1\], in the case due to Loxton and van der Poorten \[loxtonvdp1977, Theorem 8, p. 40\]. We cite these sources for this case and have not re-verified its earlier attribution history.
 
-<div class="proof">
+Here is a proof that allows an arbitrary starting point. It only compares the first denominators at which two tails differ.
 
-*Proof.* We modify the word argument so that it counts only occurrences of $`p`$. For an infinite word $`u`$ and a finite word $`\sigma=\sigma_1\cdots\sigma_n`$, put
-``` math
-V_p(u)=\sum_{i:u_i=p}\frac1{u_1\cdots u_i},\qquad
- f_p(\sigma)=\sum_{j:\sigma_j=p}\sigma_{j+1}\cdots\sigma_n.
-```
-Then $`V_p(\sigma u)=(f_p(\sigma)+V_p(u))/\Pi(\sigma)`$. Writing $`y_k=V_p(q_{k+1}q_{k+2}\cdots)`$, we have
-``` math
-E_p=1+\sum_{k:q_k=p}\frac1{Q_k},\qquad
- Q_kE_p=Q_k+\sum_{j\le k,\ q_j=p}\frac{Q_k}{Q_j}+y_k.
-```
-In an actual suffix, the prefix product at the $`j`$th occurrence of $`p`$ is at least $`p^j`$, with strict inequality after another prime has occurred. Hence $`0<V_p(u)<1/(p-1)\le1`$, and rationality $`E_p=N/K`$ would imply $`Ky_k\in\mathbb Z`$. The proof of Remark [11](#long269%3Ares%3Adp-blocks) therefore applies to $`V_p,f_p`$ as well. On a chain of distinct primes containing $`p`$, only one term remains in $`f_p`$: the product of the primes following $`p`$. Unique factorisation detects a change in that set, without recovering its order. This weaker requirement avoids the collisions of the full block numerator $`f`$.
+<div id="long269:res:shifted-fibres" class="recordremark">
 
-For each $`q\ne p`$, the form $`\theta_p-\theta_q`$ is nonzero on the rational subspace $`L`$ used in Section [5.1](#long269%3Asec%3Adistinct-all). We may therefore choose $`v\in L`$ with $`|v_q|\le1`$ for every $`q`$ and $`v_q\ne v_p`$ for $`q\ne p`$, where $`v_q=\theta_q(v)`$, and put $`\mu=\min_{q\ne p}|v_p-v_q|>0`$. Suppose $`E_p=N/K`$. Choose a jump $`t_k`$ labelled $`p`$, and choose $`T,\nu,g,\beta`$ as in the general irrationality proof, with $`2^\nu\ge K`$. Set $`\eta=1/10`$ and first fix
-``` math
-0<\varepsilon<\min\{\beta,g/2,\log2/(2|P|),\eta/4,\eta\mu/4\}.
-```
-Dirichlet’s theorem then supplies arbitrarily large $`n`$ and integers $`m_q\ge1`$ such that $`\delta_p=0`$ and $`0<|\delta_q|=|n\log p-m_q\log q|<\varepsilon`$ for $`q\ne p`$. We compare $`t_k`$ with $`t_m=t_kp^n`$ and cut crossings at gaps greater than $`2\varepsilon`$. As before, each chain consists of distinct primes and is merely rearranged by the phase shift. The common prefix of $`\nu`$ letters and the integral-tail argument give $`y_k=y_m`$, and hence $`f_p(C)=f_p(C')`$ for every chain and its rearrangement.
-
-We shall contradict this equality near the origin of $`T_0`$. Put
-``` math
-\begin{aligned}
- b_0&=\min_{q\ne p}\frac{|\delta_q|}{|v_p-v_q|},
- &B&=\{q\ne p:\delta_q<0\},\\
- A_+&=\{q\ne p:v_q<v_p\},
- &A_-&=\{q\ne p:v_q>v_p\}.
- \end{aligned}
-```
-Since $`0<b_0\le\varepsilon/\mu<\eta/4`$ and $`A_+,A_-`$ partition the nonempty set $`P\smallsetminus\{p\}`$, one of these two sets, say $`A_s`$ with $`s\in\{+1,-1\}`$, differs from $`B`$. Take $`b=sb_0/2`$ and consider $`z=bv+\Theta(-\eta/2)`$. For each $`q`$, its crossing nearest $`\eta/2`$ occurs at
-``` math
-\tau_q=\eta/2-bv_q\in(3\eta/8,5\eta/8),\qquad
- \tau_q-\tau_p=b(v_p-v_q).
-```
-Every other $`q`$-crossing lies outside $`(-\eta/4,5\eta/4)`$, and for $`q\ne p`$ the displayed difference is nonzero with absolute value at most $`|\delta_q|/2`$. We choose a neighbourhood $`U`$ of $`z`$ in $`T_0`$ on which there are no crossings in $`[-\eta/4,\eta/4]\cup[3\eta/4,5\eta/4]`$, each prime has a crossing in $`(\eta/4,3\eta/4)`$, and every difference $`\tau_q-\tau_p`$ retains its sign and has absolute value less than $`|\delta_q|`$. These conditions are open and hold strictly at $`z`$.
-
-By density, $`\theta_k+\Theta(t^*)\in U`$ for some $`t^*>T+2`$. The resulting crossings near $`t^*`$ form one chain: each is within $`\varepsilon`$ of the $`p`$-crossing and every other crossing is more than $`\eta/2>2\varepsilon`$ away. In this chain the followers of $`p`$ form $`A_s`$. After the shift, $`q`$ follows $`p`$ precisely when $`\tau_q-\tau_p>\delta_q`$, which, by the bound $`|\tau_q-\tau_p|<|\delta_q|`$, is equivalent to $`\delta_q<0`$. Its followers now form $`B\ne A_s`$, contradicting $`f_p(C)=f_p(C')`$. ◻
+*Remark 19* (shifted prime powers). For $`p\in P`$ and real $`w\ge1`$, the sum $`\sum_{n\ge0}\operatorname{H}_P(wp^n)^{-1}`$ is irrational if $`|P|\ge2`$. In particular $`w=1`$ gives the assertion above.
 
 </div>
 
-This argument uses a change of followers and so needs no two-wall lemma. Either of $`A_+,A_-`$ may be empty, but they are distinct when $`|P|\ge2`$. For $`P=\{p\}`$ the sum is $`p/(p-1)`$, and this is precisely where the choice of two distinct follower sets fails. The strict conditions defining $`U`$ are needed to carry the construction to an actual orbit.
+<div class="proof">
 
-For $`P=\{2,3,5\}`$, $`p=2`$, $`t_k=2^{20}`$ and $`n=65`$, the first rearranged chain is $`(2,3)`$ against $`(3,2)`$ after $`131`$ letters, with $`f_2`$ equal to $`3`$ and $`1`$, and the difference of the two tails, computed exactly to $`300`$ letters, has $`\log_{10}|y_k-y_m|=-58.098`$.
+*Proof.* Put $`H_n=\operatorname{H}_P(wp^n)`$ and $`D_n(j)=H_{n+j}/H_n`$. Every $`D_n(j)`$ is an integer divisible by $`p^j`$. Hence the normalised tails
+``` math
+Y_n=\sum_{j\ge0}\frac1{D_n(j)}
+```
+lie in $`[1,p/(p-1)]`$. If the sum were rational with denominator $`b`$, then $`bY_n`$ would be integral, since $`H_n`$ clears the prefix. Thus only finitely many $`Y_n`$ could occur.
 
-For the repeated sum $`\mathcal R_P`$, changing the scale from $`t_k`$ to $`t_kp^n`$ brings in early terms from the rays $`p^\alpha w`$, with $`w`$ supported on $`P\smallsetminus\{p\}`$. The comparison above accounts only for the ray $`w=1`$, so it gives no corresponding estimate for the difference of the full repeated tails. In the case $`P=\{2,3,5\}`$ those normalised tails are unbounded, as the lower bounds below show.
+For each $`q\in P`$ other than $`p`$, write $`\alpha_q=\log_q p`$ and $`x_{n,q}=\{\log_q w+n\alpha_q\}`$. Then
+``` math
+D_n(j)=p^j\prod_{q\ne p,\ q\in P}
+            q^{\lfloor x_{n,q}+j\alpha_q\rfloor}.
+```
+Partition each unit interval into finitely many intervals shorter than $`\alpha_q`$. Two indices $`n<m`$ must have equal tails and lie in the same box, so $`|x_{n,q}-x_{m,q}|<\alpha_q`$ for every such $`q`$.
+
+Choose any $`q\ne p`$ in $`P`$. The two $`q`$-coordinates differ since $`\alpha_q`$ is irrational. By density some $`\{j\alpha_q\}`$ lies strictly between $`1-x_{n,q}`$ and $`1-x_{m,q}`$. Thus the powers of $`q`$ differ at some index. Let $`j`$ be the first index with $`D_n(j)\ne D_m(j)`$, and let $`L=\operatorname{lcm}(D_n(j),D_m(j))`$.
+
+The point of taking a small box is that both denominators catch up with $`L`$ at the very next step. Indeed $`x_{n,q}+(j+1)\alpha_q>x_{m,q}+j\alpha_q`$, and conversely with $`n,m`$ interchanged. Taking floors shows that for $`h\ge1`$
+``` math
+Lp^h\mid D_n(j+h),\qquad Lp^h\mid D_m(j+h).
+```
+In $`L(Y_n-Y_m)`$ the first discrepancy is therefore a nonzero integer. Each of the two remaining positive tails, after scaling, is at most $`\sum_{h\ge1}p^{-h}=1/(p-1)\le1`$. Their difference has absolute value strictly less than one, even for $`p=2`$. This contradicts $`Y_n=Y_m`$. ◻
+
+</div>
+
+For example, take $`P=\{2,3,5\}`$, $`p=2`$ and $`w=1`$. At $`n=13`$ and $`m=15`$ the first denominators after the initial $`1`$ are $`10`$ and $`6`$. Neither divides the other. At the next step both are $`60`$. Multiplication by $`30`$ turns the first terms into $`3`$ and $`5`$ and bounds both remainders by $`1`$.
+
+Taking all positive integers $`w`$ supported on $`P\smallsetminus\{p\}`$ partitions the terms of $`\mathcal R_P`$ into these sequences. The irrationality of the individual sums alone does not determine their sum, as the cancellation in [\[long269:eq:drop\]](#long269%3Aeq%3Adrop) illustrates.
 
 <a id="long269:sec:clock-transfer"></a>
 
@@ -841,7 +855,7 @@ Write $`\sigma w=w_2w_3\cdots`$ and $`X_w=\overline{\{\sigma^nw:n\ge0\}}`$ in th
 
 <div id="long269:lem:late-swap" class="recordremark">
 
-*Remark 19* (interchanging two letters after a long common prefix). Suppose $`V_c(w)`$ is rational. If for distinct letters $`a,b`$ and arbitrarily long words $`u`$ there is a common infinite suffix $`z`$ such that both $`uabz`$ and $`ubaz`$ belong to $`X_w`$, then
+*Remark 20* (interchanging two letters after a long common prefix). Suppose $`V_c(w)`$ is rational. If for distinct letters $`a,b`$ and arbitrarily long words $`u`$ there is a common infinite suffix $`z`$ such that both $`uabz`$ and $`ubaz`$ belong to $`X_w`$, then
 ``` math
 c_a(b_b-1)=c_b(b_a-1).
 ```
@@ -872,7 +886,7 @@ Now let $`r_1,\ldots,r_d>0`$, $`d\ge2`$, be linearly independent over $`\mathbb{
 
 <div id="long269:lem:clock-swaps" class="recordremark">
 
-*Remark 20* (isolated interchanges in the crossing sequence). Every pair of distinct labels satisfies the late-interchange hypothesis of Remark [19](#long269%3Alem%3Alate-swap) for $`X_w`$.
+*Remark 21* (isolated interchanges in the crossing sequence). Every pair of distinct labels satisfies the late-interchange hypothesis of Remark [20](#long269%3Alem%3Alate-swap) for $`X_w`$.
 
 </div>
 
@@ -893,7 +907,7 @@ Perturb the $`b`$ phase on opposite sides. On each bounded time interval, a suff
 
 <div id="long269:thm:clock-relations" class="recordremark">
 
-*Remark 21* (rational relations among the subseries). Under the preceding hypotheses on the linear flow, choose integers $`b_i\ge2`$, put $`Q_n=\prod_{k\le n}b_{w_k}`$ and
+*Remark 22* (rational relations among the subseries). Under the preceding hypotheses on the linear flow, choose integers $`b_i\ge2`$, put $`Q_n=\prod_{k\le n}b_{w_k}`$ and
 ``` math
 S_i=\sum_{n:\,w_n=i}\frac1{Q_n}\qquad(1\le i\le d).
 ```
@@ -932,7 +946,7 @@ The four rates form the standard basis of the biquadratic field $`\mathbb{Q}(\sq
                         \right)^{-1}.
 \end{equation}
 ```
-The only rational relation among $`1,S_1,S_2,S_3,S_4`$ is generated by $`S_1+2S_2+4S_3+6S_4=1`$. In particular their rational span has dimension four and $`\sum_iS_i`$ is irrational. This does not provide an irrationality measure or transcendence result. In the related two-letter Hecke–Mahler setting, stronger transcendence results exist \[bugeaudlaurent2023\]; the example’s four independent rates do not satisfy that two-letter hypothesis. The ordinary two-wall argument for the distinct running-LCM sum avoids this assumption on reciprocal prime logarithms. The repeated running-LCM question remains open.
+The only rational relation among $`1,S_1,S_2,S_3,S_4`$ is generated by $`S_1+2S_2+4S_3+6S_4=1`$. In particular their rational span has dimension four and $`\sum_iS_i`$ is irrational. This does not provide an irrationality measure or transcendence result. In the related two-letter Hecke–Mahler setting, stronger transcendence results exist \[bugeaudlaurent2023\]; the example’s four independent rates do not satisfy that two-letter hypothesis. The ordinary two-wall argument for the distinct running-LCM sum avoids this assumption on reciprocal prime logarithms. The argument concerns the order of the jumps. Multiplicity requires the number of smooth integers between them.
 
 <a id="long269:sec:rank"></a>
 
@@ -942,12 +956,12 @@ The only rational relation among $`1,S_1,S_2,S_3,S_4`$ is generated by $`S_1+2S_
 
 </div>
 
-We test an exact kernel identity: can finitely many products separate one exponent from the other two? A single binary carry rules this out for three primes. Diagonal rescaling leaves threshold columns; independent row and column choices produce staircase minors of every order. This says nothing yet about identities after summation or approximation, which we treat separately. The initial two-generator identity is valid for real generators; distinct primes enter the later density argument.
+For two primes, separate summation is possible because each factor depends on just one exponent. For three primes we first identify the product that survives. We then ask whether another factorisation could separate the variables, first for the summands and then for the sum over a single exponent.
 
 <div id="long269:res:two-prime-rank" class="proposition">
-<p class="evidence-marks"><a href="https://github.com/wcook04/plectis-erdos/blob/436f55ebdafa67e4af0fff79f621c13f2ded12bf/lean/ErdosProblems/Erdos269/PaperCompleteR20/RealTwoPrimeKernel.lean#L63">Lean</a> · <a href="https://github.com/wcook04/plectis-erdos/blob/b4d9b60327e3c4d4cc50acb37e62268788cd77e0/evidence/erdos269-running-lcm-reasoning-surface.md#long269-res-two-prime-rank-comparator">Comparator</a></p>
+<p class="evidence-marks"><a href="https://github.com/wcook04/plectis-erdos/blob/436f55ebdafa67e4af0fff79f621c13f2ded12bf/lean/ErdosProblems/Erdos269/PaperCompleteR20/RealTwoPrimeKernel.lean#L63">Lean</a> · <a href="https://github.com/wcook04/plectis-erdos/blob/462b2df00db7472239f15514c43533f2fa417a59/evidence/erdos269-running-lcm-reasoning-surface.md#long269-res-two-prime-rank-comparator">Comparator</a></p>
 
-**Proposition 22** (two generators separate). *For real $`p,q>1`$, with $`L_{p,q}(t)=p^{\lfloor\log_p t\rfloor}q^{\lfloor\log_q t\rfloor}`$ as above, and all integers $`i,j\ge0`$, the two-prime kernel $`\operatorname{K}_2(i,j)=1/L_{p,q}(p^iq^j)`$ is the outer product*
+**Proposition 23** (two generators separate). *For real $`p,q>1`$, with $`L_{p,q}(t)=p^{\lfloor\log_p t\rfloor}q^{\lfloor\log_q t\rfloor}`$ as above, and all integers $`i,j\ge0`$, the two-prime kernel $`\operatorname{K}_2(i,j)=1/L_{p,q}(p^iq^j)`$ is the outer product*
 ``` math
 \operatorname{K}_2(i,j)
  =\bigl(p^{i}q^{\lfloor\log_q p^{i}\rfloor}\bigr)^{-1}
@@ -963,12 +977,14 @@ We test an exact kernel identity: can finitely many products separate one expone
 
 </div>
 
-At three primes the smallest rectangle already disproves a single product. A factorisation $`f(i)g(j)h(k)`$ would force $`\operatorname{K}(0,0,0)\operatorname{K}(1,1,0)=\operatorname{K}(1,0,0)\operatorname{K}(0,1,0)`$.
+For three primes the product formula in the introduction follows by comparing the exponent of each prime. For example, the $`p`$-exponent of the height at $`(i,j,k)`$ is $`i+\lfloor j\log_p q+k\log_p r\rfloor`$. In the product of the three face heights the extra terms are $`i+\lfloor j\log_p q\rfloor+\lfloor k\log_p r\rfloor`$, precisely the $`p`$-exponent of the product of the three axis heights. The calculation for $`q`$ and $`r`$ is identical. Taking reciprocals proves the formula. Setting an exponent to zero keeps its prime in the height.
+
+At three primes the smallest rectangle for $`\{2,3,5\}`$ already disproves a single product. A factorisation $`f(i)g(j)h(k)`$ would force $`\operatorname{K}(0,0,0)\operatorname{K}(1,1,0)=\operatorname{K}(1,0,0)\operatorname{K}(0,1,0)`$.
 
 <div id="long269:res:rank" class="proposition">
-<p class="evidence-marks"><a href="https://github.com/wcook04/plectis-erdos/blob/436f55ebdafa67e4af0fff79f621c13f2ded12bf/lean/ErdosProblems/Erdos269/PaperR7BasicAssembly.lean#L102">Lean</a> · <a href="https://github.com/wcook04/plectis-erdos/blob/b4d9b60327e3c4d4cc50acb37e62268788cd77e0/evidence/erdos269-running-lcm-reasoning-surface.md#long269-res-rank-comparator">Comparator</a></p>
+<p class="evidence-marks"><a href="https://github.com/wcook04/plectis-erdos/blob/436f55ebdafa67e4af0fff79f621c13f2ded12bf/lean/ErdosProblems/Erdos269/PaperR7BasicAssembly.lean#L102">Lean</a> · <a href="https://github.com/wcook04/plectis-erdos/blob/462b2df00db7472239f15514c43533f2fa417a59/evidence/erdos269-running-lcm-reasoning-surface.md#long269-res-rank-comparator">Comparator</a></p>
 
-**Proposition 23** (non-separability at $`\{2,3,5\}`$). *With $`(p,q,r)=(2,3,5)`$,*
+**Proposition 24** (non-separability at $`\{2,3,5\}`$). *With $`(p,q,r)=(2,3,5)`$,*
 ``` math
 \det\begin{pmatrix}
  \operatorname{K}(0,0,0)&\operatorname{K}(0,1,0)\\
@@ -987,9 +1003,9 @@ At three primes the smallest rectangle already disproves a single product. A fac
 </div>
 
 <div id="long269:res:infinite-rank" class="theorem">
-<p class="evidence-marks"><a href="https://github.com/wcook04/plectis-erdos/blob/436f55ebdafa67e4af0fff79f621c13f2ded12bf/lean/ErdosProblems/Erdos269/PaperR7BasicAssembly.lean#L22">Lean</a> · <a href="https://github.com/wcook04/plectis-erdos/blob/b4d9b60327e3c4d4cc50acb37e62268788cd77e0/evidence/erdos269-running-lcm-reasoning-surface.md#long269-res-infinite-rank-comparator">Comparator</a></p>
+<p class="evidence-marks"><a href="https://github.com/wcook04/plectis-erdos/blob/436f55ebdafa67e4af0fff79f621c13f2ded12bf/lean/ErdosProblems/Erdos269/PaperR7BasicAssembly.lean#L22">Lean</a> · <a href="https://github.com/wcook04/plectis-erdos/blob/462b2df00db7472239f15514c43533f2fa417a59/evidence/erdos269-running-lcm-reasoning-surface.md#long269-res-infinite-rank-comparator">Comparator</a></p>
 
-**Theorem 24** (no finite separation of the kernel). *<span id="long269:res:lead-infinite-rank" label="long269:res:lead-infinite-rank"></span> Let $`p,q,r`$ be primes with $`p\ne q`$, $`p\ne r`$ and $`q\ne r`$. For every $`n\ge1`$ there are injective maps $`I,J:\{0,\ldots,n-1\}\to\mathbb{N}`$ such that, for every $`k\ge0`$,*
+**Theorem 25** (no finite separation of the kernel). *<span id="long269:res:lead-infinite-rank" label="long269:res:lead-infinite-rank"></span> Let $`p,q,r`$ be primes with $`p\ne q`$, $`p\ne r`$ and $`q\ne r`$. For every $`n\ge1`$ there are injective maps $`I,J:\{0,\ldots,n-1\}\to\mathbb{N}`$ such that, for every $`k\ge0`$,*
 ``` math
 \det\bigl(\operatorname{K}(I(a),J(b),k)\bigr)_{0\le a,b<n}\ne0 .
 ```
@@ -1019,7 +1035,13 @@ Every term except the last floor depends on $`i`$ and $`k`$ alone or on $`j`$ an
  \qquad t=r^{-1} .
 \end{equation}
 ```
-The remaining matrix is independent of $`k`$. Since $`x_i+y_j\in[0,2)`$, its entry is $`1`$ when there is no carry and $`t`$ when there is one.
+The row and column factors cancel in the ratio
+``` math
+\frac{\operatorname{K}(i,j,k)\operatorname{K}(0,0,k)}
+      {\operatorname{K}(i,0,k)\operatorname{K}(0,j,k)}
+       =t^{\lfloor x_i+y_j\rfloor}.
+```
+Indeed $`x_0=y_0=0`$. For the rectangle above the ratio is $`1/5`$. The remaining matrix is independent of $`k`$. Since $`x_i+y_j\in[0,2)`$, its entry is $`1`$ when there is no carry and $`t`$ when there is one.
 
 Each of $`\alpha`$ and $`\beta`$ is irrational, since a rational value would give an equality of positive powers of distinct primes, so each fractional-part orbit is dense in $`[0,1]`$ and each is injective. The row and column indices are chosen independently, so no density theorem for a single orbit of pairs is required. First choose indices with $`0<x_{I(0)}<\cdots<x_{I(n-1)}<1`$. We want the columns to cross their thresholds at successive selected rows, so that consecutive row differences will leave a triangular matrix. Write $`s_b=1-y_{J(b)}`$, and use density of the second orbit to choose
 ``` math
@@ -1053,6 +1075,8 @@ It has rank at most $`d`$ and hence zero determinant, contradicting the nonzero 
 
 </div>
 
+In terms of the generating function $`\sum_{i,j,k\ge0}\operatorname{K}(i,j,k)X^iY^jZ^k`$, the theorem rules out a finite sum of products $`A_\ell(X)B_\ell(Y,Z)`$ by coefficient comparison. The same determinant argument works over $`\mathbb R`$ and $`\mathbb C`$. At $`X=Y=Z=1`$ the series converges absolutely, but its value no longer determines the coefficients. The theorem therefore leaves identities for that value possible.
+
 Index selection is essential. In the $`k=0`$ layer of the $`\{2,3,5\}`$ kernel, the leading $`4\times4`$ minor is singular because $`\operatorname{K}(3,j,0)=\operatorname{K}(0,j,0)/120`$ for $`0\le j\le3`$. This is not a proportionality of the full rows: at the next column,
 ``` math
 \operatorname{K}(3,4,0)-\frac{\operatorname{K}(0,4,0)}{120}=-\frac1{19440000}.
@@ -1062,9 +1086,9 @@ A singular leading minor therefore does not settle the rank.
 The selected minors put thresholds at distinct cuts among the row phases. A general sample need not do so: several columns can have the same cut, and two can be constant. Counting the distinct cuts gives its rank.
 
 <div id="long269:res:finite-cut-rank" class="proposition">
-<p class="evidence-marks"><a href="https://github.com/wcook04/plectis-erdos/blob/436f55ebdafa67e4af0fff79f621c13f2ded12bf/lean/ErdosProblems/Erdos269/PaperR7FiniteCutRank.lean#L182">Lean</a> · <a href="https://github.com/wcook04/plectis-erdos/blob/b4d9b60327e3c4d4cc50acb37e62268788cd77e0/evidence/erdos269-running-lcm-reasoning-surface.md#long269-res-finite-cut-rank-comparator">Comparator</a></p>
+<p class="evidence-marks"><a href="https://github.com/wcook04/plectis-erdos/blob/436f55ebdafa67e4af0fff79f621c13f2ded12bf/lean/ErdosProblems/Erdos269/PaperR7FiniteCutRank.lean#L182">Lean</a> · <a href="https://github.com/wcook04/plectis-erdos/blob/462b2df00db7472239f15514c43533f2fa417a59/evidence/erdos269-running-lcm-reasoning-surface.md#long269-res-finite-cut-rank-comparator">Comparator</a></p>
 
-**Proposition 25** (rank of threshold columns). *Let $`m\ge1`$ and let $`c`$ lie in a field with $`c\ne0,1`$. For $`0\le h\le m`$, let $`v_h`$ be the length-$`m`$ column whose first $`h`$ entries are $`1`$ and whose remaining entries are $`c`$. If the distinct columns of a matrix are the $`v_h`$ with $`h`$ in a nonempty set $`E\subseteq\{0,\ldots,m\}`$, then its rank is*
+**Proposition 26** (rank of threshold columns). *Let $`m\ge1`$ and let $`c`$ lie in a field with $`c\ne0,1`$. For $`0\le h\le m`$, let $`v_h`$ be the length-$`m`$ column whose first $`h`$ entries are $`1`$ and whose remaining entries are $`c`$. If the distinct columns of a matrix are the $`v_h`$ with $`h`$ in a nonempty set $`E\subseteq\{0,\ldots,m\}`$, then its rank is*
 ``` math
 |E|-\mathbf 1_{\{0,m\}\subseteq E}.
 ```
@@ -1107,11 +1131,11 @@ Fan’s comment of 26 June 2026 \[fan2026comment\] notes that the two-prime arg
 
 ## Smith factors of the selected staircase
 
-The preceding argument only uses that a determinant is nonzero. An irrationality argument would also need control of integer coefficients after denominators are cleared. We examine that separate question for the selected minors. For integers $`N\ge1,r\ge2`$, let $`A_N(r)`$ have entry $`1`$ on and below the diagonal and $`r`$ above it. This is the staircase used in Theorem [24](#long269%3Ares%3Ainfinite-rank). Its Smith factors determine the lattice index; they do not by themselves give a small integral linear form.
+The preceding argument only uses that a determinant is nonzero. An irrationality argument would also need control of integer coefficients after denominators are cleared. We examine that separate question for the selected minors. For integers $`N\ge1,r\ge2`$, let $`A_N(r)`$ have entry $`1`$ on and below the diagonal and $`r`$ above it. This is the staircase used in Theorem [25](#long269%3Ares%3Ainfinite-rank). Its Smith factors determine the lattice index; they do not by themselves give a small integral linear form.
 
 <div id="long269:lem:staircase-smith" class="recordremark">
 
-*Remark 26* (Smith factors of the selected staircase). The Smith factors of $`A_N(r)`$ are $`1,r-1,\ldots,r-1`$, and $`\det A_N(r)=(1-r)^{N-1}`$.
+*Remark 27* (Smith factors of the selected staircase). The Smith factors of $`A_N(r)`$ are $`1,r-1,\ldots,r-1`$, and $`\det A_N(r)=(1-r)^{N-1}`$.
 
 </div>
 
@@ -1123,7 +1147,7 @@ The Smith calculation and its consequence for integral coefficients are ordinary
 
 </div>
 
-For the selected $`\{2,3,5\}`$ minor, the positive integers $`U_i,V_j`$ give
+For the selected $`\{2,3,5\}`$ minor, put $`U_i=\operatorname{H}(2^{I(i)}5^k)`$ and $`V_j=\operatorname{H}(3^{J(j)}5^k)/\operatorname{H}(5^k)`$. These are positive integers. The ratio formula gives
 ``` math
 K=\operatorname{diag}(U_i)^{-1}A_N(5)\operatorname{diag}(5V_j)^{-1}.
 ```
@@ -1132,7 +1156,7 @@ Consequently
 \det K=\frac{(-4)^{N-1}}{W},\qquad
  W=5^N\prod_iU_i\prod_jV_j.
 ```
-More generally, an entrywise-integral diagonal clearing $`\operatorname{diag}(s)K\operatorname{diag}(t)`$ has diagonal entries $`z_i=s_it_i/(5U_iV_i)\in\mathbb{Z}\smallsetminus\{0\}`$ and determinant $`(-4)^{N-1}\prod_i z_i`$. Its absolute determinant is therefore at least $`4^{N-1}`$, attained by $`s_i=5U_i`$, $`t_j=V_j`$. This optimality is restricted to diagonal entrywise clearings.
+More generally, an entrywise-integral diagonal clearing with nonzero multipliers $`\operatorname{diag}(s)K\operatorname{diag}(t)`$ has diagonal entries $`z_i=s_it_i/(5U_iV_i)\in\mathbb{Z}\smallsetminus\{0\}`$ and determinant $`(-4)^{N-1}\prod_i z_i`$. Its absolute determinant is therefore at least $`4^{N-1}`$, attained by $`s_i=5U_i`$, $`t_j=V_j`$. This optimality is restricted to diagonal entrywise clearings.
 
 For the selected carry pattern, the injective nonnegative index families $`I,J`$ satisfy $`v_2(W)\ge\sum_iI(i)+\sum_jJ(j)\ge N(N-1)\ge2(N-1)`$. Thus $`4^{N-1}`$ divides $`W`$, and the *reduced* determinant is $`\pm1/D`$, where $`D=W/4^{N-1}\in\mathbb{N}_{>0}`$. Thus the factor $`4^{N-1}`$ in the integer determinant is absorbed entirely by its denominator. For a linear form in one target value, a small rational prefactor likewise disappears when the coefficients are reduced to coprime integers. Indeed, for $`K\in\mathrm{GL}_N(\mathbb{Q})`$ and rational $`u,v`$, the Schur complement gives
 ``` math
@@ -1163,9 +1187,9 @@ Exact rank does not decide approximation. For the rescaled kernel, infinitely ma
 This is the remaining factor in [\[long269:eq:carry-factorisation\]](#long269%3Aeq%3Acarry-factorisation) after removing the row and column factors. A matrix has *finite separated rank* if $`A(i,j)=\sum_{\ell<d}f_\ell(i)g_\ell(j)`$ for some finite $`d`$. Equivalently, its columns span a finite-dimensional space of real sequences. No continuity or boundedness of $`f_\ell,g_\ell`$ is assumed.
 
 <div id="long269:res:uniform-rank" class="theorem">
-<p class="evidence-marks"><a href="https://github.com/wcook04/plectis-erdos/blob/436f55ebdafa67e4af0fff79f621c13f2ded12bf/lean/ErdosProblems/Erdos269/PaperR8UniformRank.lean#L320">Lean</a> · <a href="https://github.com/wcook04/plectis-erdos/blob/b4d9b60327e3c4d4cc50acb37e62268788cd77e0/evidence/erdos269-running-lcm-reasoning-surface.md#long269-res-uniform-rank-comparator">Comparator</a></p>
+<p class="evidence-marks"><a href="https://github.com/wcook04/plectis-erdos/blob/436f55ebdafa67e4af0fff79f621c13f2ded12bf/lean/ErdosProblems/Erdos269/PaperR8UniformRank.lean#L320">Lean</a> · <a href="https://github.com/wcook04/plectis-erdos/blob/462b2df00db7472239f15514c43533f2fa417a59/evidence/erdos269-running-lcm-reasoning-surface.md#long269-res-uniform-rank-comparator">Comparator</a></p>
 
-**Theorem 27** (distance from matrices of finite separated rank). *Let $`p,q,r`$ be pairwise distinct primes and let $`C`$ be as in [\[long269:eq:carry-matrix\]](#long269%3Aeq%3Acarry-matrix). Then*
+**Theorem 28** (distance from matrices of finite separated rank). *Let $`p,q,r`$ be pairwise distinct primes and let $`C`$ be as in [\[long269:eq:carry-matrix\]](#long269%3Aeq%3Acarry-matrix). Then*
 ``` math
 \inf_{A}\ \sup_{i,j\ge0}\ |C(i,j)-A(i,j)|=\frac{1-t}{2}=\frac{r-1}{2r},
 ```
@@ -1208,13 +1232,66 @@ For the original kernel, the decaying row and column factors instead allow appro
  {(1-p^{-3})(1-q^{-3})(1-r^{-3})}.
 \end{equation}
 ```
-The same bound controls the supremum of the entrywise errors, so these finite separated-rank approximants converge both in $`\ell^1`$ and uniformly to the original kernel. The positive uniform lower bound in Theorem [27](#long269%3Ares%3Auniform-rank) belongs to the rescaled matrix. Diagonal rescaling preserves exact rank, but the rescaling factors here are unbounded and do not preserve uniform error estimates. Neither the rank obstruction nor these approximation bounds decide whether the scalar sum is rational.
+The same bound controls the supremum of the entrywise errors, so these finite separated-rank approximants converge both in $`\ell^1`$ and uniformly to the original kernel. The positive uniform lower bound in Theorem [28](#long269%3Ares%3Auniform-rank) belongs to the rescaled matrix. Diagonal rescaling preserves exact rank, but the rescaling factors here are unbounded and do not preserve uniform error estimates. Neither the rank obstruction nor these approximation bounds decide whether the scalar sum is rational.
+
+<a id="adding-primes-and-summing-over-one-exponent"></a>
+
+## Adding primes and summing over one exponent
+
+<div id="long269:res:finite-support-rank" class="recordremark">
+
+*Remark 29* (arbitrary finite support). For any partition of $`P`$ into two nonempty sets, with $`|P|\ge3`$, the reciprocal height at $`\prod_{s\in P}s^{n_s}`$ has infinite rank as a matrix in the two groups of exponents.
+
+</div>
+
+<div class="proof">
+
+*Proof.* Choose $`p,q`$ on opposite sides and set all other exponents to zero. Multiply row $`i`$ by $`\operatorname{H}_P(p^i)`$ and column $`j`$ by $`\operatorname{H}_P(q^j)`$. By the floor calculation of Remark [17](#long269%3Ares%3Asingle-prime-identities) the resulting entries are
+``` math
+\prod_{r\in P\smallsetminus\{p,q\}}
+ r^{-\lfloor\{i\log_r p\}+\{j\log_r q\}\rfloor}.
+```
+Only finitely many numbers occur. Yet any two columns differ. Fix just one $`r`$. The two column thresholds for this prime differ, and density supplies a row strictly between them. Unique factorisation prevents any of the other primes from cancelling the difference.
+
+If the row space had finite dimension $`d`$, a choice of $`d`$ basis rows would determine each column by its entries in those rows. A finite set of possible entries would then give only finitely many columns. ◻
+
+</div>
+
+One can even keep the same row and column indices as primes are added. Choose the indices of Theorem [25](#long269%3Ares%3Ainfinite-rank) for a fixed $`p,q,r`$. After the same row and column scaling, multiply the selected matrix by $`r`$. Its entries are now rationals with denominators prime to $`r`$. Modulo $`r`$ all entries above the diagonal vanish, while the diagonal entries are units. The determinant is nonzero for every enlargement of the support. For example, on $`\{2,3,5,7\}`$ take $`p=2,q=3,r=5`$ and $`i,j\in\{1,2\}`$. The scaled matrix and its multiple by $`5`$ are
+``` math
+\begin{pmatrix}1/5&1\\1/35&1/5\end{pmatrix},
+ \qquad
+ \begin{pmatrix}1&5\\1/7&1\end{pmatrix}.
+```
+The factor $`7`$ affects the lower left entry but cannot destroy the two nonzero diagonal entries modulo $`5`$.
+
+Other restrictions on factorisation lead to different questions. The [29 July report on Problem 269](https://www.erdosproblemaday.com/report/269), equations (5)–(7), also gives the carries. [Plasma AI’s October note](https://github.com/plasma-ai/erdos/blob/5c555a89c6305fa110d3280c5e3561bfaff946da/wiki/research/smooth_lcm_three_prime/_index.md) discusses both the three-prime minors and decompositions of a region with auxiliary exponent variables. Here we ask about the coefficients in the original variables.
+
+<div id="long269:res:summed-layer" class="recordremark">
+
+*Remark 30* (summing over one exponent). For three distinct primes the matrix $`\bigl(\sum_{k\ge0}\operatorname{K}(i,j,k)\bigr)_{i,j}`$ still has infinite rank over $`\mathbb R`$.
+
+</div>
+
+<div class="proof">
+
+*Proof.* Normalise its entries by putting $`M(i,j)=\operatorname{H}(p^i)\operatorname{H}(q^j)\sum_{k\ge0}\operatorname{K}(i,j,k)`$. For $`k=0`$ the contribution is exactly the carry matrix $`C(i,j)`$ in [\[long269:eq:carry-matrix\]](#long269%3Aeq%3Acarry-matrix). The same carry occurs at every $`k`$, and the other two carries can only decrease the term. Thus
+``` math
+C(i,j)\le M(i,j)\le E_r C(i,j),\qquad
+ E_r=\sum_{k\ge0}\frac1{\operatorname{H}(r^k)}<\sum_{k\ge0}r^{-k}
+     =\frac r{r-1}\le r .
+```
+Strictness holds because some power of $`r`$ passes another prime of the support. This matters when $`r=2`$. An entry without a carry is at least $`1`$, whereas an entry with a carry is at most $`E_r/r<1`$. Any two columns differ in their carry at some row, so their distance in the supremum norm is at least $`1-E_r/r`$. The columns are bounded by $`E_r`$. Such an infinite separated family cannot lie in a finite-dimensional normed space. The normalisation preserves rank. ◻
+
+</div>
+
+Thus even summing over one prime first does not restore independent summation over the other two. The question of transcendence of the full three-prime sum is separate.
 
 <a id="long269:sec:blocks"></a>
 
 # The recurrence for tails between powers of two
 
-Return to $`S=\mathcal R_{\{2,3,5\}}`$ and $`P=\{2,3,5\}`$. In place of the three jumps in $`(16,32]`$, we now count all seven smooth integers in $`[16,32)`$: $`16,18,20,24,25,27,30`$. Their running LCMs are $`720,720,720,720,3600,10800,10800`$. Two changes need keeping separate: we retain multiplicities, and we include the left rather than the right endpoint. The first changes the coefficients; the second changes the normalisation.
+Return to $`S=\mathcal R_{\{2,3,5\}}`$ and $`P=\{2,3,5\}`$. In place of the three jumps in $`(16,32]`$, we now count all seven smooth integers in $`[16,32)`$: $`16,18,20,24,25,27,30`$. Their running LCMs are $`720,720,720,720,3600,10800,10800`$. Two changes need keeping separate: we retain multiplicities, and we include the left rather than the right endpoint. To isolate the effect of repetition, keep the same half-open interval and multiply both sums by $`10800`$. The three prime powers $`16,25,27`$ give $`15+3+1=19`$. All seven integers give $`4\cdot15+3+2\cdot1=65`$. The extra $`46`$ comes from $`18,20,24,30`$.
 
 We group the terms of $`S`$ into $`[2^a,2^{a+1})`$, including the left endpoint. The prefix to be cleared is therefore strictly before $`2^a`$: it excludes the jump by $`2`$ at that boundary. Put $`P_a=\operatorname{H}(2^a)`$ and $`h_a=P_a/2`$. Every running LCM in that prefix divides $`h_a`$. Here $`h_0=1/2`$, and $`h_a`$ is an integer for $`a\ge1`$. The powers of $`3`$ and $`5`$ selected at $`2^a`$ exceed $`2^a/3`$ and $`2^a/5`$, respectively, while the power of $`2`$ is $`2^a`$ itself. Thus
 ``` math
@@ -1232,14 +1309,14 @@ With this normalisation, define the block masses and tails by
  T_a=\sum_{j\ge a}s_j,\qquad X_a=h_aT_a.
 \end{equation}
 ```
-For $`a\ge1`$, the prefix has exponent of $`2`$ at most $`a-1`$ and other exponents at most their boundary values. This proves the divisibility by $`P_a/2`$ needed in Lemma [33](#long269%3Ares%3Aall-scale-lattice).
+For $`a\ge1`$, the prefix has exponent of $`2`$ at most $`a-1`$ and other exponents at most their boundary values. This proves the divisibility by $`P_a/2`$ needed in Lemma [36](#long269%3Ares%3Aall-scale-lattice).
 
 The jumps after $`2^a`$ and up to $`2^{a+1}`$ consist of any powers of $`3`$ or $`5`$ strictly inside that interval, followed by the factor $`2`$ at its right endpoint. There is at most one power of each odd prime: successive powers have ratio greater than two. Let $`I_a`$ list the pairs $`(p,e)`$ with $`p\in\{3,5\}`$ and $`2^a<p^e<2^{a+1}`$, ordered by the value $`p^e`$.
 
 <div id="long269:res:dyadic-alphabet" class="proposition">
-<p class="evidence-marks"><a href="https://github.com/wcook04/plectis-erdos/blob/b4d9b60327e3c4d4cc50acb37e62268788cd77e0/evidence/erdos269-running-lcm-reasoning-surface.md#long269-res-dyadic-alphabet">Lean</a> · <a href="https://github.com/wcook04/plectis-erdos/blob/b4d9b60327e3c4d4cc50acb37e62268788cd77e0/evidence/erdos269-running-lcm-reasoning-surface.md#long269-res-dyadic-alphabet-comparator">Comparator</a></p>
+<p class="evidence-marks"><a href="https://github.com/wcook04/plectis-erdos/blob/462b2df00db7472239f15514c43533f2fa417a59/evidence/erdos269-running-lcm-reasoning-surface.md#long269-res-dyadic-alphabet">Lean</a> · <a href="https://github.com/wcook04/plectis-erdos/blob/462b2df00db7472239f15514c43533f2fa417a59/evidence/erdos269-running-lcm-reasoning-surface.md#long269-res-dyadic-alphabet-comparator">Comparator</a></p>
 
-**Proposition 28** (four possible bases). *For every $`a`$,*
+**Proposition 31** (four possible bases). *For every $`a`$,*
 
 <a id="long269:eq:dyadic-alphabet"></a>
 
@@ -1293,9 +1370,9 @@ To compute $`m_a`$ in general, count the smooth numbers before each prime-power 
 The first difference counts the whole block; each later difference counts its points strictly before the indicated jump. The proof below justifies these weights, establishes convergence and derives the tail identities.
 
 <div id="long269:res:actual-orbit" class="theorem">
-<p class="evidence-marks"><a href="https://github.com/wcook04/plectis-erdos/blob/436f55ebdafa67e4af0fff79f621c13f2ded12bf/lean/ErdosProblems/Erdos269/PaperR7SeriesIdentification.lean#L189">Lean</a> · <a href="https://github.com/wcook04/plectis-erdos/blob/b4d9b60327e3c4d4cc50acb37e62268788cd77e0/evidence/erdos269-running-lcm-reasoning-surface.md#long269-res-actual-orbit-comparator">Comparator</a></p>
+<p class="evidence-marks"><a href="https://github.com/wcook04/plectis-erdos/blob/436f55ebdafa67e4af0fff79f621c13f2ded12bf/lean/ErdosProblems/Erdos269/PaperR7SeriesIdentification.lean#L189">Lean</a> · <a href="https://github.com/wcook04/plectis-erdos/blob/462b2df00db7472239f15514c43533f2fa417a59/evidence/erdos269-running-lcm-reasoning-surface.md#long269-res-actual-orbit-comparator">Comparator</a></p>
 
-**Theorem 29** (the tail recurrence). *The block masses are summable and $`S=\sum_{a\ge0}s_a`$. For every $`a\ge0`$,*
+**Theorem 32** (the tail recurrence). *The block masses are summable and $`S=\sum_{a\ge0}s_a`$. For every $`a\ge0`$,*
 
 <a id="long269:eq:shell-digit-identity"></a>
 
@@ -1334,9 +1411,9 @@ At $`a=0`$ the block is the single point $`1`$, giving $`m_0=1`$. Positivity fol
 For estimates, it is useful to count by the odd part $`3^j5^k`$ instead. Each such part below $`2^{a+1}`$ has exactly one power-of-two multiple in $`[2^a,2^{a+1})`$. This turns the same numerator into a two-dimensional count, with weights determined by the remaining odd-prime jumps.
 
 <div id="long269:res:literal-triangle" class="lemma">
-<p class="evidence-marks"><a href="https://github.com/wcook04/plectis-erdos/blob/436f55ebdafa67e4af0fff79f621c13f2ded12bf/lean/ErdosProblems/Erdos269/PaperCompleteR20/LiteralTriangleReal.lean#L193">Lean</a> · <a href="https://github.com/wcook04/plectis-erdos/blob/b4d9b60327e3c4d4cc50acb37e62268788cd77e0/evidence/erdos269-running-lcm-reasoning-surface.md#long269-res-literal-triangle-comparator">Comparator</a></p>
+<p class="evidence-marks"><a href="https://github.com/wcook04/plectis-erdos/blob/436f55ebdafa67e4af0fff79f621c13f2ded12bf/lean/ErdosProblems/Erdos269/PaperCompleteR20/LiteralTriangleReal.lean#L193">Lean</a> · <a href="https://github.com/wcook04/plectis-erdos/blob/462b2df00db7472239f15514c43533f2fa417a59/evidence/erdos269-running-lcm-reasoning-surface.md#long269-res-literal-triangle-comparator">Comparator</a></p>
 
-**Lemma 30** (the block numerator as a weighted lattice count). *Put $`\lambda_3=\log_2 3`$, $`\lambda_5=\log_2 5`$ and $`\theta_p=1/\lambda_p`$ for $`p=3,5`$. For $`j,k\ge0`$ write $`w_{j,k}=j\lambda_3+k\lambda_5`$ and $`t_{j,k}=\{w_{j,k}\}`$. The block numerator is*
+**Lemma 33** (the block numerator as a weighted lattice count). *Put $`\lambda_3=\log_2 3`$, $`\lambda_5=\log_2 5`$ and $`\theta_p=1/\lambda_p`$ for $`p=3,5`$. For $`j,k\ge0`$ write $`w_{j,k}=j\lambda_3+k\lambda_5`$ and $`t_{j,k}=\{w_{j,k}\}`$. The block numerator is*
 ``` math
 m_a=\sum_{\substack{j,k\ge0\\w_{j,k}<a+1}}
  3^{\lfloor(a+1)\theta_3\rfloor-\lfloor(a+t_{j,k})\theta_3\rfloor}
@@ -1363,9 +1440,9 @@ The quadratic order comes from the size of the triangle, not from a polynomial f
 The recurrence also restricts how persistently a nonintegral tail can approach the integers. The following alternative uses only the integer coefficients and the bounds $`2\le b_a\le30`$.
 
 <div id="long269:res:actual-dichotomy" class="proposition">
-<p class="evidence-marks"><a href="https://github.com/wcook04/plectis-erdos/blob/436f55ebdafa67e4af0fff79f621c13f2ded12bf/lean/ErdosProblems/Erdos269/PaperR7ActualOrbit.lean#L132">Lean</a> · <a href="https://github.com/wcook04/plectis-erdos/blob/b4d9b60327e3c4d4cc50acb37e62268788cd77e0/evidence/erdos269-running-lcm-reasoning-surface.md#long269-res-actual-dichotomy-comparator">Comparator</a></p>
+<p class="evidence-marks"><a href="https://github.com/wcook04/plectis-erdos/blob/436f55ebdafa67e4af0fff79f621c13f2ded12bf/lean/ErdosProblems/Erdos269/PaperR7ActualOrbit.lean#L132">Lean</a> · <a href="https://github.com/wcook04/plectis-erdos/blob/462b2df00db7472239f15514c43533f2fa417a59/evidence/erdos269-running-lcm-reasoning-surface.md#long269-res-actual-dichotomy-comparator">Comparator</a></p>
 
-**Proposition 31** (integer tails or repeated separation from the integers). *For every integer $`B\ge1`$, either $`BX_a\in\mathbb{Z}`$ for some $`a\ge0`$ and every later $`a`$, or for every $`a_0`$ there is $`a\ge a_0`$ with $`|BX_a-z|\ge1/31`$ for every $`z\in\mathbb{Z}`$.*
+**Proposition 34** (integer tails or repeated separation from the integers). *For every integer $`B\ge1`$, either $`BX_a\in\mathbb{Z}`$ for some $`a\ge0`$ and every later $`a`$, or for every $`a_0`$ there is $`a\ge a_0`$ with $`|BX_a-z|\ge1/31`$ for every $`z\in\mathbb{Z}`$.*
 
 </div>
 
@@ -1384,7 +1461,7 @@ The proposition does not determine which alternative holds for the tails of $`S`
 ```
 Indeed, apply the proof above to $`Bh_a\xi`$, whose successive terms are related by multiplication by $`b_a`$. Convergence of the distances forces $`Bh_A\xi\in\mathbb{Z}`$ for some $`A\ge1`$. Since $`h_A`$ has no prime factors outside $`2,3,5`$, this gives membership in the right-hand side. Conversely, every fixed product of powers of $`2,3,5`$ eventually divides $`h_a`$, so every member of the right-hand side gives integral values for all large $`a`$.
 
-Separation from the integers for one multiplier does not prove irrationality. For example, $`\xi=1/7`$ satisfies $`\operatorname{dist}(h_a\xi,\mathbb{Z})\ge1/7`$ for every $`a\ge1`$, because $`7\nmid h_a`$; with $`B=7`$ the values $`Bh_a\xi`$ are all integers. For $`S`$, the denominator clearing in Theorem [34](#long269%3Ares%3Aactual-cancellation) below shows which multipliers matter: the integral alternative for the actual tails must be excluded for every $`B\ge1`$ coprime to $`30`$, not merely for $`B=1`$.
+Separation from the integers for one multiplier does not prove irrationality. For example, $`\xi=1/7`$ satisfies $`\operatorname{dist}(h_a\xi,\mathbb{Z})\ge1/7`$ for every $`a\ge1`$, because $`7\nmid h_a`$; with $`B=7`$ the values $`Bh_a\xi`$ are all integers. For $`S`$, the denominator clearing in Theorem [37](#long269%3Ares%3Aactual-cancellation) below shows which multipliers matter: the integral alternative for the actual tails must be excluded for every $`B\ge1`$ coprime to $`30`$, not merely for $`B=1`$.
 
 <a id="long269:sec:actual-orbit"></a>
 
@@ -1404,9 +1481,9 @@ Q(n)=\frac{n^2+8n+18}{9}.
 ```
 
 <div id="long269:res:actual-tail-bound" class="theorem">
-<p class="evidence-marks"><a href="https://github.com/wcook04/plectis-erdos/blob/436f55ebdafa67e4af0fff79f621c13f2ded12bf/lean/ErdosProblems/Erdos269/PaperR8RankMajorant.lean#L357">Lean</a> · <a href="https://github.com/wcook04/plectis-erdos/blob/b4d9b60327e3c4d4cc50acb37e62268788cd77e0/evidence/erdos269-running-lcm-reasoning-surface.md#long269-res-actual-tail-bound-comparator">Comparator</a></p>
+<p class="evidence-marks"><a href="https://github.com/wcook04/plectis-erdos/blob/436f55ebdafa67e4af0fff79f621c13f2ded12bf/lean/ErdosProblems/Erdos269/PaperR8RankMajorant.lean#L357">Lean</a> · <a href="https://github.com/wcook04/plectis-erdos/blob/462b2df00db7472239f15514c43533f2fa417a59/evidence/erdos269-running-lcm-reasoning-surface.md#long269-res-actual-tail-bound-comparator">Comparator</a></p>
 
-**Theorem 32** (a quadratic upper bound). *For every $`a\ge0`$, $`0<X_a\le Q(n_a)`$.*
+**Theorem 35** (a quadratic upper bound). *For every $`a\ge0`$, $`0<X_a\le Q(n_a)`$.*
 
 </div>
 
@@ -1442,7 +1519,7 @@ The quadratic order is also necessary. The positive next tail and the recurrence
 ``` math
 X_a=\frac{m_a+X_{a+1}}{b_a}>\frac{m_a}{b_a}\ge\frac{m_a}{30}.
 ```
-The lower bound of Lemma [30](#long269%3Ares%3Aliteral-triangle), together with $`n_a\le3a`$, therefore gives $`X_a=\Theta((a+1)^2)`$. In particular, the normalised tails are not uniformly bounded. This order estimate does not assert an asymptotic constant or optimality of $`Q`$.
+The lower bound of Lemma [33](#long269%3Ares%3Aliteral-triangle), together with $`n_a\le3a`$, therefore gives $`X_a=\Theta((a+1)^2)`$. In particular, the normalised tails are not uniformly bounded. This order estimate does not assert an asymptotic constant or optimality of $`Q`$.
 
 The bound is used at the endpoint of a segment, where the natural index is the positive prime-power jump count strictly below the cutoff. Put
 
@@ -1469,9 +1546,9 @@ the equality holding for $`a\ge1`$ because the powers of $`2`$ below $`2^{a}`$ n
 The strict cutoff in [\[long269:eq:endpoint-index\]](#long269%3Aeq%3Aendpoint-index) is $`2^a`$. There are two distinct uses of the bound: $`BX_a\le BQ(n_a)`$ holds for the actual real tails, whereas $`BX_a\le K(B,a)`$ follows only when $`BX_a`$ is integral. For example, $`Q(n_3)=83/9`$ gives the integer bound $`K(1,3)=9`$, not an upper bound of $`9`$ for an arbitrary real quantity below $`83/9`$. The short paper instead uses $`K_{\rm short}(B,a)=90B(a+1)^2`$, valid without integrality. Here $`K`$ always means [\[long269:eq:actual-bound\]](#long269%3Aeq%3Aactual-bound); either bound may be used in the residue contradiction.
 
 <div id="long269:res:all-scale-lattice" class="lemma">
-<p class="evidence-marks"><a href="https://github.com/wcook04/plectis-erdos/blob/436f55ebdafa67e4af0fff79f621c13f2ded12bf/lean/ErdosProblems/Erdos269/PaperCompleteR20/BoundedLatticeCollision.lean#L56">Lean</a> · <a href="https://github.com/wcook04/plectis-erdos/blob/b4d9b60327e3c4d4cc50acb37e62268788cd77e0/evidence/erdos269-running-lcm-reasoning-surface.md#long269-res-all-scale-lattice-comparator">Comparator</a></p>
+<p class="evidence-marks"><a href="https://github.com/wcook04/plectis-erdos/blob/436f55ebdafa67e4af0fff79f621c13f2ded12bf/lean/ErdosProblems/Erdos269/PaperCompleteR20/BoundedLatticeCollision.lean#L56">Lean</a> · <a href="https://github.com/wcook04/plectis-erdos/blob/462b2df00db7472239f15514c43533f2fa417a59/evidence/erdos269-running-lcm-reasoning-surface.md#long269-res-all-scale-lattice-comparator">Comparator</a></p>
 
-**Lemma 33** (finite denominator clearing). *For all integers $`0\le u\le b`$ the sum over the segment $`h_b\sum_{a=u}^{b-1}s_a`$ is a natural number. If $`S=N/D`$ with $`N\in\mathbb{Z}`$ and $`D\in\mathbb{N}_{>0}`$, then $`DX_a\in\mathbb{Z}`$ for every $`a\ge1`$, and there are indices $`1\le i<j\le D+1`$ for which $`X_i-X_j\in\mathbb{Z}`$.*
+**Lemma 36** (finite denominator clearing). *For all integers $`0\le u\le b`$ the sum over the segment $`h_b\sum_{a=u}^{b-1}s_a`$ is a natural number. If $`S=N/D`$ with $`N\in\mathbb{Z}`$ and $`D\in\mathbb{N}_{>0}`$, then $`DX_a\in\mathbb{Z}`$ for every $`a\ge1`$, and there are indices $`1\le i<j\le D+1`$ for which $`X_i-X_j\in\mathbb{Z}`$.*
 
 </div>
 
@@ -1488,9 +1565,9 @@ Among $`D+1`$ of these integers two share a residue modulo $`D`$, and the corres
 The strict upper endpoint is what permits division by two. A cutoff including $`2^b`$ would not clear its term at the normalising factor $`h_b=P_b/2`$. The pigeonhole argument identifies two tails modulo $`\mathbb{Z}`$, not two equal tails. Since $`X_a`$ is unbounded, the lattice condition does not force the exact repetition used in the distinct-value proof.
 
 <div id="long269:res:actual-cancellation" class="theorem">
-<p class="evidence-marks"><a href="https://github.com/wcook04/plectis-erdos/blob/b4d9b60327e3c4d4cc50acb37e62268788cd77e0/evidence/erdos269-running-lcm-reasoning-surface.md#long269-res-actual-cancellation">Lean</a> · <a href="https://github.com/wcook04/plectis-erdos/blob/b4d9b60327e3c4d4cc50acb37e62268788cd77e0/evidence/erdos269-running-lcm-reasoning-surface.md#long269-res-actual-cancellation-comparator">Comparator</a></p>
+<p class="evidence-marks"><a href="https://github.com/wcook04/plectis-erdos/blob/462b2df00db7472239f15514c43533f2fa417a59/evidence/erdos269-running-lcm-reasoning-surface.md#long269-res-actual-cancellation">Lean</a> · <a href="https://github.com/wcook04/plectis-erdos/blob/462b2df00db7472239f15514c43533f2fa417a59/evidence/erdos269-running-lcm-reasoning-surface.md#long269-res-actual-cancellation-comparator">Comparator</a></p>
 
-**Theorem 34** (rationality gives positive integer tails). *<span id="long269:res:lead-carry-bridge" label="long269:res:lead-carry-bridge"></span> <span id="long269:res:actual-carry-bound" label="long269:res:actual-carry-bound"></span><span id="long269:res:denominator-reduction" label="long269:res:denominator-reduction"></span> Suppose $`S=N/D`$ with $`N\in\mathbb{Z}`$, $`D\in\mathbb{N}_{>0}`$, and write*
+**Theorem 37** (rationality gives positive integer tails). *<span id="long269:res:lead-carry-bridge" label="long269:res:lead-carry-bridge"></span> <span id="long269:res:actual-carry-bound" label="long269:res:actual-carry-bound"></span><span id="long269:res:denominator-reduction" label="long269:res:denominator-reduction"></span> Suppose $`S=N/D`$ with $`N\in\mathbb{Z}`$, $`D\in\mathbb{N}_{>0}`$, and write*
 ``` math
 D=2^{u}3^{v}5^{w}B,\qquad u,v,w\in\mathbb{N},\quad B\in\mathbb{N}_{>0},\quad\gcd(B,30)=1,
  \qquad a_D=u+1+2v+3w .
@@ -1504,7 +1581,7 @@ d_{a+1}=b_ad_a-Bm_a,\qquad 1\le d_a\le K(B,a)\le90B(a+1)^{2} .
 
 <div class="proof">
 
-*Proof.* Let $`M=2^{u}3^{v}5^{w}`$. For $`a\ge a_D`$ we have $`2^{a}\ge2^{u+1}`$, $`2^{a}\ge3^{v}`$ and $`2^{a}\ge5^{w}`$, using $`3<2^{2}`$ and $`5<2^{3}`$; hence $`M\mid h_a`$. By Lemma [33](#long269%3Ares%3Aall-scale-lattice), $`X_a`$ differs from $`h_aN/D`$ by an integer. Since $`M\mid h_a`$ and $`D=MB`$, multiplying by $`B`$ shows that $`BX_a`$ is an integer. Positivity and the recurrence come from [\[long269:eq:shell-digit-identity\]](#long269%3Aeq%3Ashell-digit-identity), and the upper bound is Theorem [32](#long269%3Ares%3Aactual-tail-bound) with the floor taken, since $`d_a`$ is an integer at most $`BQ(n_a)`$. Finally $`n_a\le3a`$, so $`Q(n_a)\le a^{2}+\tfrac83a+2\le90(a+1)^{2}`$. ◻
+*Proof.* Let $`M=2^{u}3^{v}5^{w}`$. For $`a\ge a_D`$ we have $`2^{a}\ge2^{u+1}`$, $`2^{a}\ge3^{v}`$ and $`2^{a}\ge5^{w}`$, using $`3<2^{2}`$ and $`5<2^{3}`$; hence $`M\mid h_a`$. By Lemma [36](#long269%3Ares%3Aall-scale-lattice), $`X_a`$ differs from $`h_aN/D`$ by an integer. Since $`M\mid h_a`$ and $`D=MB`$, multiplying by $`B`$ shows that $`BX_a`$ is an integer. Positivity and the recurrence come from [\[long269:eq:shell-digit-identity\]](#long269%3Aeq%3Ashell-digit-identity), and the upper bound is Theorem [35](#long269%3Ares%3Aactual-tail-bound) with the floor taken, since $`d_a`$ is an integer at most $`BQ(n_a)`$. Finally $`n_a\le3a`$, so $`Q(n_a)\le a^{2}+\tfrac83a+2\le90(a+1)^{2}`$. ◻
 
 </div>
 
@@ -1515,9 +1592,9 @@ The factorisation restricts no possible denominator: remove its powers of $`2`$,
 </div>
 
 <div id="long269:res:exact-denominator" class="proposition">
-<p class="evidence-marks"><a href="https://github.com/wcook04/plectis-erdos/blob/b4d9b60327e3c4d4cc50acb37e62268788cd77e0/evidence/erdos269-running-lcm-reasoning-surface.md#long269-res-exact-denominator">Lean</a> · <a href="https://github.com/wcook04/plectis-erdos/blob/b4d9b60327e3c4d4cc50acb37e62268788cd77e0/evidence/erdos269-running-lcm-reasoning-surface.md#long269-res-exact-denominator-comparator">Comparator</a></p>
+<p class="evidence-marks"><a href="https://github.com/wcook04/plectis-erdos/blob/462b2df00db7472239f15514c43533f2fa417a59/evidence/erdos269-running-lcm-reasoning-surface.md#long269-res-exact-denominator">Lean</a> · <a href="https://github.com/wcook04/plectis-erdos/blob/462b2df00db7472239f15514c43533f2fa417a59/evidence/erdos269-running-lcm-reasoning-surface.md#long269-res-exact-denominator-comparator">Comparator</a></p>
 
-**Proposition 35** (exact denominators and minimal clearing). *Suppose $`S=N/(MB)`$ is in lowest terms, with $`M=2^u3^v5^w`$ and $`\gcd(B,30)=1`$. For every $`a\ge1`$,*
+**Proposition 38** (exact denominators and minimal clearing). *Suppose $`S=N/(MB)`$ is in lowest terms, with $`M=2^u3^v5^w`$ and $`\gcd(B,30)=1`$. For every $`a\ge1`$,*
 ``` math
 \operatorname{den}(X_a)=\frac{MB}{\gcd(M,h_a)},\qquad
  \operatorname{den}(BX_a)=\frac{M}{\gcd(M,h_a)}.
@@ -1532,7 +1609,7 @@ a_* =\min\{a\ge1:2^a\ge\max(2^{u+1},3^v,5^w)\}\le a_D,
 
 <div class="proof">
 
-*Proof.* The finite prefix clears at $`h_a`$, so Lemma [33](#long269%3Ares%3Aall-scale-lattice) gives $`X_a-h_aN/(MB)\in\mathbb Z`$. Since $`\gcd(N,MB)=1`$ and every prime factor of $`h_a`$ is in $`\{2,3,5\}`$, cancellation removes exactly $`\gcd(M,h_a)`$ from the denominator. Multiplication by $`B`$ gives the second formula. Now $`M\mid h_a`$ means $`a-1\ge u`$, $`\lfloor\log_3 2^a\rfloor\ge v`$ and $`\lfloor\log_5 2^a\rfloor\ge w`$, precisely the three integer inequalities. All three persist when $`a`$ increases, giving the first and every later integral reduced tail. The earlier bounds $`3<4`$ and $`5<8`$ give $`a_*\le a_D`$. ◻
+*Proof.* The finite prefix clears at $`h_a`$, so Lemma [36](#long269%3Ares%3Aall-scale-lattice) gives $`X_a-h_aN/(MB)\in\mathbb Z`$. Since $`\gcd(N,MB)=1`$ and every prime factor of $`h_a`$ is in $`\{2,3,5\}`$, cancellation removes exactly $`\gcd(M,h_a)`$ from the denominator. Multiplication by $`B`$ gives the second formula. Now $`M\mid h_a`$ means $`a-1\ge u`$, $`\lfloor\log_3 2^a\rfloor\ge v`$ and $`\lfloor\log_5 2^a\rfloor\ge w`$, precisely the three integer inequalities. All three persist when $`a`$ increases, giving the first and every later integral reduced tail. The earlier bounds $`3<4`$ and $`5<8`$ give $`a_*\le a_D`$. ◻
 
 </div>
 
@@ -1541,9 +1618,9 @@ For example, a hypothetical reduced denominator $`2^3 3^2 5\cdot7`$ would requir
 The recurrence preserves integrality forward. Its homogeneous equation also determines how fast two distinct solutions separate.
 
 <div id="long269:res:pinning" class="proposition">
-<p class="evidence-marks"><a href="https://github.com/wcook04/plectis-erdos/blob/436f55ebdafa67e4af0fff79f621c13f2ded12bf/lean/ErdosProblems/Erdos269/PaperCompleteR20/EightScaleRigidity.lean#L77">Lean</a> · <a href="https://github.com/wcook04/plectis-erdos/blob/b4d9b60327e3c4d4cc50acb37e62268788cd77e0/evidence/erdos269-running-lcm-reasoning-surface.md#long269-res-pinning-comparator">Comparator</a></p>
+<p class="evidence-marks"><a href="https://github.com/wcook04/plectis-erdos/blob/436f55ebdafa67e4af0fff79f621c13f2ded12bf/lean/ErdosProblems/Erdos269/PaperCompleteR20/EightScaleRigidity.lean#L77">Lean</a> · <a href="https://github.com/wcook04/plectis-erdos/blob/462b2df00db7472239f15514c43533f2fa417a59/evidence/erdos269-running-lcm-reasoning-surface.md#long269-res-pinning-comparator">Comparator</a></p>
 
-**Proposition 36** (propagation of integrality and uniqueness of a small solution). *For every $`a`$, $`X_a=(m_a+X_{a+1})/b_a>0`$, and if $`X_a\in\mathbb{Z}`$ then $`X_n\in\mathbb{Z}`$ for every $`n\ge a`$. Moreover, fix $`A`$, a positive width function $`w`$ with $`w(A+k)/8^{k}\to0`$, and a real sequence $`(y_n)_{n\ge A}`$ satisfying $`y_{n+1}=b_ny_n-m_n`$. If $`y_n`$ and $`X_n`$ both lie in $`(m_n/b_n,\;m_n/b_n+w(n)]`$ for every $`n\ge A`$, then $`y_A=X_A`$.*
+**Proposition 39** (propagation of integrality and uniqueness of a small solution). *For every $`a`$, $`X_a=(m_a+X_{a+1})/b_a>0`$, and if $`X_a\in\mathbb{Z}`$ then $`X_n\in\mathbb{Z}`$ for every $`n\ge a`$. Moreover, fix $`A`$, a positive width function $`w`$ with $`w(A+k)/8^{k}\to0`$, and a real sequence $`(y_n)_{n\ge A}`$ satisfying $`y_{n+1}=b_ny_n-m_n`$. If $`y_n`$ and $`X_n`$ both lie in $`(m_n/b_n,\;m_n/b_n+w(n)]`$ for every $`n\ge A`$, then $`y_A=X_A`$.*
 
 </div>
 
@@ -1563,12 +1640,12 @@ Subtracting the recurrence for $`BX_a`$ proves the identity. Since $`X_a=O((a+1)
 
 ## A bound using the order of the jumps
 
-The bound in Theorem [32](#long269%3Ares%3Aactual-tail-bound) uses only the fact that every new prime factor is at least $`2`$. Successive powers of $`2`$ cannot continue indefinitely without a power of $`3`$ between them. Incorporating that restriction improves the geometric majorant.
+The bound in Theorem [35](#long269%3Ares%3Aactual-tail-bound) uses only the fact that every new prime factor is at least $`2`$. Successive powers of $`2`$ cannot continue indefinitely without a power of $`3`$ between them. Incorporating that restriction improves the geometric majorant.
 
 <div id="long269:res:jump-constrained-bound" class="proposition">
-<p class="evidence-marks"><a href="https://github.com/wcook04/plectis-erdos/blob/436f55ebdafa67e4af0fff79f621c13f2ded12bf/lean/ErdosProblems/Erdos269/ActualSharpTailMajorantR10.lean#L339">Lean</a> · <a href="https://github.com/wcook04/plectis-erdos/blob/b4d9b60327e3c4d4cc50acb37e62268788cd77e0/evidence/erdos269-running-lcm-reasoning-surface.md#long269-res-jump-constrained-bound-comparator">Comparator</a></p>
+<p class="evidence-marks"><a href="https://github.com/wcook04/plectis-erdos/blob/436f55ebdafa67e4af0fff79f621c13f2ded12bf/lean/ErdosProblems/Erdos269/ActualSharpTailMajorantR10.lean#L339">Lean</a> · <a href="https://github.com/wcook04/plectis-erdos/blob/462b2df00db7472239f15514c43533f2fa417a59/evidence/erdos269-running-lcm-reasoning-surface.md#long269-res-jump-constrained-bound-comparator">Comparator</a></p>
 
-**Proposition 37** (a smaller quadratic bound). *For every $`a\ge0`$,*
+**Proposition 40** (a smaller quadratic bound). *For every $`a\ge0`$,*
 ``` math
 0<X_a\le\widetilde Q(n_a)<Q(n_a),\qquad
  \widetilde Q(n)=\frac{1210n^2+9130n+18847}{11979}.
@@ -1592,7 +1669,7 @@ Now $`d(3m)=12^m`$, $`d(3m+1)=2\cdot12^m`$ and $`d(3m+2)=6\cdot12^m`$. Grouping 
 
 </div>
 
-The estimate uses the original block multiplicities and the order of the prime-power jumps. It is not a bound for an arbitrary recurrence with the same bases. For an integral $`BX_a`$, the bound can be rounded down to $`\lfloor B\widetilde Q(n_a)\rfloor`$. This improves the bound available in a rationality contradiction. Theorem [39](#long269%3Ares%3Aactual-escape-endpoint) and the recorded finite tests use $`K`$, not this smaller bound. No optimality claim is made for either quadratic bound.
+The estimate uses the original block multiplicities and the order of the prime-power jumps. It is not a bound for an arbitrary recurrence with the same bases. For an integral $`BX_a`$, the bound can be rounded down to $`\lfloor B\widetilde Q(n_a)\rfloor`$. This improves the bound available in a rationality contradiction. Theorem [42](#long269%3Ares%3Aactual-escape-endpoint) and the recorded finite tests use $`K`$, not this smaller bound. No optimality claim is made for either quadratic bound.
 
 Section [10](#long269%3Asec%3Aescape) explains how the smaller bound can also replace $`K`$ in the residue argument.
 
@@ -1686,9 +1763,9 @@ for any sequence satisfying $`d_{n+1}=b_nd_n-Bm_n`$. Since $`b_a=P_{a+1}/P_a`$, 
 Thus the accumulated numerator records a finite part of the original reciprocal sum, in the same normalisation as the starting tail. No assumption of rationality or integrality is used in these identities. The previously proved bounds $`8^a/15<P_a\le8^a`$ also give $`W_{\ell,h}>8^h/15`$. For a positive integer $`C`$ and an integer $`N`$, use $`\operatorname{lpr}_C(N)=1+((N-1)\bmod C)\in\{1,\ldots,C\}`$. In particular $`\operatorname{lpr}_C(0)=C`$. Positivity of this representative is what allows comparison with a positive integer tail.
 
 <div id="long269:res:consumer" class="proposition">
-<p class="evidence-marks"><a href="https://github.com/wcook04/plectis-erdos/blob/436f55ebdafa67e4af0fff79f621c13f2ded12bf/lean/ErdosProblems/Erdos269/ResidueEscape.lean#L110">Lean</a> · <a href="https://github.com/wcook04/plectis-erdos/blob/b4d9b60327e3c4d4cc50acb37e62268788cd77e0/evidence/erdos269-running-lcm-reasoning-surface.md#long269-res-consumer-comparator">Comparator</a></p>
+<p class="evidence-marks"><a href="https://github.com/wcook04/plectis-erdos/blob/436f55ebdafa67e4af0fff79f621c13f2ded12bf/lean/ErdosProblems/Erdos269/ResidueEscape.lean#L110">Lean</a> · <a href="https://github.com/wcook04/plectis-erdos/blob/462b2df00db7472239f15514c43533f2fa417a59/evidence/erdos269-running-lcm-reasoning-surface.md#long269-res-consumer-comparator">Comparator</a></p>
 
-**Proposition 38** (least positive residues). *Let $`C>0`$ and let $`c`$ be an integer with $`0<c`$ and $`|c|\le K`$. If $`c\equiv N\pmod C`$ and $`K<\operatorname{lpr}_C(N)`$, then the hypotheses are contradictory.*
+**Proposition 41** (least positive residues). *Let $`C>0`$ and let $`c`$ be an integer with $`0<c`$ and $`|c|\le K`$. If $`c\equiv N\pmod C`$ and $`K<\operatorname{lpr}_C(N)`$, then the hypotheses are contradictory.*
 
 </div>
 
@@ -1724,9 +1801,9 @@ A residue exceeding $`K`$ says exactly that this interval contains no integer. T
 The two hypotheses on $`G`$ in the next theorem serve different purposes. Domination of $`K`$ lets a residue above $`G`$ exclude a positive integer tail. The limit $`G(B,a)/8^a\to0`$ lets every sufficiently long segment from a fixed nonintegral start overtake $`G`$. It is a sufficient growth condition, not a necessary one: if only existence of a segment is required, a subsequence of small endpoint bounds can suffice, as we prove below. The stated theorem already covers every polynomial upper bound that dominates $`K`$, and also $`\max\{K(B,a),\lceil B\rho^a\rceil\}`$ for $`1<\rho<8`$. The zero bound fails to control the possible integer tail.
 
 <div id="long269:res:actual-escape-endpoint" class="theorem">
-<p class="evidence-marks"><a href="https://github.com/wcook04/plectis-erdos/blob/436f55ebdafa67e4af0fff79f621c13f2ded12bf/lean/ErdosProblems/Erdos269/PaperCompleteR20/OcticEscapeWhole.lean#L50">Lean</a> · <a href="https://github.com/wcook04/plectis-erdos/blob/b4d9b60327e3c4d4cc50acb37e62268788cd77e0/evidence/erdos269-running-lcm-reasoning-surface.md#long269-res-actual-escape-endpoint-comparator">Comparator</a></p>
+<p class="evidence-marks"><a href="https://github.com/wcook04/plectis-erdos/blob/436f55ebdafa67e4af0fff79f621c13f2ded12bf/lean/ErdosProblems/Erdos269/PaperCompleteR20/OcticEscapeWhole.lean#L50">Lean</a> · <a href="https://github.com/wcook04/plectis-erdos/blob/462b2df00db7472239f15514c43533f2fa417a59/evidence/erdos269-running-lcm-reasoning-surface.md#long269-res-actual-escape-endpoint-comparator">Comparator</a></p>
 
-**Theorem 39** (a residue criterion for every dominating bound of size $`o(8^a)`$). *<span id="long269:res:lead-escape-equivalence" label="long269:res:lead-escape-equivalence"></span><span id="long269:res:windowconsumer" label="long269:res:windowconsumer"></span> Let $`G:\mathbb{N}_{>0}\times\mathbb{N}\to\mathbb{N}`$ satisfy $`K(B,a)\le G(B,a)`$ for all $`B`$ and $`a`$, and $`G(B,a)/8^{a}\to0`$ as $`a\to\infty`$ for each fixed $`B`$. Then*
+**Theorem 42** (a residue criterion for every dominating bound of size $`o(8^a)`$). *<span id="long269:res:lead-escape-equivalence" label="long269:res:lead-escape-equivalence"></span><span id="long269:res:windowconsumer" label="long269:res:windowconsumer"></span> Let $`G:\mathbb{N}_{>0}\times\mathbb{N}\to\mathbb{N}`$ satisfy $`K(B,a)\le G(B,a)`$ for all $`B`$ and $`a`$, and $`G(B,a)/8^{a}\to0`$ as $`a\to\infty`$ for each fixed $`B`$. Then*
 ``` math
 \mathsf E(G)\quad\Longleftrightarrow\quad S\notin\mathbb{Q}.
 ```
@@ -1736,7 +1813,7 @@ The two hypotheses on $`G`$ in the next theorem serve different purposes. Domina
 
 <div class="proof">
 
-*Proof.* Suppose $`\mathsf E(G)`$ and suppose $`S=N/D`$ were rational. Theorem [34](#long269%3Ares%3Aactual-cancellation) supplies $`B\ge1`$ coprime to $`30`$, an onset $`a_D`$, and positive integers $`d_a=BX_a\le K(B,a)\le G(B,a)`$ for $`a\ge a_D`$ satisfying the cleared recurrence. Apply [\[long269:eq:actual-escape\]](#long269%3Aeq%3Aactual-escape) with $`a_0=a_D`$ to obtain a segment $`(\ell,h)`$ with $`\ell\ge a_D`$. By [\[long269:eq:window-identity\]](#long269%3Aeq%3Awindow-identity), $`d_{\ell+h}\equiv-BF_{\ell,h}`$ modulo $`W_{\ell,h}`$, while $`0<d_{\ell+h}\le G(B,\ell+h)<\operatorname{lpr}_{W_{\ell,h}}(-BF_{\ell,h})`$. Proposition [38](#long269%3Ares%3Aconsumer) is the contradiction, so $`S`$ is irrational.
+*Proof.* Suppose $`\mathsf E(G)`$ and suppose $`S=N/D`$ were rational. Theorem [37](#long269%3Ares%3Aactual-cancellation) supplies $`B\ge1`$ coprime to $`30`$, an onset $`a_D`$, and positive integers $`d_a=BX_a\le K(B,a)\le G(B,a)`$ for $`a\ge a_D`$ satisfying the cleared recurrence. Apply [\[long269:eq:actual-escape\]](#long269%3Aeq%3Aactual-escape) with $`a_0=a_D`$ to obtain a segment $`(\ell,h)`$ with $`\ell\ge a_D`$. By [\[long269:eq:window-identity\]](#long269%3Aeq%3Awindow-identity), $`d_{\ell+h}\equiv-BF_{\ell,h}`$ modulo $`W_{\ell,h}`$, while $`0<d_{\ell+h}\le G(B,\ell+h)<\operatorname{lpr}_{W_{\ell,h}}(-BF_{\ell,h})`$. Proposition [41](#long269%3Ares%3Aconsumer) is the contradiction, so $`S`$ is irrational.
 
 Conversely suppose $`S\notin\mathbb{Q}`$, and fix $`B\ge1`$ coprime to $`30`$ and $`a_0\ge1`$. Set $`\ell=a_0`$ and $`\delta=\lceil BX_\ell\rceil-BX_\ell\in(0,1)`$; the prefix identity makes $`BX_\ell`$ irrational. For all sufficiently large $`h`$, $`0<\delta+BX_{\ell+h}/W_{\ell,h}<1`$, because $`X_{\ell+h}=O((\ell+h+1)^2)`$ and $`W_{\ell,h}>8^h/15`$ as shown above. The integer $`\lceil BX_\ell\rceil W_{\ell,h}-BF_{\ell,h}`$ is therefore exactly
 ``` math
@@ -1749,14 +1826,14 @@ For the two stated bounds, $`n_a\le3a`$ gives $`K(B,a)\le BQ(3a)\le90B(a+1)^2=K_
 
 </div>
 
-The domination assumption is sufficient, not asserted to be necessary for equivalence. In particular, Proposition [37](#long269%3Ares%3Ajump-constrained-bound) already supplies the smaller valid bound $`\lfloor B\widetilde Q(n_a)\rfloor`$. Replacing $`K`$ by that bound in the forward implication leaves the argument unchanged; the converse uses only $`G(B,a)=o(8^a)`$. The zero-bound example explains why a size comparison with the possible integer tail is needed in the contradiction, not why this particular $`K`$ is indispensable.
+The domination assumption is sufficient, not asserted to be necessary for equivalence. In particular, Proposition [40](#long269%3Ares%3Ajump-constrained-bound) already supplies the smaller valid bound $`\lfloor B\widetilde Q(n_a)\rfloor`$. Replacing $`K`$ by that bound in the forward implication leaves the argument unchanged; the converse uses only $`G(B,a)=o(8^a)`$. The zero-bound example explains why a size comparison with the possible integer tail is needed in the contradiction, not why this particular $`K`$ is indispensable.
 
 At a fixed start, the same identity distinguishes two behaviours. If $`BX_\ell`$ is nonintegral, the least positive residue eventually occupies a fixed positive fraction of the modulus. If $`BX_\ell`$ is integral, the residue eventually equals the normalised tail $`BX_{\ell+h}`$ itself. The next proposition gives both conclusions without assuming that $`S`$ is irrational.
 
 <div id="long269:res:residue-limit" class="proposition">
-<p class="evidence-marks"><a href="https://github.com/wcook04/plectis-erdos/blob/b4d9b60327e3c4d4cc50acb37e62268788cd77e0/evidence/erdos269-running-lcm-reasoning-surface.md#long269-res-residue-limit">Lean</a> · <a href="https://github.com/wcook04/plectis-erdos/blob/b4d9b60327e3c4d4cc50acb37e62268788cd77e0/evidence/erdos269-running-lcm-reasoning-surface.md#long269-res-residue-limit-comparator">Comparator</a></p>
+<p class="evidence-marks"><a href="https://github.com/wcook04/plectis-erdos/blob/462b2df00db7472239f15514c43533f2fa417a59/evidence/erdos269-running-lcm-reasoning-surface.md#long269-res-residue-limit">Lean</a> · <a href="https://github.com/wcook04/plectis-erdos/blob/462b2df00db7472239f15514c43533f2fa417a59/evidence/erdos269-running-lcm-reasoning-surface.md#long269-res-residue-limit-comparator">Comparator</a></p>
 
-**Proposition 40** (the fixed-start residue limit). *For fixed integers $`B,\ell\ge1`$, write*
+**Proposition 43** (the fixed-start residue limit). *For fixed integers $`B,\ell\ge1`$, write*
 ``` math
 R_h=\operatorname{lpr}_{W_{\ell,h}}(-BF_{\ell,h}).
 ```
@@ -1838,9 +1915,9 @@ For $`(W,F)=(6,4)`$, the possible residues are $`2`$ and $`4`$, attained at $`B=
 The growth scale in the preceding criterion comes from the running LCM formula. The elementary estimate $`W_{\ell,h}\ge2^h`$ would suffice for bounds $`G(B,a)=o(2^a)`$ with $`B`$ fixed; the exact formula gives $`W_{\ell,h}\asymp8^h`$ uniformly in $`\ell`$ and allows $`G(B,a)=o(8^a)`$. For an irrational $`S`$, the preceding lower-limit condition also covers dominating bounds outside these two classes. The same growth estimate will give a necessary lower bound on successful segment lengths.
 
 <div id="long269:res:window-growth" class="proposition">
-<p class="evidence-marks"><a href="https://github.com/wcook04/plectis-erdos/blob/436f55ebdafa67e4af0fff79f621c13f2ded12bf/lean/ErdosProblems/Erdos269/PaperR7WindowResults.lean#L196">Lean</a> · <a href="https://github.com/wcook04/plectis-erdos/blob/b4d9b60327e3c4d4cc50acb37e62268788cd77e0/evidence/erdos269-running-lcm-reasoning-surface.md#long269-res-window-growth-comparator">Comparator</a></p>
+<p class="evidence-marks"><a href="https://github.com/wcook04/plectis-erdos/blob/436f55ebdafa67e4af0fff79f621c13f2ded12bf/lean/ErdosProblems/Erdos269/PaperR7WindowResults.lean#L196">Lean</a> · <a href="https://github.com/wcook04/plectis-erdos/blob/462b2df00db7472239f15514c43533f2fa417a59/evidence/erdos269-running-lcm-reasoning-surface.md#long269-res-window-growth-comparator">Comparator</a></p>
 
-**Proposition 41** (growth of the product of consecutive bases). *Put $`\theta_3=\log_32`$ and $`\theta_5=\log_52`$. For all $`\ell\ge0`$ and $`h\ge1`$,*
+**Proposition 44** (growth of the product of consecutive bases). *Put $`\theta_3=\log_32`$ and $`\theta_5=\log_52`$. For all $`\ell\ge0`$ and $`h\ge1`$,*
 ``` math
 W_{\ell,h}=2^{h}\,
  3^{\lfloor(\ell+h)\theta_3\rfloor-\lfloor\ell\theta_3\rfloor}\,
@@ -1858,9 +1935,9 @@ W_{\ell,h}=2^{h}\,
 </div>
 
 <div id="long269:res:no-bounded-length" class="corollary">
-<p class="evidence-marks"><a href="https://github.com/wcook04/plectis-erdos/blob/436f55ebdafa67e4af0fff79f621c13f2ded12bf/lean/ErdosProblems/Erdos269/PaperR7WindowResults.lean#L267">Lean</a> · <a href="https://github.com/wcook04/plectis-erdos/blob/b4d9b60327e3c4d4cc50acb37e62268788cd77e0/evidence/erdos269-running-lcm-reasoning-surface.md#long269-res-no-bounded-length-comparator">Comparator</a></p>
+<p class="evidence-marks"><a href="https://github.com/wcook04/plectis-erdos/blob/436f55ebdafa67e4af0fff79f621c13f2ded12bf/lean/ErdosProblems/Erdos269/PaperR7WindowResults.lean#L267">Lean</a> · <a href="https://github.com/wcook04/plectis-erdos/blob/462b2df00db7472239f15514c43533f2fa417a59/evidence/erdos269-running-lcm-reasoning-surface.md#long269-res-no-bounded-length-comparator">Comparator</a></p>
 
-**Corollary 42** (a fixed maximum length cannot cover arbitrarily late starts). *Fix $`B\ge1`$ coprime to $`30`$ and $`H\ge1`$. Only finitely many starts $`\ell`$ admit a segment of length at most $`H`$ satisfying the residue inequality against $`K`$.*
+**Corollary 45** (a fixed maximum length cannot cover arbitrarily late starts). *Fix $`B\ge1`$ coprime to $`30`$ and $`H\ge1`$. Only finitely many starts $`\ell`$ admit a segment of length at most $`H`$ satisfying the residue inequality against $`K`$.*
 
 </div>
 
@@ -1870,7 +1947,7 @@ W_{\ell,h}=2^{h}\,
 
 </div>
 
-Corollary [42](#long269%3Ares%3Ano-bounded-length) is the exact reason a finite scan cannot approach the cofinal quantifier by widening its denominator range alone. For $`\ell\ge1`$, the inequality $`K(B,\ell+h)>B\ell^2/9`$ shows that any segment satisfying the residue inequality must also satisfy
+Corollary [45](#long269%3Ares%3Ano-bounded-length) is the exact reason a finite scan cannot approach the cofinal quantifier by widening its denominator range alone. For $`\ell\ge1`$, the inequality $`K(B,\ell+h)>B\ell^2/9`$ shows that any segment satisfying the residue inequality must also satisfy
 ``` math
 3h>\log_2K(B,\ell+h)-\log_215
     >\log_2B+2\log_2\ell-\log_2135.
@@ -1898,7 +1975,7 @@ B&\ell&h&j_{\ell+h}&W&F&R&K\\ \hline
 ```
 The first row reads as follows. The segment starts at $`\ell=1`$ and has length $`2`$, so $`W=b_1b_2=6\cdot10=60`$; the accumulated numerator is $`F=47`$; and $`\operatorname{lpr}_{60}(-47)=13`$, since $`-47+60=13`$, which exceeds $`K(1,3)=\lfloor(16+40+27)/9\rfloor=9`$. The third row lies outside the domain of [\[long269:eq:actual-escape\]](#long269%3Aeq%3Aactual-escape), since $`\gcd(16,30)=2`$, and is displayed to illustrate the finite calculation at greater depth.
 
-The larger scan covers $`B\le5000`$ coprime to $`30`$ and $`100\le\ell\le3000`$: all $`3{,}869{,}934`$ pairs satisfy the residue inequality, with first successful length at most $`18`$ in a search to length $`24`$ ([saved run](https://github.com/wcook04/plectis-erdos/blob/f757115e03bebe5c04431a147da559015c680a37/research/experiments/erdos269/large-computations/receipts/scan-5000-100-3000.json)). Its histogram in Section [13.4](#long269%3Along%3Aexperiments) is a finite observation that the product-growth bound does not predict. The accompanying integer-only check reconstructs the blocks and tests all $`2496`$ pairs with $`1\le B\le97`$, $`\gcd(B,30)=1`$ and $`1\le\ell\le96`$. Every pair satisfies the residue inequality; the first successful lengths range from $`1`$ to $`10`$, with a search limit of $`24`$. This check uses the enumeration and finite recursions above, without floating-point logarithms. Neither computation proves the residue inequality for unbounded $`B`$ or arbitrarily late starts; Corollary [42](#long269%3Ares%3Ano-bounded-length) rules out covering the latter quantifier with any fixed maximum length.
+The larger scan covers $`B\le5000`$ coprime to $`30`$ and $`100\le\ell\le3000`$: all $`3{,}869{,}934`$ pairs satisfy the residue inequality, with first successful length at most $`18`$ in a search to length $`24`$ ([saved run](https://github.com/wcook04/plectis-erdos/blob/f757115e03bebe5c04431a147da559015c680a37/research/experiments/erdos269/large-computations/receipts/scan-5000-100-3000.json)). Its histogram in Section [13.4](#long269%3Along%3Aexperiments) is a finite observation that the product-growth bound does not predict. The accompanying integer-only check reconstructs the blocks and tests all $`2496`$ pairs with $`1\le B\le97`$, $`\gcd(B,30)=1`$ and $`1\le\ell\le96`$. Every pair satisfies the residue inequality; the first successful lengths range from $`1`$ to $`10`$, with a search limit of $`24`$. This check uses the enumeration and finite recursions above, without floating-point logarithms. Neither computation proves the residue inequality for unbounded $`B`$ or arbitrarily late starts; Corollary [45](#long269%3Ares%3Ano-bounded-length) rules out covering the latter quantifier with any fixed maximum length.
 
 <a id="finite-denominator-bounds"></a>
 
@@ -1942,27 +2019,27 @@ A finite lattice computation, outside the theorem inputs, excludes the following
 ```
 so that $`\log_2B_{\max}=348.9846\ldots`$.
 
-The exponent triple $`(10005,6312,4308)`$ is that of $`\operatorname{H}(2^{10005})`$. The normalisation therefore uses the full running LCM at its first start, whereas Lemma [33](#long269%3Ares%3Aall-scale-lattice) uses the half running LCM $`h_{10005}`$. This family of smooth denominators is the larger one.
+The exponent triple $`(10005,6312,4308)`$ is that of $`\operatorname{H}(2^{10005})`$. The normalisation therefore uses the full running LCM at its first start, whereas Lemma [36](#long269%3Ares%3Aall-scale-lattice) uses the half running LCM $`h_{10005}`$. This family of smooth denominators is the larger one.
 
-The [certificate](https://github.com/wcook04/plectis-erdos/blob/f757115e03bebe5c04431a147da559015c680a37/research/experiments/erdos269/large-computations/regenerated/block_certificate.json) and its exact [checker](https://github.com/wcook04/plectis-erdos/blob/f757115e03bebe5c04431a147da559015c680a37/research/experiments/erdos269/large-computations/verify_recovered.py) are published. Its starts $`a_1<\dots<a_{64}`$ are the first $`a\ge10005`$ with $`W_{a,128}=W_{10005,128}=W=2^{128}3^{81}5^{56}`$, so $`\log_2W=386.40993\ldots`$; put $`m_0=W/2`$, $`F_j=F_{a_j,128}`$ and $`w_j=(a_j+128)^2+6(a_j+128)+11`$. The certificate lists an integer matrix $`C=(c_{ij})`$ with $`\sum_jc_{ij}F_j\equiv0\pmod{m_0}`$ and $`\sum_j|c_{ij}|w_j\le184{,}560{,}461{,}211`$ for every row $`i`$, an integer matrix $`E`$ with $`CE=EC=m_0I`$, and $`B_{\max}=\lfloor(W-1)/184{,}560{,}461{,}211\rfloor`$. If $`B\le B_{\max}`$ and integers $`f_j=Ws_j-2BF_j`$ satisfy $`0<f_j\le Bw_j`$, each $`\sum_jc_{ij}f_j`$ is a multiple of $`W`$ of absolute value less than $`W`$, hence zero, and invertibility of $`C`$ forces every $`f_j`$ to vanish, a contradiction. The weights bound the tails: since $`n_b\le2.07b`$, Theorem [32](#long269%3Ares%3Aactual-tail-bound) gives $`2X_b\le2Q(n_b)\le b^2+6b+11`$ for every $`b\ge0`$. The reduction from a rational value $`N/(MB)`$ to the $`64`$ residue inequalities, with $`s_j=2BX_{a_j}`$ and $`f_j=2BX_{a_j+128}`$, uses the iterated recurrence at full running LCM and is not machine-checked.
+The [certificate](https://github.com/wcook04/plectis-erdos/blob/f757115e03bebe5c04431a147da559015c680a37/research/experiments/erdos269/large-computations/regenerated/block_certificate.json) and its exact [checker](https://github.com/wcook04/plectis-erdos/blob/f757115e03bebe5c04431a147da559015c680a37/research/experiments/erdos269/large-computations/verify_recovered.py) are published. Its starts $`a_1<\dots<a_{64}`$ are the first $`a\ge10005`$ with $`W_{a,128}=W_{10005,128}=W=2^{128}3^{81}5^{56}`$, so $`\log_2W=386.40993\ldots`$; put $`m_0=W/2`$, $`F_j=F_{a_j,128}`$ and $`w_j=(a_j+128)^2+6(a_j+128)+11`$. The certificate lists an integer matrix $`C=(c_{ij})`$ with $`\sum_jc_{ij}F_j\equiv0\pmod{m_0}`$ and $`\sum_j|c_{ij}|w_j\le184{,}560{,}461{,}211`$ for every row $`i`$, an integer matrix $`E`$ with $`CE=EC=m_0I`$, and $`B_{\max}=\lfloor(W-1)/184{,}560{,}461{,}211\rfloor`$. If $`B\le B_{\max}`$ and integers $`f_j=Ws_j-2BF_j`$ satisfy $`0<f_j\le Bw_j`$, each $`\sum_jc_{ij}f_j`$ is a multiple of $`W`$ of absolute value less than $`W`$, hence zero, and invertibility of $`C`$ forces every $`f_j`$ to vanish, a contradiction. The weights bound the tails: since $`n_b\le2.07b`$, Theorem [35](#long269%3Ares%3Aactual-tail-bound) gives $`2X_b\le2Q(n_b)\le b^2+6b+11`$ for every $`b\ge0`$. The reduction from a rational value $`N/(MB)`$ to the $`64`$ residue inequalities, with $`s_j=2BX_{a_j}`$ and $`f_j=2BX_{a_j+128}`$, uses the iterated recurrence at full running LCM and is not machine-checked.
 
 <a id="long269:res:cf-exclusion"></a>
 
 #### Continued-fraction exclusion.
 
-A finite computation, outside the theorem inputs, shows that neither $`X_1`$ nor $`S`$ is a fraction with reduced denominator at most $`2^{22482}`$, about $`10^{6768}`$. Let $`W`$ and $`F`$ be the product of the bases and accumulated numerator of blocks $`1`$ to $`15{,}500`$. The tail bound used for the twelve-block calculation, at $`Q(n_{15501})=Q(31956)=340480534/3`$, gives $`F/W<X_1\le(F+Q)/W`$. Every block is built with integers, and blocks $`1`$ to $`30`$ are also checked against a direct enumeration of the smooth numbers. The two endpoints share their first $`13{,}540`$ partial quotients, and the numbers with a given prefix of partial quotients form an interval \[bosmaCF, Lemma 10.1.2, p. 106\]. The first $`13{,}109`$ digits, $`a_0=0`$ included, define a cylinder whose endpoints have cross-determinant $`1`$ and strictly contain the enclosure, so every fraction in the enclosure has denominator at least the sum of the two endpoint denominators, a $`22{,}483`$-bit integer. The [enclosure](https://github.com/wcook04/plectis-erdos/blob/f757115e03bebe5c04431a147da559015c680a37/research/experiments/erdos269/large-computations/regenerated/tail_certificate.json), the [common digits](https://github.com/wcook04/plectis-erdos/blob/f757115e03bebe5c04431a147da559015c680a37/research/experiments/erdos269/large-computations/regenerated/cf_common_prefix.json), the [regeneration program](https://github.com/wcook04/plectis-erdos/blob/f757115e03bebe5c04431a147da559015c680a37/research/experiments/erdos269/large-computations/regenerate_269.py) and the exact [checker](https://github.com/wcook04/plectis-erdos/blob/f757115e03bebe5c04431a147da559015c680a37/research/experiments/erdos269/large-computations/verify_recovered.py) are published. A separate continued-fraction probe ([saved run](https://github.com/wcook04/plectis-erdos/blob/f757115e03bebe5c04431a147da559015c680a37/research/experiments/erdos269/large-computations/receipts/cf-statistics.json)) certifies $`13{,}109`$ partial quotients after $`a_0`$ and records a largest denominator of $`22{,}483`$ bits, a largest partial quotient of $`129{,}114`$, a mean partial quotient of $`23.4133`$, observed Gauss–Kuzmin frequencies $`0.4208`$, $`0.1665`$, $`0.0917`$, $`0.0575`$, $`0.0391`$ against the predicted $`0.4150`$, $`0.1699`$, $`0.0931`$, $`0.0589`$, $`0.0406`$, and a Lévy constant of $`1.18869`$ against $`\pi^{2}/(12\log2)=1.18657`$. The predicted values are the almost-everywhere frequencies of Gauss’s law and Lévy’s almost-everywhere constant \[levy1936, pp. 288–289 and footnote 5\]. These statistics describe a finite prefix and do not bear on whether $`X_1`$ is a Liouville number, algebraic, or rational with a larger denominator.
+A finite computation, outside the theorem inputs, shows that neither $`X_1`$ nor $`S`$ is a fraction with reduced denominator at most $`2^{22482}`$, about $`10^{6768}`$. Let $`W`$ and $`F`$ be the product of the bases and accumulated numerator of blocks $`1`$ to $`15{,}500`$. The tail bound used for the twelve-block calculation, at $`Q(n_{15501})=Q(31956)=340480534/3`$, gives $`F/W<X_1\le(F+Q)/W`$. Every block is built with integers, and blocks $`1`$ to $`30`$ are also checked against a direct enumeration of the smooth numbers. The two endpoints share their first $`13{,}540`$ partial quotients, and the numbers with a given prefix of partial quotients form an interval \[bosmaCF, Lemma 10.1.2, p. 106\]. The first $`13{,}109`$ digits, $`a_0=0`$ included, define a cylinder whose endpoints have cross-determinant $`1`$ and strictly contain the enclosure, so every fraction in the enclosure has denominator at least the sum of the two endpoint denominators, a $`22{,}483`$-bit integer strictly greater than $`2^{22482}`$. The [enclosure](https://github.com/wcook04/plectis-erdos/blob/f757115e03bebe5c04431a147da559015c680a37/research/experiments/erdos269/large-computations/regenerated/tail_certificate.json), the [common digits](https://github.com/wcook04/plectis-erdos/blob/f757115e03bebe5c04431a147da559015c680a37/research/experiments/erdos269/large-computations/regenerated/cf_common_prefix.json), the [regeneration program](https://github.com/wcook04/plectis-erdos/blob/f757115e03bebe5c04431a147da559015c680a37/research/experiments/erdos269/large-computations/regenerate_269.py) and the exact [checker](https://github.com/wcook04/plectis-erdos/blob/f757115e03bebe5c04431a147da559015c680a37/research/experiments/erdos269/large-computations/verify_recovered.py) are published. A separate continued-fraction probe ([saved run](https://github.com/wcook04/plectis-erdos/blob/f757115e03bebe5c04431a147da559015c680a37/research/experiments/erdos269/large-computations/receipts/cf-statistics.json)) certifies $`13{,}109`$ partial quotients after $`a_0`$ and records a largest denominator of $`22{,}483`$ bits, a largest partial quotient of $`129{,}114`$, a mean partial quotient of $`23.4133`$, observed Gauss–Kuzmin frequencies $`0.4208`$, $`0.1665`$, $`0.0917`$, $`0.0575`$, $`0.0391`$ against the predicted $`0.4150`$, $`0.1699`$, $`0.0931`$, $`0.0589`$, $`0.0406`$, and a Lévy constant of $`1.18869`$ against $`\pi^{2}/(12\log2)=1.18657`$. The predicted values are the almost-everywhere frequencies of Gauss’s law and Lévy’s almost-everywhere constant \[levy1936, pp. 288–289 and footnote 5\]. These statistics describe a finite prefix and do not bear on whether $`X_1`$ is a Liouville number, algebraic, or rational with a larger denominator.
 
 The two exclusions concern different finite families: one uses a lattice at a fixed starting index and fixed smooth part, the other a continued-fraction enclosure at $`a=1`$. Both have published witnesses and exact checkers. Each excludes only its stated denominator range, and neither settles an instance of the problem.
 
 <a id="long269:sec:open"></a>
 
-# The remaining arithmetic questions
+# What the residue criterion tells us
 
 <div id="r3-open">
 
 </div>
 
-The finite recursions are explicit; the missing step is to prove that successful segments exist with the required unbounded quantifiers. Weighted shifts preserve the value of the series, but preservation does not supply cancellation. We calculate the surviving boundary terms, then identify the extra hypotheses needed by integer-recurrence and function-theoretic approaches. The irrationality of $`S`$ remains open here.
+The proof of irrationality in \[jenw1n269\] and the equivalence in Section [10](#long269%3Asec%3Aescape) imply the existence of successful segments for every reduced denominator beyond every prescribed start. A direct proof from the coefficients would have to explain what forces these successes. The weighted shifts below preserve the sum but leave boundary terms. We calculate those terms and identify the assumptions needed for two other approaches.
 
 <a id="long269:sec:weighted-shifts"></a>
 
@@ -1977,9 +2054,9 @@ Set $`\alpha=S/2`$ and retain the boundary running LCMs $`P_a`$. To combine shif
 The first factor on the right is the weight $`\gamma_{a,t}`$ below. It is forced by the change of denominator, rather than chosen to produce cancellation. The removed finite prefix supplies the rational correction. The identity concerns the repeated sum $`S`$ only. In this subsection and the next, $`r`$ is a positive integer shift; the prime-generator notation is no longer in use.
 
 <div id="long269:res:weighted-shift-identity" class="lemma">
-<p class="evidence-marks"><a href="https://github.com/wcook04/plectis-erdos/blob/436f55ebdafa67e4af0fff79f621c13f2ded12bf/lean/ErdosProblems/Erdos269/PaperCompleteR20/WeightedShiftValue.lean#L216">Lean</a> · <a href="https://github.com/wcook04/plectis-erdos/blob/b4d9b60327e3c4d4cc50acb37e62268788cd77e0/evidence/erdos269-running-lcm-reasoning-surface.md#long269-res-weighted-shift-identity-comparator">Comparator</a></p>
+<p class="evidence-marks"><a href="https://github.com/wcook04/plectis-erdos/blob/436f55ebdafa67e4af0fff79f621c13f2ded12bf/lean/ErdosProblems/Erdos269/PaperCompleteR20/WeightedShiftValue.lean#L216">Lean</a> · <a href="https://github.com/wcook04/plectis-erdos/blob/462b2df00db7472239f15514c43533f2fa417a59/evidence/erdos269-running-lcm-reasoning-surface.md#long269-res-weighted-shift-identity-comparator">Comparator</a></p>
 
-**Lemma 43** (weighted shifts preserve the actual value). *Fix integers $`c_0,\ldots,c_\sigma`$, not all zero, independently of the positive integer shift $`r`$. Put*
+**Lemma 46** (weighted shifts preserve the actual value). *Fix integers $`c_0,\ldots,c_\sigma`$, not all zero, independently of the positive integer shift $`r`$. Put*
 ``` math
 \gamma_{a,t}=\frac{P_tP_{a+1}}{P_{a+t+1}},\qquad
  D_{r,a}=15\sum_{j=0}^{\sigma}c_j\gamma_{a,jr}m_{a+jr}.
@@ -2013,7 +2090,7 @@ A_r=15\sum_{j=0}^{\sigma}c_jP_{jr},\qquad
  =P_t\sum_{k\ge t}\frac{m_k}{P_{k+1}}
  =P_t\left(\alpha-\sum_{k<t}\frac{m_k}{P_{k+1}}\right).
 ```
-The finite linear combination proves the identity. Lemma [30](#long269%3Ares%3Aliteral-triangle), $`0<\gamma\le1`$ and $`a+jr+1\le\max(1,j)(a+r+1)`$ give the stated constant. For $`j<J`$, $`P_{jr}/P_{Jr}\le2^{-(J-j)r}`$. Dividing $`A_r`$ by $`15P_{Jr}`$ and bounding the remaining terms proves the nonvanishing condition, which holds for all sufficiently large $`r`$. ◻
+The finite linear combination proves the identity. Lemma [33](#long269%3Ares%3Aliteral-triangle), $`0<\gamma\le1`$ and $`a+jr+1\le\max(1,j)(a+r+1)`$ give the stated constant. For $`j<J`$, $`P_{jr}/P_{Jr}\le2^{-(J-j)r}`$. Dividing $`A_r`$ by $`15P_{Jr}`$ and bounding the remaining terms proves the nonvanishing condition, which holds for all sufficiently large $`r`$. ◻
 
 </div>
 
@@ -2042,9 +2119,9 @@ This weight is defined even for pairs outside $`\mathcal T_a`$. For $`\nu\ge0`$,
 Each $`\kappa_p`$ is $`0`$ or $`1`$. A value $`\kappa_p=1`$ records a floor-addition carry. This is different from a new lattice point entering $`\mathcal T_a`$ as $`a`$ increases.
 
 <div id="long269:res:strip-decomposition" class="proposition">
-<p class="evidence-marks"><a href="https://github.com/wcook04/plectis-erdos/blob/b4d9b60327e3c4d4cc50acb37e62268788cd77e0/evidence/erdos269-running-lcm-reasoning-surface.md#long269-res-strip-decomposition">Lean</a> · <a href="https://github.com/wcook04/plectis-erdos/blob/b4d9b60327e3c4d4cc50acb37e62268788cd77e0/evidence/erdos269-running-lcm-reasoning-surface.md#long269-res-strip-decomposition-comparator">Comparator</a></p>
+<p class="evidence-marks"><a href="https://github.com/wcook04/plectis-erdos/blob/462b2df00db7472239f15514c43533f2fa417a59/evidence/erdos269-running-lcm-reasoning-surface.md#long269-res-strip-decomposition">Lean</a> · <a href="https://github.com/wcook04/plectis-erdos/blob/462b2df00db7472239f15514c43533f2fa417a59/evidence/erdos269-running-lcm-reasoning-surface.md#long269-res-strip-decomposition-comparator">Comparator</a></p>
 
-**Proposition 44** (an exact interior-and-strip decomposition). *For a fixed operator $`c_0,\ldots,c_\sigma`$ and $`r\ge1`$, let $`E_0=\mathcal T_a`$ and $`E_s=\mathcal T_{a+sr}\smallsetminus \mathcal T_{a+(s-1)r}`$ for $`1\le s\le\sigma`$. Then*
+**Proposition 47** (an exact interior-and-strip decomposition). *For a fixed operator $`c_0,\ldots,c_\sigma`$ and $`r\ge1`$, let $`E_0=\mathcal T_a`$ and $`E_s=\mathcal T_{a+sr}\smallsetminus \mathcal T_{a+(s-1)r}`$ for $`1\le s\le\sigma`$. Then*
 ``` math
 \frac{D_{r,a}}{15}=
  \sum_{s=0}^{\sigma}\ \sum_{(j,k)\in E_s}
@@ -2077,7 +2154,7 @@ On the left the upper-boundary exponents cancel; on the right the $`\lfloor(a+t)
 
 <div id="long269:res:no-crossing-counterexample" class="example">
 
-**Example 45** (cubic cancellation can fail with no floor crossings). Take $`a=0`$, $`r=35`$ and $`(c_0,c_1,c_2,c_3)=(1,-3,3,-1)`$. Exact integer comparisons give
+**Example 48** (cubic cancellation can fail with no floor crossings). Take $`a=0`$, $`r=35`$ and $`(c_0,c_1,c_2,c_3)=(1,-3,3,-1)`$. Exact integer comparisons give
 ``` math
 \begin{array}{c|rrrr}
  u&0&35&70&105\\\hline
@@ -2098,7 +2175,7 @@ Exact enumeration reproduces all four counts and checks the endpoint power inequ
 
 #### What the Hecke–Mahler comparison does and does not supply.
 
-In the published Luca–Ouaknine–Worrell article \[lucaouaknineworrell2025, Definition 5 and Theorem 6\], the same fixed integer coefficients are applied to shifts of one integer sequence. The resulting nonzero terms must have expanding gaps and uniform polynomial variation; the original sequence must also have polynomial growth. Theorem 6 then gives a fixed-base value criterion. Theorem 8 verifies that condition for $`f(\lfloor m\vartheta+\rho\rfloor)`$ when $`f\in\mathbb Z[x]`$ is nonconstant, $`\vartheta,\rho\in(0,1)`$ and $`\vartheta`$ is irrational. These interval restrictions belong to that normalised combinatorial statement. Their main value theorem, Theorem 1, allows every real $`\rho`$ and every irrational real $`\vartheta`$, with any algebraic base $`\beta`$ satisfying $`|\beta|>1`$. Claim 10 uses a finite difference of order $`\deg f+1`$, which vanishes when no floor crossing occurs. This is a polynomial evaluated at a floor, not merely an integer sequence of polynomial growth. Our $`m_a`$ is instead a weighted lattice count. Proposition [44](#long269%3Ares%3Astrip-decomposition) separates floor crossings from its moving boundary, and Example [45](#long269%3Ares%3Ano-crossing-counterexample) shows that the latter can survive a cubic difference even with no crossings.
+In the published Luca–Ouaknine–Worrell article \[lucaouaknineworrell2025, Definition 5 and Theorem 6\], the same fixed integer coefficients are applied to shifts of one integer sequence. The resulting nonzero terms must have expanding gaps and uniform polynomial variation; the original sequence must also have polynomial growth. Theorem 6 then gives a fixed-base value criterion. Theorem 8 verifies that condition for $`f(\lfloor m\vartheta+\rho\rfloor)`$ when $`f\in\mathbb Z[x]`$ is nonconstant, $`\vartheta,\rho\in(0,1)`$ and $`\vartheta`$ is irrational. These interval restrictions belong to that normalised combinatorial statement. Their main value theorem, Theorem 1, allows every real $`\rho`$ and every irrational real $`\vartheta`$, with any algebraic base $`\beta`$ satisfying $`|\beta|>1`$. Claim 10 uses a finite difference of order $`\deg f+1`$, which vanishes when no floor crossing occurs. This is a polynomial evaluated at a floor, not merely an integer sequence of polynomial growth. Our $`m_a`$ is instead a weighted lattice count. Proposition [47](#long269%3Ares%3Astrip-decomposition) separates floor crossings from its moving boundary, and Example [48](#long269%3Ares%3Ano-crossing-counterexample) shows that the latter can survive a cubic difference even with no crossings.
 
 There is a second distinction. In our displayed shift identity the coefficient of $`m_{a+jr}`$ is $`15c_j\gamma_{a,jr}`$, which can depend on $`a`$. For example, $`P_1=2`$, $`P_2=12`$ and $`P_3=120`$ give $`\gamma_{0,1}=1/3`$ but $`\gamma_{1,1}=1/5`$. These factors are required by the denominator chain. A support estimate for $`D_{r,a}`$ is therefore not by itself a verification of Definition 5 for the sequence $`(m_a)`$. No fixed-coefficient representation to which that theorem applies has been established here.
 
@@ -2118,9 +2195,9 @@ Kebis, Luca, Ouaknine, Scoones and Worrell \[kebis2024echoing, Definition 3, Th
 Two natural bases expose the tradeoff. The least integer base whose powers clear every $`P_n`$ is $`30`$, while base $`8`$ matches the growth of $`P_n=\operatorname{H}(2^n)`$. The former keeps integrality; the latter keeps polynomial size.
 
 <div id="long269:res:fixed-base-recoding" class="proposition">
-<p class="evidence-marks"><a href="https://github.com/wcook04/plectis-erdos/blob/436f55ebdafa67e4af0fff79f621c13f2ded12bf/lean/ErdosProblems/Erdos269/PaperCompleteR20/FixedBaseRecoding.lean#L154">Lean</a> · <a href="https://github.com/wcook04/plectis-erdos/blob/b4d9b60327e3c4d4cc50acb37e62268788cd77e0/evidence/erdos269-running-lcm-reasoning-surface.md#long269-res-fixed-base-recoding-comparator">Comparator</a></p>
+<p class="evidence-marks"><a href="https://github.com/wcook04/plectis-erdos/blob/436f55ebdafa67e4af0fff79f621c13f2ded12bf/lean/ErdosProblems/Erdos269/PaperCompleteR20/FixedBaseRecoding.lean#L154">Lean</a> · <a href="https://github.com/wcook04/plectis-erdos/blob/462b2df00db7472239f15514c43533f2fa417a59/evidence/erdos269-running-lcm-reasoning-surface.md#long269-res-fixed-base-recoding-comparator">Comparator</a></p>
 
-**Proposition 46** (what direct fixed-base recoding preserves). *The following identities converge absolutely:*
+**Proposition 49** (what direct fixed-base recoding preserves). *The following identities converge absolutely:*
 ``` math
 \alpha=\sum_{a\ge0}\frac{e_a}{30^{a+1}}
         =\sum_{a\ge0}\frac{v_a}{8^{a+1}},\qquad
@@ -2185,7 +2262,7 @@ Adamczewski–Bugeaud’s complexity theorem \[adamczewskibugeaud2007, Theorem 
 
 <div id="long269:prob:producer" class="problem">
 
-**Problem 47** (the repeated three-prime target). <span id="long269:prob:tails269" label="long269:prob:tails269"></span> Prove irrationality of $`S=\mathcal R_{\{2,3,5\}}`$. Equivalent forms are $`\mathsf E(K)`$ and
+**Problem 50** (the repeated three-prime target). <span id="long269:prob:tails269" label="long269:prob:tails269"></span> Prove irrationality of $`S=\mathcal R_{\{2,3,5\}}`$. Equivalent forms are $`\mathsf E(K)`$ and
 
 <a id="long269:eq:tail-nonintegrality"></a>
 
@@ -2199,22 +2276,22 @@ Adamczewski–Bugeaud’s complexity theorem \[adamczewskibugeaud2007, Theorem 
 
 </div>
 
-The residue formulation uses finite integer computations, but asks for a success for every eligible denominator and beyond every prescribed start. The tail formulation requires that no positive integer multiplier coprime to $`30`$ make any $`X_a`$, $`a\ge1`$, integral. These are reformulations of the same irrationality assertion, not extra assumptions on the series, and neither follows from the rank obstruction. The next proposition proves the tail reformulation, complementing Theorem [39](#long269%3Ares%3Aactual-escape-endpoint).
+The residue formulation uses finite integer computations, but asks for a success for every eligible denominator and beyond every prescribed start. The tail formulation requires that no positive integer multiplier coprime to $`30`$ make any $`X_a`$, $`a\ge1`$, integral. These are reformulations of the same irrationality assertion, not extra assumptions on the series, and neither follows from the rank obstruction. The next proposition proves the tail reformulation, complementing Theorem [42](#long269%3Ares%3Aactual-escape-endpoint).
 
 <div id="long269:res:tails-equivalence" class="proposition">
-<p class="evidence-marks"><a href="https://github.com/wcook04/plectis-erdos/blob/436f55ebdafa67e4af0fff79f621c13f2ded12bf/lean/ErdosProblems/Erdos269/PaperR7RationalBridge.lean#L214">Lean</a> · <a href="https://github.com/wcook04/plectis-erdos/blob/b4d9b60327e3c4d4cc50acb37e62268788cd77e0/evidence/erdos269-running-lcm-reasoning-surface.md#long269-res-tails-equivalence-comparator">Comparator</a></p>
+<p class="evidence-marks"><a href="https://github.com/wcook04/plectis-erdos/blob/436f55ebdafa67e4af0fff79f621c13f2ded12bf/lean/ErdosProblems/Erdos269/PaperR7RationalBridge.lean#L214">Lean</a> · <a href="https://github.com/wcook04/plectis-erdos/blob/462b2df00db7472239f15514c43533f2fa417a59/evidence/erdos269-running-lcm-reasoning-surface.md#long269-res-tails-equivalence-comparator">Comparator</a></p>
 
-**Proposition 48** (irrationality is equivalent to nonintegrality of every reduced tail). *Statement [\[long269:eq:tail-nonintegrality\]](#long269%3Aeq%3Atail-nonintegrality), quantified over every $`B\ge1`$ coprime to $`30`$ and every $`a\ge1`$, is equivalent to irrationality of $`S`$.*
+**Proposition 51** (irrationality is equivalent to nonintegrality of every reduced tail). *Statement [\[long269:eq:tail-nonintegrality\]](#long269%3Aeq%3Atail-nonintegrality), quantified over every $`B\ge1`$ coprime to $`30`$ and every $`a\ge1`$, is equivalent to irrationality of $`S`$.*
 
 </div>
 
 <div class="proof">
 
-*Proof.* If $`BX_a\in\mathbb{Z}`$ for some such $`B`$ and $`a`$, then $`X_a\in\mathbb{Q}`$, and since $`S=\sum_{j<a}s_j+X_a/h_a`$ with $`h_a`$ a positive rational and the prefix a finite sum of rationals, $`S\in\mathbb{Q}`$. Conversely if $`S\in\mathbb{Q}`$, then Theorem [34](#long269%3Ares%3Aactual-cancellation) produces $`B`$ coprime to $`30`$ with $`BX_a\in\mathbb{Z}`$ for every $`a\ge a_D`$. ◻
+*Proof.* If $`BX_a\in\mathbb{Z}`$ for some such $`B`$ and $`a`$, then $`X_a\in\mathbb{Q}`$, and since $`S=\sum_{j<a}s_j+X_a/h_a`$ with $`h_a`$ a positive rational and the prefix a finite sum of rationals, $`S\in\mathbb{Q}`$. Conversely if $`S\in\mathbb{Q}`$, then Theorem [37](#long269%3Ares%3Aactual-cancellation) produces $`B`$ coprime to $`30`$ with $`BX_a\in\mathbb{Z}`$ for every $`a\ge a_D`$. ◻
 
 </div>
 
-Integrality at one index propagates forwards, but nonintegrality at one early index does not propagate forever: a rational denominator can clear later. Proposition [35](#long269%3Ares%3Aexact-denominator) describes that onset exactly. The dichotomy in Proposition [31](#long269%3Ares%3Aactual-dichotomy) also permits integral tails, so it does not settle this question.
+Integrality at one index propagates forwards, but nonintegrality at one early index does not propagate forever: a rational denominator can clear later. Proposition [38](#long269%3Ares%3Aexact-denominator) describes that onset exactly. The dichotomy in Proposition [34](#long269%3Ares%3Aactual-dichotomy) also permits integral tails, so it does not settle this question.
 
 <a id="long269:sec:function-representation"></a>
 
@@ -2231,7 +2308,7 @@ Each running LCM is counted once at its first jump, unlike the repeated sum. The
 
 <div id="long269:prob:representation" class="problem">
 
-**Problem 49** (an exact function representing the distinct-height sum). Transcendence of $`\mathcal D_{\{2,3,5\}}`$ is not proved here. For a functional approach to it, first specify the function, its coefficient field and convergence domain, then prove an exact identity for $`\mathcal D_{\{2,3,5\}}`$, and only then apply a stated value theorem. A conditional theorem must display the extra nondegeneracy assumption; a no-representation theorem must specify the class it excludes.
+**Problem 52** (an exact function representing the distinct-height sum). Transcendence of $`\mathcal D_{\{2,3,5\}}`$ is not proved here. For a functional approach to it, first specify the function, its coefficient field and convergence domain, then prove an exact identity for $`\mathcal D_{\{2,3,5\}}`$, and only then apply a stated value theorem. A conditional theorem must display the extra nondegeneracy assumption; a no-representation theorem must specify the class it excludes.
 
 </div>
 
@@ -2290,27 +2367,23 @@ To use these observations for a series, the conditional result requires exact id
 
 <a id="long269:sec:remaining-question"></a>
 
-## The unresolved repeated-sum question
+## Consequences for the repeated sum
 
-The distinct sum at $`\{2,3,5\}`$ is settled by Theorem [1](#long269%3Ares%3Adistinct-height-235). The general and subseries arguments remain ordinary proofs pending formalisation (Remarks [9](#long269%3Ares%3Adistinct-height-all) and [18](#long269%3Ares%3Asingle-prime-subsums)). The finite-state calculations of Remark [16](#long269%3Ares%3Adistinct-height-sets) have their own scope; the $`\{2,3,5,7\}`$ automaton collision limits that interval criterion only.
+For $`S=\mathcal R_{\{2,3,5\}}`$ the external theorem has a concrete consequence. For every $`B\ge1`$ coprime to $`30`$ and every $`a\ge1`$, $`BX_a`$ is irrational. Indeed the cleared prefix gives $`BX_a\equiv Bh_a S\pmod1`$ and $`Bh_a`$ is a positive integer. In particular no such tail is integral. For each fixed $`B`$ and $`a`$, the normalised interval in the residue test shrinks to $`BX_a`$. It eventually excludes every integer. This explains why the segment search succeeds, without predicting its first successful length.
 
-For $`\mathcal R_{\{2,3,5\}}`$, the missing ingredient is not just another normalisation or one sharper finite enclosure. The coefficients, recurrence, quadratic bounds and denominator-clearing formula are explicit. We must exclude eventual integral reduced tails for every possible denominator, or equivalently prove the residue inequalities beyond every prescribed onset. The fixed-start formula explains why an early success does not suffice; the strip identity explains why avoiding floor crossings does not supply the proposed cancellation.
-
-The rank and uniform-norm results concern the kernel, not the arithmetic of its sum. Finite tests, countability, radix recoding and denominator support do not close the remaining argument. The settled two-prime case uses Fan’s earlier reduction to the cited Hecke–Mahler value theorem.
+The distinction relevant to further work is between the value and the way it is represented. The three-prime kernel cannot be separated even after one summation, but the scalar sum could still admit an identity by another method. Neither this obstruction nor the proof of irrationality in \[jenw1n269\] gives the three-prime analogue of Fan’s transcendence conclusion.
 
 <a id="long269:sec:proof-sources"></a>
 
 ## Verification and reproducibility
 
-The verification concordance lists the formal proofs by statement. *Lean* links to the supporting declarations; a dagger identifies a proof that assumes a named input. *Comparator* links to a recorded kernel check against a separately written statement; *pending* means that this comparison has not been recorded. The [verification record](https://github.com/wcook04/plectis-erdos/blob/b4d9b60327e3c4d4cc50acb37e62268788cd77e0/evidence/erdos269-running-lcm-reasoning-surface.md) gives the precise correspondence, dependencies and reproducible checks. A row with only a record link has no complete formal proof recorded.
+The verification concordance lists the formal proofs by statement. *Lean* links to the supporting declarations; a dagger identifies a proof that assumes a named input. *Comparator* links to a recorded kernel check against a separately written statement; *pending* means that this comparison has not been recorded. The [verification record](https://github.com/wcook04/plectis-erdos/blob/462b2df00db7472239f15514c43533f2fa417a59/evidence/erdos269-running-lcm-reasoning-surface.md) gives the precise correspondence, dependencies and reproducible checks. A row with only a record link has no complete formal proof recorded.
 
 <a id="proof-sources."></a>
 
 #### Proof sources.
 
-The evidence record fixes the source versions and individual statement associations. These are earlier checks; this revision makes no fresh formal-verification claim.
-
-The general distinct-value assertion and its four word-and-torus arguments are stated as remarks with complete ordinary proofs in Section [5.1](#long269%3Asec%3Adistinct-all); they have no Lean proofs. The source record reports that the general and prime-power subseries arguments were found on 26 September 2026 and checked by a second AI agent, whose corrections were incorporated. It records no human review; the present revision does not constitute a new independent review. No separate literature search for the prime-power subseries theorem at $`|P|\ge3`$ is recorded, and no priority claim is made for it. The subseries identities also have ordinary proofs. The program `two_tail.py` checks their finite instances in exact arithmetic.
+The evidence record identifies the earlier formal statements and their source versions. The general distinct-value proof in Section [5.1](#long269%3Asec%3Adistinct-all) is an ordinary argument. The proof for shifted prime powers replaces the earlier argument for the special case $`w=1`$. The results on finite supports and summation in Section [7](#long269%3Asec%3Arank) include ordinary arguments beyond the recorded three-prime minors. No priority claim is made for these observations. Conjectures.io reports verification of the external proof \[jenw1n269\] in its own Lean environment. We have checked the statement and series identification against the supplied source. The evidence record does not certify that external development.
 
 For $`\{2,3,5\}`$ the separate theorem for the sum over distinct values has a [Lean proof](https://github.com/wcook04/plectis-erdos/blob/5154f4c46fa5d5ab2cff8df857a0b10f310cbeeb/lean/ErdosProblems/Erdos269/DistinctHeightIrrationality.lean#L689); its source record says that Comparator had not been run on it. The general affine-block calculation, decoding criterion and finite-set application are also remarks with ordinary proofs; the last additionally uses exact computation. Their formal coverage is restricted to the $`\{2,3,5\}`$ case with one block and the interval of Section [2](#long269%3Asec%3Adistinct-235). The linear-flow and Smith-factor results likewise have the ordinary proofs printed here; no additional formal coverage is inferred for them.
 
@@ -2356,24 +2429,32 @@ For a singleton $`P=\{p\}`$, we have $`a_n=p^{n-1}`$ and $`[a_1,\ldots,a_n]=p^{n
 
 In the letter written on 1 January 1973 and published in 1974, Erdős calls the irrationality of $`\mathcal R_P`$ a conjecture that he cannot prove, and says that he can show the sum over the distinct values of $`[a_1,\ldots,a_k]`$ to be irrational \[erdos1974letter, p. 335\]. That sum is $`\mathcal D_P`$. The letter introduces its primes as $`p_1,\ldots,p_s`$, later writing $`p_r`$, without restricting their number, so the singleton calculation forces the qualification $`|P|\ge2`$. It prints no argument. The catalogue has cited the letter for Problem #269 since 28 December 2025, after the letter was quoted in the site’s discussion of missing problems \[erdosproblemsmissing\], and its page records Erdős’s statement about the distinct values. The catalogue page says that Erdős proved the statement; the letter asserts it and prints no argument. Remark [9](#long269%3Ares%3Adistinct-height-all) proves it for every finite $`P`$ with $`|P|\ge2`$. For $`|P|=2`$ it was already a consequence of the Hecke–Mahler transcendence theorem of Loxton and van der Poorten \[loxtonvdp1977, Theorem 8, p. 40\] and Bugeaud and Laurent \[bugeaudlaurent2023, Theorem 1.1\], through the affine identity of Section [4](#long269%3Asec%3Atwo-prime), by the route Fan used for $`\mathcal R_{\{p,q\}}`$. We do not know what argument Erdős had in mind.
 
-The literature search recorded here did not locate a proof of the assertion in print. Erdős and Graham state only the question for $`\mathcal R_P`$: the sum is irrational for infinite $`P`$, and they ask what happens for finite $`P`$ with more than one element \[erdosgraham1980, p. 65\]; the sum over distinct running LCMs does not appear there. Erdős’s survey of 1975 on the irrationality of series \[erdos1975\] does not mention the running least common multiple of the $`P`$-smooth integers, his survey of 1980 on combinatorial number theory \[erdos1980survey\] does not discuss irrationality, and his survey of 1988 states only the question for $`\mathcal R_P`$ \[erdos1988, p. 106\]. The Hecke–Mahler transcendence theorems cited here, of Loxton and van der Poorten, Bugeaud and Laurent, and Luca–Ouaknine–Worrell \[lucaouaknineworrell2025\], have a single slope; the identifications in Section [4](#long269%3Asec%3Atwo-prime) apply to $`\mathcal D_P`$ when $`|P|=2`$. The rationality criterion of Diananda and Oppenheim \[dianandaoppenheim1955\], which condenses a Cantor series into blocks of consecutive terms, has the form of the dyadic argument of Section [2](#long269%3Asec%3Adistinct-235); it restates rationality and does not decide $`\mathcal D_P`$. The discussion thread of Problem #269, as inspected for that search, supplied no argument for $`\mathcal D_P`$ with $`|P|\ge3`$, and the *Formal Conjectures* statement \[formalconjectures269\] concerns $`\mathcal R_P`$ only. The Cantor-series criteria of Erdős–Straus \[erdosstraus1974, Theorem 2.1\] and Hančl–Tijdeman \[hancltijdeman2004, Theorem 3.1\] do not apply to $`\mathcal D_P`$, as explained in Section [2](#long269%3Asec%3Adistinct-235). The search did not reach the sections on irrational series in Guy’s *Unsolved Problems in Number Theory*, or MathSciNet reviews. The unresolved target of this record is the repeated series $`\mathcal R_P`$; a transcendence statement for $`\mathcal D_P`$ with $`|P|\ge3`$ is a separate question (Problem [49](#long269%3Aprob%3Arepresentation)).
+The literature search recorded here did not locate a proof of the assertion in print. Erdős and Graham state only the question for $`\mathcal R_P`$: the sum is irrational for infinite $`P`$, and they ask what happens for finite $`P`$ with more than one element \[erdosgraham1980, p. 65\]; the sum over distinct running LCMs does not appear there. Erdős’s survey of 1975 on the irrationality of series \[erdos1975\] does not mention the running least common multiple of the $`P`$-smooth integers, his survey of 1980 on combinatorial number theory \[erdos1980survey\] does not discuss irrationality, and his survey of 1988 states only the question for $`\mathcal R_P`$ \[erdos1988, p. 106\]. The Hecke–Mahler transcendence theorems cited here, of Loxton and van der Poorten, Bugeaud and Laurent, and Luca–Ouaknine–Worrell \[lucaouaknineworrell2025\], have a single slope; the identifications in Section [4](#long269%3Asec%3Atwo-prime) apply to $`\mathcal D_P`$ when $`|P|=2`$. The rationality criterion of Diananda and Oppenheim \[dianandaoppenheim1955\], which condenses a Cantor series into blocks of consecutive terms, has the form of the dyadic argument of Section [2](#long269%3Asec%3Adistinct-235); it restates rationality and does not decide $`\mathcal D_P`$. The discussion thread of Problem #269, as inspected for that search, supplied no argument for $`\mathcal D_P`$ with $`|P|\ge3`$, and the *Formal Conjectures* statement \[formalconjectures269\] concerns $`\mathcal R_P`$ only. The Cantor-series criteria of Erdős–Straus \[erdosstraus1974, Theorem 2.1\] and Hančl–Tijdeman \[hancltijdeman2004, Theorem 3.1\] do not apply to $`\mathcal D_P`$, as explained in Section [2](#long269%3Asec%3Adistinct-235). The search did not reach the sections on irrational series in Guy’s *Unsolved Problems in Number Theory*, or MathSciNet reviews. Transcendence of $`\mathcal D_P`$ with $`|P|\ge3`$ is a separate question (Problem [52](#long269%3Aprob%3Arepresentation)).
 
 On 26 June 2026 Steve Fan posted the two-prime factorisation, the Hecke–Mahler reduction and the transcendence conclusion in the discussion thread of the problem’s page \[fan2026comment\]; the comment itself notes that the argument does not seem to generalise immediately to $`|P|\ge3`$, and a reply there observes that it applies to arbitrary coprime pairs. The first public version of this note is dated 22 July 2026, after Fan’s post. We retain the calculation as exposition and make no priority claim for it.
 
-The statement of the problem has been formalised as a conjecture with an unfilled proof in the *Formal Conjectures* collection \[formalconjectures269\]. In the cited source, the rational, irrational and infinite-prime assertions end in `sorry`. Its Nat-indexed series includes the empty-prefix least-common-multiple term, so its value differs from the conventional one by a rational constant; transporting a theorem across that boundary needs an explicit series-identification lemma, which is not supplied here.
+<a id="the-empty-prefix."></a>
+
+#### The empty prefix.
+
+The *Formal Conjectures* statement \[formalconjectures269\] uses the LCM of the first $`n`$ elements for $`n=0,1,\ldots`$. The LCM of the empty family is $`1`$. For $`n\ge1`$ the prefix ends at $`a_n`$, so the series in that statement is exactly
+``` math
+1+\sum_{n\ge1}\frac1{\operatorname{H}_P(a_n)}=1+\mathcal R_P.
+```
+There are two initial terms equal to $`1`$, one for the empty prefix and one for $`a_1=1`$. Removing the former leaves every repeated denominator in place and preserves irrationality. The Lean source of \[jenw1n269\] proves this identification before the final theorem for finite supports. Its two-prime argument reuses the [formal polynomial identities](https://github.com/wcook04/plectis-erdos/blob/a25cb360bef8dd818dde14b5fb752244304af354/lean/ErdosProblems/Erdos269/PaperCompleteR21/TwoPrimeSums.lean#L841) of Section [4](#long269%3Asec%3Atwo-prime). The proof of the repeated sum for larger supports is due to JenW1N.
 
 <a id="long269:long:general-carries"></a>
 
 ## Integer recurrences in their general form
 
-Consider an arbitrary integer recurrence with positive integer radices. Divisibility and the existence of segments satisfying the residue inequality must now be supplied as hypotheses. For the actual three-prime radices, the criterion below shows that each integer solution is eventually divisible by the smooth part of a denominator. It still leaves the residue-inequality hypothesis to be proved. The comparison with Cantor-series criteria is in Section [9](#long269%3Asec%3Aactual-orbit).
+Consider an arbitrary integer recurrence with positive integer radices. Divisibility and the existence of segments satisfying the residue inequality must now be supplied as hypotheses. For the actual three-prime radices, the criterion below shows that each integer solution is eventually divisible by the smooth part of a denominator. For a general recurrence the residue inequality is an additional hypothesis. The comparison with Cantor-series criteria is in Section [9](#long269%3Asec%3Aactual-orbit).
 
 Let $`D`$ and $`B`$ be positive integers with $`D=D_{\mathrm{sm}}B`$, where $`D_{\mathrm{sm}}=2^u3^v5^w`$, $`u,v,w\in\mathbb{N}`$ and $`\gcd(B,30)=1`$. Let $`(c_n)`$ be an integer sequence satisfying $`c_{n+1}=b_nc_n-Dm_n`$ for integer sequences $`(b_n)`$ and $`(m_n)`$. For these general sequences, form $`W`$ and $`F`$ by the recursions in Section [10](#long269%3Asec%3Aescape); a segment satisfying the residue inequality must have $`W\ne0`$, and its modulus is $`|W|`$. In the factorisation below the quotients $`d_n`$ are required to be integers; writing $`c_n=D_{\mathrm{sm}}d_n`$ asserts divisibility, not just an identity in $`\mathbb Q`$.
 
 <div id="long269:long:denominator-reduction" class="proposition">
-<p class="evidence-marks"><a href="https://github.com/wcook04/plectis-erdos/blob/436f55ebdafa67e4af0fff79f621c13f2ded12bf/lean/ErdosProblems/Erdos269/PaperCompleteR20/RealBoundDenominatorReduction.lean#L25">Lean</a> · <a href="https://github.com/wcook04/plectis-erdos/blob/b4d9b60327e3c4d4cc50acb37e62268788cd77e0/evidence/erdos269-running-lcm-reasoning-surface.md#long269-long-denominator-reduction-comparator">Comparator</a></p>
+<p class="evidence-marks"><a href="https://github.com/wcook04/plectis-erdos/blob/436f55ebdafa67e4af0fff79f621c13f2ded12bf/lean/ErdosProblems/Erdos269/PaperCompleteR20/RealBoundDenominatorReduction.lean#L25">Lean</a> · <a href="https://github.com/wcook04/plectis-erdos/blob/462b2df00db7472239f15514c43533f2fa417a59/evidence/erdos269-running-lcm-reasoning-surface.md#long269-long-denominator-reduction-comparator">Comparator</a></p>
 
-**Proposition 50** (conditional denominator reduction). *If $`c_n=D_{\mathrm{sm}}d_n`$ for every $`n`$, with $`D_{\mathrm{sm}}>0`$, then the recurrence and iterated recurrence for $`(d_n)`$ have multiplier $`B`$ in place of $`D`$. Moreover, for every $`n`$ and every real $`t`$,*
+**Proposition 53** (conditional denominator reduction). *If $`c_n=D_{\mathrm{sm}}d_n`$ for every $`n`$, with $`D_{\mathrm{sm}}>0`$, then the recurrence and iterated recurrence for $`(d_n)`$ have multiplier $`B`$ in place of $`D`$. Moreover, for every $`n`$ and every real $`t`$,*
 ``` math
 0<c_n\le Dt\quad\Longleftrightarrow\quad0<d_n\le Bt.
 ```
@@ -2410,22 +2491,22 @@ Growth of the radix product is not enough: $`b_n=3`$, $`m_n=1`$, $`D=2`$ and $`c
 ```
 The congruence is an induction, since $`D_{\mathrm{sm}}\mid D`$. For the equivalence, cancel the positive greatest common divisor; the remaining factor of $`c_A`$ is coprime to the remaining modulus. Thus it is growth of the required prime valuations, not growth of the product as a real number, that ensures divisibility.
 
-For the actual radices the product is $`P_n/P_A`$. Its valuations at $`2,3,5`$ all tend to infinity, so every fixed $`D_{\mathrm{sm}}`$ eventually divides $`c_n`$, for any integral initial value $`c_A`$. Under rationality $`S=N/D`$ in lowest terms, one may start at $`A=1`$: $`c_1=DX_1=N-D`$ is integral and coprime to $`D_{\mathrm{sm}}`$. Since $`P_1=2`$, the criterion becomes $`D_{\mathrm{sm}}\mid P_n/2=h_n`$, exactly the onset already obtained from the finite-prefix identity in Proposition [35](#long269%3Ares%3Aexact-denominator). This is an alternative proof of the divisibility step, not an additional arithmetic hypothesis left to verify for $`S`$. The finite-prefix proof in Theorem [34](#long269%3Ares%3Aactual-cancellation) remains valid.
+For the actual radices the product is $`P_n/P_A`$. Its valuations at $`2,3,5`$ all tend to infinity, so every fixed $`D_{\mathrm{sm}}`$ eventually divides $`c_n`$, for any integral initial value $`c_A`$. Under rationality $`S=N/D`$ in lowest terms, one may start at $`A=1`$: $`c_1=DX_1=N-D`$ is integral and coprime to $`D_{\mathrm{sm}}`$. Since $`P_1=2`$, the criterion becomes $`D_{\mathrm{sm}}\mid P_n/2=h_n`$, exactly the onset already obtained from the finite-prefix identity in Proposition [38](#long269%3Ares%3Aexact-denominator). This is an alternative proof of the divisibility step, not an additional arithmetic hypothesis left to verify for $`S`$. The finite-prefix proof in Theorem [37](#long269%3Ares%3Aactual-cancellation) remains valid.
 
 <div id="long269:long:windowconsumer" class="proposition">
-<p class="evidence-marks"><a href="https://github.com/wcook04/plectis-erdos/blob/436f55ebdafa67e4af0fff79f621c13f2ded12bf/lean/ErdosProblems/Erdos269/RestrictedFloorSum.lean#L645">Lean</a> · <a href="https://github.com/wcook04/plectis-erdos/blob/b4d9b60327e3c4d4cc50acb37e62268788cd77e0/evidence/erdos269-running-lcm-reasoning-surface.md#long269-long-windowconsumer-comparator">Comparator</a></p>
+<p class="evidence-marks"><a href="https://github.com/wcook04/plectis-erdos/blob/436f55ebdafa67e4af0fff79f621c13f2ded12bf/lean/ErdosProblems/Erdos269/RestrictedFloorSum.lean#L645">Lean</a> · <a href="https://github.com/wcook04/plectis-erdos/blob/462b2df00db7472239f15514c43533f2fa417a59/evidence/erdos269-running-lcm-reasoning-surface.md#long269-long-windowconsumer-comparator">Comparator</a></p>
 
-**Proposition 51** (segments satisfying the residue inequality exclude a positive bounded integer solution). *Let $`(b_n)`$ and $`(m_n)`$ be sequences of nonnegative integers, let $`G:\mathbb{N}_{>0}\times\mathbb{N}\to\mathbb{N}`$, and assume the residue condition [\[long269:eq:actual-escape\]](#long269%3Aeq%3Aactual-escape) for these sequences and $`G`$, using $`|W_{\ell,h}|>0`$ as the modulus. Fix $`B>0`$ coprime to $`30`$. There is no integral sequence $`(d_n)`$ satisfying simultaneously $`d_{n+1}=b_nd_n-Bm_n`$, $`d_n>0`$ and $`|d_n|\le G(B,n)`$ for every $`n\ge0`$.*
+**Proposition 54** (segments satisfying the residue inequality exclude a positive bounded integer solution). *Let $`(b_n)`$ and $`(m_n)`$ be sequences of nonnegative integers, let $`G:\mathbb{N}_{>0}\times\mathbb{N}\to\mathbb{N}`$, and assume the residue condition [\[long269:eq:actual-escape\]](#long269%3Aeq%3Aactual-escape) for these sequences and $`G`$, using $`|W_{\ell,h}|>0`$ as the modulus. Fix $`B>0`$ coprime to $`30`$. There is no integral sequence $`(d_n)`$ satisfying simultaneously $`d_{n+1}=b_nd_n-Bm_n`$, $`d_n>0`$ and $`|d_n|\le G(B,n)`$ for every $`n\ge0`$.*
 
 </div>
 
 <div class="proof">
 
-*Proof.* Choose one segment satisfying the residue inequality $`(\ell,h)`$. The iterated recurrence gives $`d_{\ell+h}\equiv-BF_{\ell,h}`$ modulo $`|W_{\ell,h}|`$. The endpoint value is positive and at most $`G(B,\ell+h)`$, whereas the least positive residue of the right-hand side exceeds that bound, so Proposition [38](#long269%3Ares%3Aconsumer) applies. ◻
+*Proof.* Choose one segment satisfying the residue inequality $`(\ell,h)`$. The iterated recurrence gives $`d_{\ell+h}\equiv-BF_{\ell,h}`$ modulo $`|W_{\ell,h}|`$. The endpoint value is positive and at most $`G(B,\ell+h)`$, whereas the least positive residue of the right-hand side exceeds that bound, so Proposition [41](#long269%3Ares%3Aconsumer) applies. ◻
 
 </div>
 
-Product growth gives room for a large residue; it does not put the actual residue there. For the constant data $`b_n=2`$, $`m_n=1`$, the positive solution is $`d_n=B`$. Every segment has $`W=2^h`$, $`F=2^h-1`$ and $`-BF\equiv B\pmod W`$. Its least positive residue is therefore at most $`B`$, however large $`W`$ becomes, so no bound $`G(B,n)\ge B`$ can pass the test. For the actual three-prime coefficients and $`G=K`$, Theorem [39](#long269%3Ares%3Aactual-escape-endpoint) makes the residue-inequality hypothesis equivalent to irrationality of $`S`$. That equivalence does not hold for an arbitrary choice of $`G`$.
+Product growth gives room for a large residue; it does not put the actual residue there. For the constant data $`b_n=2`$, $`m_n=1`$, the positive solution is $`d_n=B`$. Every segment has $`W=2^h`$, $`F=2^h-1`$ and $`-BF\equiv B\pmod W`$. Its least positive residue is therefore at most $`B`$, however large $`W`$ becomes, so no bound $`G(B,n)\ge B`$ can pass the test. For the actual three-prime coefficients and $`G=K`$, Theorem [42](#long269%3Ares%3Aactual-escape-endpoint) makes the residue-inequality hypothesis equivalent to irrationality of $`S`$. That equivalence does not hold for an arbitrary choice of $`G`$.
 
 Coprimality with $`30`$ selects the denominators covered by the hypothesis; once a segment is fixed, the finite contradiction does not use it. The conventions cover the edge cases: a zero product of the bases is excluded, a zero residue is represented by the full modulus, and positivity prevents the endpoint value from vanishing. The version stated with a nonzero smooth factor assumes the exact factorisation $`c_n=D_{\mathrm{sm}}d_n`$, the corresponding recurrence for $`(c_n)`$ and the positive upper bound for $`(d_n)`$, and gives the same contradiction.
 
@@ -2646,7 +2727,7 @@ Lean proves this translation, which preserves the denominator, its smooth factor
 
 # Dependencies and remaining questions
 
-The table separates the established special cases from the ordinary generalisations awaiting formalisation and the unresolved repeated-sum condition. Exact kernel rank concerns separation of a function; the residue criterion concerns a scalar sum and still needs arithmetic existence for its segments.
+The table records the inputs to the arguments of this paper. For the full sum with multiplicities, the external proof in \[jenw1n269\] also gives the residue condition by the equivalence in Section [10](#long269%3Asec%3Aescape).
 
 <div class="center">
 
@@ -2659,14 +2740,14 @@ The table separates the established special cases from the ordinary generalisati
 | Distinct values, blocks | Dyadic blocks, finitely many affine maps with disjoint images, integrality of the scaled tails and the irrationality of $`\log p/\log q`$. The theorem for $`\{2,3,5\}`$ is checked in Lean; the general criterion has an ordinary proof, and Remark [16](#long269%3Ares%3Adistinct-height-sets) adds exact finite computations. No statement about the repeated sums. |
 | Arbitrary-order rank | Diagonal rescaling, separate one-dimensional densities and a staircase determinant; checked in Lean. |
 | Tail recurrence | Counting the original multiplicities, normalising by half the boundary running LCM, and convergence; an abstract recurrence would not identify the sum. |
-| Denominator reduction | A finite prefix with cleared denominators and an upper bound for positive integer tails. The first valid index is determined exactly (Proposition [35](#long269%3Ares%3Aexact-denominator)); checked in Lean. |
-| Residue criterion | The actual recurrence, a dominating bound and segment products comparable to $`8^h`$; the inequality at arbitrarily late starts remains unproved. |
+| Denominator reduction | A finite prefix with cleared denominators and an upper bound for positive integer tails. The first valid index is determined exactly (Proposition [38](#long269%3Ares%3Aexact-denominator)); checked in Lean. |
+| Residue criterion | The actual recurrence, a dominating bound and segment products comparable to $`8^h`$. The equivalence gives no explicit bound on the first successful length. |
 | Weighted differences | Exact reindexing and the contributions of the new boundary strips; integer enumeration checks the displayed counterexample to third-difference cancellation. |
 | Finite computations | Direct checks settle only their individual segments. The two large exclusions have published witnesses and exact checkers, and the larger scan a published saved run; none is a theorem input. |
 
 </div>
 
-None of these results proves irrationality of the repeated sum $`\mathcal R_P`$ for three or more primes.
+The external result concerns irrationality. The two-prime transcendence argument has a different last step.
 
 <a id="long269:sec:coverage"></a>
 
@@ -2682,7 +2763,7 @@ A theorem whose own statement is conditional is formalised exactly as stated. Th
 
 <div class="thebibliography">
 
-99 Paul Erdős and Ronald L. Graham, *Old and New Problems and Results in Combinatorial Number Theory*, Monographies de L’Enseignement Mathématique **28**, L’Enseignement Mathématique (1980), [source](https://mathweb.ucsd.edu/~ronspubs/80_11_number_theory.pdf). Paul Erdős, *On the irrationality of certain series: problems and results*, in *New Advances in Transcendence Theory*, Cambridge University Press (1988), 102–109, [doi:`10.1017/CBO9780511897184.009`](https://doi.org/10.1017/CBO9780511897184.009). Paul Erdős, *Letter to the Editor*, Fibonacci Quarterly **12**, no. 4 (1974), 335, [source](https://www.fq.math.ca/Scanned/12-4/letter.pdf). Thomas F. Bloom, *Erdős Problem \#269* (2026), [source](https://www.erdosproblems.com/269). Accessed 28 July 2026. *Missing Erdős problems*, discussion thread on the erdosproblems.com forum, posts 2427 by Alfaiz (26 December 2025) and 2531 by Thomas F. Bloom (28 December 2025), [source](https://www.erdosproblems.com/forum/thread/Missing%20Erd%C5%91s%20problems). Accessed 26 September 2026. Paul Erdős, *A survey of problems in combinatorial number theory*, Annals of Discrete Mathematics **6** (1980), 89–115. P. H. Diananda and A. Oppenheim, *Criteria for irrationality of certain classes of numbers II*, American Mathematical Monthly **62**, no. 4 (1955), 222–225. Cited in the form stated by Serbenyuk, arXiv:[1706.03124](https://arxiv.org/abs/1706.03124), Theorem 1. Paul Erdős, *Some problems and results on the irrationality of the sum of infinite series*, Journal of Mathematical Sciences **10** (1975), 1–7, [source](https://users.renyi.hu/~p_erdos/1976-44.pdf). The Formal Conjectures Authors, *FormalConjectures.ErdosProblems.269* (2025), [source](https://github.com/google-deepmind/formal-conjectures/blob/f776d2f2039351b00737ffcafb9d7d7666e1d9af/FormalConjectures/ErdosProblems/269.lean). Tom M. Apostol, *Introduction to Analytic Number Theory*, Springer (1976), [doi:`10.1007/978-1-4757-5579-4`](https://doi.org/10.1007/978-1-4757-5579-4). Adolf Hildebrand, *On the number of positive integers $`\le`$ x and free of prime factors \> y*, Journal of Number Theory **22** (1986), 289–307, [doi:`10.1016/0022-314X(86)90013-2`](https://doi.org/10.1016/0022-314X(86)90013-2). Hugh L. Montgomery and Robert C. Vaughan, *The Prime Number Theorem*, in *Multiplicative Number Theory I: Classical Theory*, Cambridge Studies in Advanced Mathematics **97**, Cambridge University Press (2007), 168–198, [doi:`10.1017/CBO9780511618314.008`](https://doi.org/10.1017/CBO9780511618314.008). Vjekoslav Kovač and Terence Tao, *On several irrationality problems for Ahmes series*, Acta Mathematica Hungarica **175** (2025), 572–608, [doi:`10.1007/s10474-025-01528-0`](https://doi.org/10.1007/s10474-025-01528-0); arXiv:[2406.17593](https://arxiv.org/abs/2406.17593). R. P. Stanley, *Smith normal form in combinatorics*, J. Combin. Theory Ser. A **144** (2016), 476–495, doi:[10.1016/j.jcta.2016.06.013](https://doi.org/10.1016/j.jcta.2016.06.013); arXiv:[1602.00166v1](https://arxiv.org/abs/1602.00166v1). Yann Bugeaud and Michel Laurent, *Transcendence and continued fraction expansion of values of Hecke–Mahler series*, Acta Arithmetica **209** (2023), 59–90, [doi:`10.4064/aa220323-18-1`](https://doi.org/10.4064/aa220323-18-1); arXiv:[2203.12901](https://arxiv.org/abs/2203.12901). John H. Loxton and Alfred J. van der Poorten, *Arithmetic properties of certain functions in several variables III*, Bulletin of the Australian Mathematical Society **16** (1977), 15–47, [doi:`10.1017/S0004972700022978`](https://doi.org/10.1017/S0004972700022978). Steve Fan, *Comment on Erdős Problem \#269, thread 269, post 7218* (2026), [source](https://www.erdosproblems.com/forum/thread/269#post-7218). Public forum post, 26 June 2026, thread 269, post 7218. Paul Erdős and Ernst G. Straus, *On the irrationality of certain series*, Pacific Journal of Mathematics **55**, no. 1 (1974), 85–92, [doi:`10.2140/pjm.1974.55.85`](https://doi.org/10.2140/pjm.1974.55.85). Jaroslav Hančl and Robert Tijdeman, *On the irrationality of Cantor and Ahmes series*, Publicationes Mathematicae Debrecen **65**, no. 3–4 (2004), 371–380, [doi:`10.5486/PMD.2004.3254`](https://doi.org/10.5486/PMD.2004.3254). Angeliki Koutsoukou-Argyraki and Wenda Li, *Irrationality Criteria for Series by Erdős and Straus*, Archive of Formal Proofs (2020), [source](https://isa-afp.org/entries/Irrational_Series_Erdos_Straus.html). Entry dated 12 May 2020; proof-document version consulted: 6 February 2026. Paul Erdős and S. James Taylor, *On the set of points of convergence of a lacunary trigonometric series and the equidistribution properties of related sequences*, Proceedings of the London Mathematical Society **s3-7**, no. 1 (1957), 598–615, [doi:`10.1112/plms/s3-7.1.598`](https://doi.org/10.1112/plms/s3-7.1.598). Steve Fan, *Strongly complete sets and a conjecture of Erdős* (2026), [source](https://arxiv.org/abs/2607.14071v1); arXiv:[2607.14071](https://arxiv.org/abs/2607.14071). The cited Lemma 3.1 is in arXiv v1, 15 July 2026. Paul Lévy, *Sur le développement en fraction continue d’un nombre choisi au hasard*, Compositio Mathematica **3** (1936), 286–303, [source](https://www.numdam.org/item/CM_1936__3__286_0/). Wieb Bosma, Cor Kraaikamp, S. Hommersom, M. Keune, C. Kooloos, W. van Loon, R. Loos, E. Omiljan, G. Popma, D. Venhoek and M. Zwart, *Continued Fractions* (2013), [source](https://www.math.ru.nl/~bosma/Students/CF.pdf). Jaroslav Hančl and Robert Tijdeman, *On the irrationality of polynomial Cantor series*, Acta Arithmetica **133**, no. 1 (2008), 37–52, [doi:`10.4064/aa133-1-3`](https://doi.org/10.4064/aa133-1-3). Florian Luca, Joël Ouaknine and James Worrell, *Transcendence of Hecke–Mahler Series*, Bulletin of the London Mathematical Society **57**, no. 5 (2025), 1360–1368, [doi:`10.1112/blms.70033`](https://doi.org/10.1112/blms.70033); arXiv:[2412.07908](https://arxiv.org/abs/2412.07908). Numbered references use the published article. Pavol Kebis, Florian Luca, Joël Ouaknine, Andrew Scoones and James Worrell, *On Transcendence of Numbers Related to Sturmian and Arnoux-Rauzy Words*, in *51st International Colloquium on Automata, Languages, and Programming (ICALP 2024)*, Leibniz International Proceedings in Informatics **297**, Schloss Dagstuhl – Leibniz-Zentrum für Informatik (2024), 144:1–144:15, [doi:`10.4230/LIPIcs.ICALP.2024.144`](https://doi.org/10.4230/LIPIcs.ICALP.2024.144). Robert Tijdeman and H. G. Meijer, *On integers generated by a finite number of fixed primes*, Compositio Mathematica **29**, no. 3 (1974), 273–286, [source](https://www.numdam.org/article/CM_1974__29_3_273_0.pdf). Alessandro Languasco, Florian Luca, Pieter Moree and Alain Togbé, *Sequences of integers generated by two fixed primes*, Abhandlungen aus dem Mathematischen Seminar der Universität Hamburg **95** (2025), 123–148, [doi:`10.1007/s12188-025-00293-9`](https://doi.org/10.1007/s12188-025-00293-9); arXiv:[2309.12806](https://arxiv.org/abs/2309.12806). Boris Adamczewski and Yann Bugeaud, *On the complexity of algebraic numbers I. Expansions in integer bases*, Annals of Mathematics **165**, no. 2 (2007), 547–565, [doi:`10.4007/annals.2007.165.547`](https://doi.org/10.4007/annals.2007.165.547). Federico Pellarin, *On the arithmetic properties of complex values of Hecke–Mahler series I. The rank one case*, Annali della Scuola Normale Superiore di Pisa, Classe di Scienze (5) **5**, no. 3 (2006), 329–374, [published source](https://www.numdam.org/item/ASNSP_2006_5_5_3_329_0/). Boris Adamczewski and Colin Faverjon, *A new proof of Nishioka’s theorem in Mahler’s method*, Comptes Rendus. Mathématique **361** (2023), 1011–1028, [doi:`10.5802/crmath.458`](https://doi.org/10.5802/crmath.458). Boris Adamczewski and Colin Faverjon, *Mahler’s method in several variables and finite automata*, Annals of Mathematics **204**, no. 2 (2026), 455–533, [doi:`10.4007/annals.2026.204.2.1`](https://doi.org/10.4007/annals.2026.204.2.1). Online 13 September 2026; locators here refer to the [68-page author manuscript](https://faverjon.perso.math.cnrs.fr/AdamczewskiFaverjon_MahlerFiniteAutomata.pdf).
+99 JenW1N, *Erdős problem 269, irrationality*, [Conjectures.io verification report and review decision](https://conjectures.io/results/c16c51a8-730f-4a9c-8f3c-b6d417249936), verified 20 November 2026, approved 12 December 2026. [Lean source](https://conjectures.io/results/c16c51a8-730f-4a9c-8f3c-b6d417249936/solution/download). Paul Erdős and Ronald L. Graham, *Old and New Problems and Results in Combinatorial Number Theory*, Monographies de L’Enseignement Mathématique **28**, L’Enseignement Mathématique (1980), [source](https://mathweb.ucsd.edu/~ronspubs/80_11_number_theory.pdf). Paul Erdős, *On the irrationality of certain series: problems and results*, in *New Advances in Transcendence Theory*, Cambridge University Press (1988), 102–109, [doi:`10.1017/CBO9780511897184.009`](https://doi.org/10.1017/CBO9780511897184.009). Paul Erdős, *Letter to the Editor*, Fibonacci Quarterly **12**, no. 4 (1974), 335, [source](https://www.fq.math.ca/Scanned/12-4/letter.pdf). Thomas F. Bloom, *Erdős Problem \#269* (2026), [source](https://www.erdosproblems.com/269). Accessed 28 July 2026. *Missing Erdős problems*, discussion thread on the erdosproblems.com forum, posts 2427 by Alfaiz (26 December 2025) and 2531 by Thomas F. Bloom (28 December 2025), [source](https://www.erdosproblems.com/forum/thread/Missing%20Erd%C5%91s%20problems). Accessed 26 September 2026. Paul Erdős, *A survey of problems in combinatorial number theory*, Annals of Discrete Mathematics **6** (1980), 89–115. P. H. Diananda and A. Oppenheim, *Criteria for irrationality of certain classes of numbers II*, American Mathematical Monthly **62**, no. 4 (1955), 222–225. Cited in the form stated by Serbenyuk, arXiv:[1706.03124v5](https://arxiv.org/abs/1706.03124v5), Theorem 2.1, pp. 396–397. Paul Erdős, *Some problems and results on the irrationality of the sum of infinite series*, Journal of Mathematical Sciences **10** (1975), 1–7, [source](https://users.renyi.hu/~p_erdos/1976-44.pdf). The Formal Conjectures Authors, *FormalConjectures.ErdosProblems.269* (2025), [source](https://github.com/google-deepmind/formal-conjectures/blob/f776d2f2039351b00737ffcafb9d7d7666e1d9af/FormalConjectures/ErdosProblems/269.lean). Tom M. Apostol, *Introduction to Analytic Number Theory*, Springer (1976), [doi:`10.1007/978-1-4757-5579-4`](https://doi.org/10.1007/978-1-4757-5579-4). Adolf Hildebrand, *On the number of positive integers $`\le`$ x and free of prime factors \> y*, Journal of Number Theory **22** (1986), 289–307, [doi:`10.1016/0022-314X(86)90013-2`](https://doi.org/10.1016/0022-314X(86)90013-2). Hugh L. Montgomery and Robert C. Vaughan, *The Prime Number Theorem*, in *Multiplicative Number Theory I: Classical Theory*, Cambridge Studies in Advanced Mathematics **97**, Cambridge University Press (2007), 168–198, [doi:`10.1017/CBO9780511618314.008`](https://doi.org/10.1017/CBO9780511618314.008). Vjekoslav Kovač and Terence Tao, *On several irrationality problems for Ahmes series*, Acta Mathematica Hungarica **175** (2025), 572–608, [doi:`10.1007/s10474-025-01528-0`](https://doi.org/10.1007/s10474-025-01528-0); arXiv:[2406.17593](https://arxiv.org/abs/2406.17593). R. P. Stanley, *Smith normal form in combinatorics*, J. Combin. Theory Ser. A **144** (2016), 476–495, doi:[10.1016/j.jcta.2016.06.013](https://doi.org/10.1016/j.jcta.2016.06.013); arXiv:[1602.00166v1](https://arxiv.org/abs/1602.00166v1). Yann Bugeaud and Michel Laurent, *Transcendence and continued fraction expansion of values of Hecke–Mahler series*, Acta Arithmetica **209** (2023), 59–90, [doi:`10.4064/aa220323-18-1`](https://doi.org/10.4064/aa220323-18-1); arXiv:[2203.12901](https://arxiv.org/abs/2203.12901). John H. Loxton and Alfred J. van der Poorten, *Arithmetic properties of certain functions in several variables III*, Bulletin of the Australian Mathematical Society **16** (1977), 15–47, [doi:`10.1017/S0004972700022978`](https://doi.org/10.1017/S0004972700022978). Steve Fan, *Comment on Erdős Problem \#269, thread 269, post 7218* (2026), [source](https://www.erdosproblems.com/forum/thread/269#post-7218). Public forum post, 26 June 2026, thread 269, post 7218. Paul Erdős and Ernst G. Straus, *On the irrationality of certain series*, Pacific Journal of Mathematics **55**, no. 1 (1974), 85–92, [doi:`10.2140/pjm.1974.55.85`](https://doi.org/10.2140/pjm.1974.55.85). Jaroslav Hančl and Robert Tijdeman, *On the irrationality of Cantor and Ahmes series*, Publicationes Mathematicae Debrecen **65**, no. 3–4 (2004), 371–380, [doi:`10.5486/PMD.2004.3254`](https://doi.org/10.5486/PMD.2004.3254). Angeliki Koutsoukou-Argyraki and Wenda Li, *Irrationality Criteria for Series by Erdős and Straus*, Archive of Formal Proofs (2020), [source](https://isa-afp.org/entries/Irrational_Series_Erdos_Straus.html). Entry dated 12 May 2020; proof-document version consulted: 6 February 2026. Paul Erdős and S. James Taylor, *On the set of points of convergence of a lacunary trigonometric series and the equidistribution properties of related sequences*, Proceedings of the London Mathematical Society **s3-7**, no. 1 (1957), 598–615, [doi:`10.1112/plms/s3-7.1.598`](https://doi.org/10.1112/plms/s3-7.1.598). Steve Fan, *Strongly complete sets and a conjecture of Erdős* (2026), [source](https://arxiv.org/abs/2607.14071v1); arXiv:[2607.14071](https://arxiv.org/abs/2607.14071). The cited Lemma 3.1 is in arXiv v1, 15 July 2026. Paul Lévy, *Sur le développement en fraction continue d’un nombre choisi au hasard*, Compositio Mathematica **3** (1936), 286–303, [source](https://www.numdam.org/item/CM_1936__3__286_0/). Wieb Bosma, Cor Kraaikamp, S. Hommersom, M. Keune, C. Kooloos, W. van Loon, R. Loos, E. Omiljan, G. Popma, D. Venhoek and M. Zwart, *Continued Fractions* (2013), [source](https://www.math.ru.nl/~bosma/Students/CF.pdf). Jaroslav Hančl and Robert Tijdeman, *On the irrationality of polynomial Cantor series*, Acta Arithmetica **133**, no. 1 (2008), 37–52, [doi:`10.4064/aa133-1-3`](https://doi.org/10.4064/aa133-1-3). Florian Luca, Joël Ouaknine and James Worrell, *Transcendence of Hecke–Mahler Series*, Bulletin of the London Mathematical Society **57**, no. 5 (2025), 1360–1368, [doi:`10.1112/blms.70033`](https://doi.org/10.1112/blms.70033); arXiv:[2412.07908](https://arxiv.org/abs/2412.07908). Numbered references use the published article. Pavol Kebis, Florian Luca, Joël Ouaknine, Andrew Scoones and James Worrell, *On Transcendence of Numbers Related to Sturmian and Arnoux-Rauzy Words*, in *51st International Colloquium on Automata, Languages, and Programming (ICALP 2024)*, Leibniz International Proceedings in Informatics **297**, Schloss Dagstuhl – Leibniz-Zentrum für Informatik (2024), 144:1–144:15, [doi:`10.4230/LIPIcs.ICALP.2024.144`](https://doi.org/10.4230/LIPIcs.ICALP.2024.144). Robert Tijdeman and H. G. Meijer, *On integers generated by a finite number of fixed primes*, Compositio Mathematica **29**, no. 3 (1974), 273–286, [source](https://www.numdam.org/article/CM_1974__29_3_273_0.pdf). Alessandro Languasco, Florian Luca, Pieter Moree and Alain Togbé, *Sequences of integers generated by two fixed primes*, Abhandlungen aus dem Mathematischen Seminar der Universität Hamburg **95** (2025), 123–148, [doi:`10.1007/s12188-025-00293-9`](https://doi.org/10.1007/s12188-025-00293-9); arXiv:[2309.12806](https://arxiv.org/abs/2309.12806). Boris Adamczewski and Yann Bugeaud, *On the complexity of algebraic numbers I. Expansions in integer bases*, Annals of Mathematics **165**, no. 2 (2007), 547–565, [doi:`10.4007/annals.2007.165.547`](https://doi.org/10.4007/annals.2007.165.547). Federico Pellarin, *On the arithmetic properties of complex values of Hecke–Mahler series I. The rank one case*, Annali della Scuola Normale Superiore di Pisa, Classe di Scienze (5) **5**, no. 3 (2006), 329–374, [published source](https://www.numdam.org/item/ASNSP_2006_5_5_3_329_0/). Boris Adamczewski and Colin Faverjon, *A new proof of Nishioka’s theorem in Mahler’s method*, Comptes Rendus. Mathématique **361** (2023), 1011–1028, [doi:`10.5802/crmath.458`](https://doi.org/10.5802/crmath.458). Boris Adamczewski and Colin Faverjon, *Mahler’s method in several variables and finite automata*, Annals of Mathematics **204**, no. 2 (2026), 455–533, [doi:`10.4007/annals.2026.204.2.1`](https://doi.org/10.4007/annals.2026.204.2.1). Online 13 September 2026; locators here refer to the [68-page author manuscript](https://faverjon.perso.math.cnrs.fr/AdamczewskiFaverjon_MahlerFiniteAutomata.pdf).
 
 </div>
 

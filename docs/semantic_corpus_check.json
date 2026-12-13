@@ -1,7 +1,7 @@
 {
   "builder_schema": "erdos249257-semantic-corpus/1",
-  "input_fingerprint": "sha256:e4ff42c5052d8e0ea88b904fcd2567e019b346153345a78858e650a7f63b9e63",
-  "output_digest": "sha256:b3b93afd166419bbaf007539053b3668f81576c758d2a29d32e210d6bbf026df",
+  "input_fingerprint": "sha256:ee756ef41cf326ed88bb627a412d2713eef20c5fac1751743c090591d8ef4d62",
+  "output_digest": "sha256:35c6173631da62cbd3a2989952d26ea378cc08681ec0bd863cb37517a68a1240",
   "schema": "erdos249257-semantic-corpus-check/1",
   "summary": {
     "declarations": 164639,
@@ -114,7 +114,7 @@
     "statement_nodes": 15083
   },
   "surface_digests": {
-    "docs/RESULTS.md": "sha256:4b2947142ea31b0a1aeb69a516296320d7d579cfd6ac739da4adc9a319bc934f",
+    "docs/RESULTS.md": "sha256:a01bd61f155a0bd22ff83478f7963a646c475e1163a9b5188a21400fa2dd469e",
     "paper/systems/claim-faithful-publication-systems-paper.tex": "sha256:b6c54d522ad39c0c9d59efdaeb12aa892ff6493d2fe4ccc2a3f9d8e6cdcb3f8f",
     "paper/systems/cold-clone-to-proof-receipt.tex": "sha256:b49322acf67d58f7018ce742206bd3ed00fe3446fb71b269a6774cd178dd568b"
   },
