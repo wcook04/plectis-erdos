@@ -1,6 +1,6 @@
 {
   "schema": "exposition-method-version/1",
-  "version": "2026-10-07.1",
+  "version": "2026-12-13.1",
   "required_roles": [
     "guidance",
     "skill",
@@ -24,7 +24,7 @@
     },
     {
       "path": "skills/public-mathematical-writing/SKILL.md",
-      "sha256": "6bf9f059fccee30b02e8852e46061a8fa184f94a221b9d235ad94cbf72c2644f",
+      "sha256": "dd7b387f17a361c95fb805d340488327489c1023d0cb21f11f25ebfb690ef1fb",
       "role": "skill"
     },
     {
@@ -59,7 +59,7 @@
     },
     {
       "path": "paper/exposition/writing-mathematics-from-reviewed-revisions.pdf",
-      "sha256": "29dbff057324a5dbb8ef3526abf82e9770917711ef7fe2e70f7a6fcdfc3d3f73",
+      "sha256": "d986652d8b1e9923740a969242783f3fb8150d67fa818c06f55d6683d19e7954",
       "role": "companion_pdf"
     },
     {
@@ -79,7 +79,7 @@
     },
     {
       "path": "paper/exposition/parts/practice.tex",
-      "sha256": "dd5b09d68941b3209bf9f765964fb311ac91dc5b9d66e199a14f6ea72e4583f7",
+      "sha256": "6a1971fdb963bb14a67b33d68c4f5d80d2ac6e124f7c635e680b5487126c0553",
       "role": "companion_input"
     },
     {
