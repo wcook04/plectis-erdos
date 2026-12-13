@@ -21,8 +21,8 @@
         {
           "kind": "source_span",
           "path": "docs/RESULTS.md",
-          "start_line": 586,
-          "end_line": 593,
+          "start_line": 596,
+          "end_line": 603,
           "must_contain": [
             "Degree-restricted #1041 positive routes remain open",
             "min_c L(c) ≤ 2"
@@ -751,17 +751,17 @@
         {
           "kind": "source_span",
           "path": "docs/PRIOR_ART.md",
-          "start_line": 334,
-          "end_line": 334,
+          "start_line": 351,
+          "end_line": 351,
           "must_contain": [
-            "Priority for the two-prime result is Fan's"
+            "The note credits Fan for the two-prime repeated-sum result."
           ]
         },
         {
           "kind": "source_span",
           "path": "docs/PRIOR_ART.md",
-          "start_line": 381,
-          "end_line": 381,
+          "start_line": 398,
+          "end_line": 398,
           "must_contain": [
             "no priority claim is attached to them"
           ]

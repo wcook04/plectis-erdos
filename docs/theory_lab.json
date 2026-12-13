@@ -19,7 +19,7 @@
  "source_provenance": {
   "identity_kind": "content_addressed_input_set",
   "declaration_atlas_digest": "sha256:25fff130fe45009469846b42ab44f76594c1380028c450e159c769e7e0e0e333",
-  "semantic_corpus_digest": "sha256:678ff255c5ebea373d45dde9c191aea94b75e5c59127718091188a7188fcb2dc",
+  "semantic_corpus_digest": "sha256:a0a6fe6fca144df24542f5f03e581df26f20a4fdd1196bee619edef57f263662",
   "authored_lab_source_digests": {
    "docs/semantic/lab/benchmark_items.json": "sha256:51e9f9fde535fdb0e526f0826239eace0cfa478a6f30b37d663c1432bd1f984f",
    "docs/semantic/lab/benchmark_results.json": "sha256:37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",

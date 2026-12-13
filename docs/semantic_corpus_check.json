@@ -1,7 +1,7 @@
 {
   "builder_schema": "erdos249257-semantic-corpus/1",
-  "input_fingerprint": "sha256:fd395ef03dce0763b0ad363a978c33ff7ec0cb22c76e34e175416bc238b1f55a",
-  "output_digest": "sha256:678ff255c5ebea373d45dde9c191aea94b75e5c59127718091188a7188fcb2dc",
+  "input_fingerprint": "sha256:d348318ae333dc72201ba04b7f9d723cd560081152d5f5a37bc1ca37ff373a94",
+  "output_digest": "sha256:a0a6fe6fca144df24542f5f03e581df26f20a4fdd1196bee619edef57f263662",
   "schema": "erdos249257-semantic-corpus-check/1",
   "summary": {
     "declarations": 164639,
