@@ -955,7 +955,7 @@
           "source": "paper/269/erdos-269-three-prime-running-lcm.tex",
           "rendered": "paper/269/erdos-269-three-prime-running-lcm.pdf",
           "formal_source_ref": "99f4bf47422abbd8757cbb22b50ba079d764d3a7",
-          "role": "The note proves distinct-height irrationality for {2,3,5} and a residue criterion for the repeated sum. The long paper gives the general distinct-height proof. JenW1N’s external Lean proof settles the repeated sum for every finite set of at least two primes.",
+          "role": "The note proves the distinct-height {2,3,5} theorem and a residue criterion for the repeated sum. The long paper gives the general distinct-height proof. JenW1N’s external Lean proof settles the repeated sum for every finite set of at least two primes.",
           "anchor_label_allowlist": [
             "res:distinct-height-235",
             "res:consumer",

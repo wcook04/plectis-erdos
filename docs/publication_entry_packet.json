@@ -107,7 +107,7 @@
   },
   "authority_posture": "navigation_projection_not_Lean_proof_authority_and_not_historical_evidence_authority",
   "content_hashes": {
-    "docs/claims.json": "sha256:5aeb78ffe9c6821698042641b60d538bd01a04b25f4ac7900439f7e50e9d6a3f",
+    "docs/claims.json": "sha256:1ab54c03dd19746272fd2c45c1f06c2eed23094b13f4c69929354f744cb3c51f",
     "docs/methodology.json": "sha256:cef19d9092c49ba9c9b269a4b04c2c6030164bba6b80561117577713f60c3750",
     "docs/problems.json": "sha256:5e0bb56c0a1174793b34ca20d78c6938b3849361c30cfce191c2db5884aa1f49",
     "docs/publication_contract.json": "sha256:216d013ddfd5f80dc82d1404516220e20c31a1c4350817c2bfc107dc7d55ad47",
