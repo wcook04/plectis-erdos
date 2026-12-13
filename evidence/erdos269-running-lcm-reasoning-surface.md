@@ -507,7 +507,7 @@ Each Challenge states the same proposition as the Lean declaration it targets, w
 
 <a id="long269-res-rank"></a>
 
-## Proposition 7.2 (non-separability at $`\{2,3,5\}`$), page 25
+## Proposition 7.3 (non-separability at $`\{2,3,5\}`$), page 26
 
 > *With $`(p,q,r)=(2,3,5)`$,*
 > ``` math
@@ -545,7 +545,7 @@ Each Challenge states the same proposition as the Lean declaration it targets, w
 
 <a id="long269-res-infinite-rank"></a>
 
-## Theorem 7.3 (no finite separation of the kernel), page 25
+## Theorem 7.4 (no finite separation of the kernel), page 26
 
 > *<span id="long269:res:lead-infinite-rank" label="long269:res:lead-infinite-rank"></span> Let $`p,q,r`$ be primes with $`p\ne q`$, $`p\ne r`$ and $`q\ne r`$. For every $`n\ge1`$ there are injective maps $`I,J:\{0,\ldots,n-1\}\to\mathbb{N}`$ such that, for every $`k\ge0`$,*
 > ``` math
@@ -581,7 +581,7 @@ Each Challenge states the same proposition as the Lean declaration it targets, w
 
 <a id="long269-res-finite-cut-rank"></a>
 
-## Proposition 7.4 (rank of threshold columns), page 27
+## Proposition 7.5 (rank of threshold columns), page 28
 
 > *Let $`m\ge1`$ and let $`c`$ lie in a field with $`c\ne0,1`$. For $`0\le h\le m`$, let $`v_h`$ be the length-$`m`$ column whose first $`h`$ entries are $`1`$ and whose remaining entries are $`c`$. If the distinct columns of a matrix are the $`v_h`$ with $`h`$ in a nonempty set $`E\subseteq\{0,\ldots,m\}`$, then its rank is*
 > ``` math
@@ -622,7 +622,7 @@ theorem rank_cutMatrix {F : Type*} [Field F] {ι : Type*} [Fintype ι]
 
 <a id="long269-lem-staircase-smith"></a>
 
-## Passage (beginning “long269:lem:staircase-smith…”), page 28
+## Passage (beginning “long269:lem:staircase-smith…”), page 29
 
 > *Remark 27* (Smith factors of the selected staircase). The Smith factors of $`A_N(r)`$ are $`1,r-1,\ldots,r-1`$, and $`\det A_N(r)=(1-r)^{N-1}`$.
 
@@ -630,7 +630,7 @@ theorem rank_cutMatrix {F : Type*} [Field F] {ι : Type*} [Fintype ι]
 
 <a id="long269-res-uniform-rank"></a>
 
-## Theorem 7.6 (distance from matrices of finite separated rank), page 29
+## Theorem 7.7 (distance from matrices of finite separated rank), page 30
 
 > *Let $`p,q,r`$ be pairwise distinct primes and let $`C`$ be as in [\[long269:eq:carry-matrix\]](#long269%3Aeq%3Acarry-matrix). Then*
 > ``` math
@@ -668,7 +668,7 @@ Each Challenge states the same proposition as the Lean declaration it targets, w
 
 <a id="long269-res-dyadic-alphabet"></a>
 
-## Proposition 8.1 (four possible bases), page 32
+## Proposition 8.1 (four possible bases), page 33
 
 > *For every $`a`$,*
 >
@@ -764,7 +764,7 @@ Each Challenge states the same proposition as the Lean declaration it targets, w
 
 <a id="long269-res-actual-orbit"></a>
 
-## Theorem 8.2 (the tail recurrence), page 33
+## Theorem 8.2 (the tail recurrence), page 34
 
 > *The block masses are summable and $`S=\sum_{a\ge0}s_a`$. For every $`a\ge0`$,*
 >
@@ -813,7 +813,7 @@ Each Challenge states the same proposition as the Lean declaration it targets, w
 
 <a id="long269-res-literal-triangle"></a>
 
-## Lemma 8.3 (the block numerator as a weighted lattice count), page 34
+## Lemma 8.3 (the block numerator as a weighted lattice count), page 35
 
 > *Put $`\lambda_3=\log_2 3`$, $`\lambda_5=\log_2 5`$ and $`\theta_p=1/\lambda_p`$ for $`p=3,5`$. For $`j,k\ge0`$ write $`w_{j,k}=j\lambda_3+k\lambda_5`$ and $`t_{j,k}=\{w_{j,k}\}`$. The block numerator is*
 > ``` math
@@ -857,7 +857,7 @@ Each Challenge states the same proposition as the Lean declaration it targets, w
 
 <a id="long269-res-actual-dichotomy"></a>
 
-## Proposition 8.4 (integer tails or repeated separation from the integers), page 34
+## Proposition 8.4 (integer tails or repeated separation from the integers), page 35
 
 > *For every integer $`B\ge1`$, either $`BX_a\in\mathbb{Z}`$ for some $`a\ge0`$ and every later $`a`$, or for every $`a_0`$ there is $`a\ge a_0`$ with $`|BX_a-z|\ge1/31`$ for every $`z\in\mathbb{Z}`$.*
 
@@ -885,7 +885,7 @@ Each Challenge states the same proposition as the Lean declaration it targets, w
 
 <a id="long269-res-actual-tail-bound"></a>
 
-## Theorem 9.1 (a quadratic upper bound), page 35
+## Theorem 9.1 (a quadratic upper bound), page 36
 
 > *For every $`a\ge0`$, $`0<X_a\le Q(n_a)`$.*
 
@@ -911,7 +911,7 @@ Each Challenge states the same proposition as the Lean declaration it targets, w
 
 <a id="long269-res-all-scale-lattice"></a>
 
-## Lemma 9.2 (finite denominator clearing), page 36
+## Lemma 9.2 (finite denominator clearing), page 38
 
 > *For all integers $`0\le u\le b`$ the sum over the segment $`h_b\sum_{a=u}^{b-1}s_a`$ is a natural number. If $`S=N/D`$ with $`N\in\mathbb{Z}`$ and $`D\in\mathbb{N}_{>0}`$, then $`DX_a\in\mathbb{Z}`$ for every $`a\ge1`$, and there are indices $`1\le i<j\le D+1`$ for which $`X_i-X_j\in\mathbb{Z}`$.*
 
@@ -943,7 +943,7 @@ Each Challenge states the same proposition as the Lean declaration it targets, w
 
 <a id="long269-res-actual-cancellation"></a>
 
-## Theorem 9.3 (rationality gives positive integer tails), page 37
+## Theorem 9.3 (rationality gives positive integer tails), page 38
 
 > *<span id="long269:res:lead-carry-bridge" label="long269:res:lead-carry-bridge"></span> <span id="long269:res:actual-carry-bound" label="long269:res:actual-carry-bound"></span><span id="long269:res:denominator-reduction" label="long269:res:denominator-reduction"></span> Suppose $`S=N/D`$ with $`N\in\mathbb{Z}`$, $`D\in\mathbb{N}_{>0}`$, and write*
 > ``` math
@@ -992,7 +992,7 @@ Each Challenge states the same proposition as the Lean declaration it targets, w
 
 <a id="long269-res-exact-denominator"></a>
 
-## Proposition 9.4 (exact denominators and minimal clearing), page 37
+## Proposition 9.4 (exact denominators and minimal clearing), page 38
 
 > *Suppose $`S=N/(MB)`$ is in lowest terms, with $`M=2^u3^v5^w`$ and $`\gcd(B,30)=1`$. For every $`a\ge1`$,*
 > ``` math
@@ -1088,7 +1088,7 @@ Each Challenge states the same proposition as the Lean declaration it targets, w
 
 <a id="long269-res-pinning"></a>
 
-## Proposition 9.5 (propagation of integrality and uniqueness of a small solution), page 38
+## Proposition 9.5 (propagation of integrality and uniqueness of a small solution), page 39
 
 > *For every $`a`$, $`X_a=(m_a+X_{a+1})/b_a>0`$, and if $`X_a\in\mathbb{Z}`$ then $`X_n\in\mathbb{Z}`$ for every $`n\ge a`$. Moreover, fix $`A`$, a positive width function $`w`$ with $`w(A+k)/8^{k}\to0`$, and a real sequence $`(y_n)_{n\ge A}`$ satisfying $`y_{n+1}=b_ny_n-m_n`$. If $`y_n`$ and $`X_n`$ both lie in $`(m_n/b_n,\;m_n/b_n+w(n)]`$ for every $`n\ge A`$, then $`y_A=X_A`$.*
 
@@ -1130,7 +1130,7 @@ Each Challenge states the same proposition as the Lean declaration it targets, w
 
 <a id="long269-res-jump-constrained-bound"></a>
 
-## Proposition 9.6 (a smaller quadratic bound), page 39
+## Proposition 9.6 (a smaller quadratic bound), page 40
 
 > *For every $`a\ge0`$,*
 > ``` math
@@ -1162,7 +1162,7 @@ Each Challenge states the same proposition as the Lean declaration it targets, w
 
 <a id="long269-res-consumer"></a>
 
-## Proposition 10.1 (least positive residues), page 42
+## Proposition 10.1 (least positive residues), page 43
 
 > *Let $`C>0`$ and let $`c`$ be an integer with $`0<c`$ and $`|c|\le K`$. If $`c\equiv N\pmod C`$ and $`K<\operatorname{lpr}_C(N)`$, then the hypotheses are contradictory.*
 
@@ -1193,7 +1193,7 @@ Each Challenge states the same proposition as the Lean declaration it targets, w
 
 <a id="long269-res-actual-escape-endpoint"></a>
 
-## Theorem 10.2 (a residue criterion for every dominating bound of size $`o(8^a)`$), page 42
+## Theorem 10.2 (a residue criterion for every dominating bound of size $`o(8^a)`$), page 43
 
 > *<span id="long269:res:lead-escape-equivalence" label="long269:res:lead-escape-equivalence"></span><span id="long269:res:windowconsumer" label="long269:res:windowconsumer"></span> Let $`G:\mathbb{N}_{>0}\times\mathbb{N}\to\mathbb{N}`$ satisfy $`K(B,a)\le G(B,a)`$ for all $`B`$ and $`a`$, and $`G(B,a)/8^{a}\to0`$ as $`a\to\infty`$ for each fixed $`B`$. Then*
 > ``` math
@@ -1257,7 +1257,7 @@ theorem octic_escape_whole :
 
 <a id="long269-res-residue-limit"></a>
 
-## Proposition 10.3 (the fixed-start residue limit), page 43
+## Proposition 10.3 (the fixed-start residue limit), page 44
 
 > *For fixed integers $`B,\ell\ge1`$, write*
 > ``` math
@@ -1329,7 +1329,7 @@ Each Challenge states the same proposition as the Lean declaration it targets, w
 
 <a id="long269-res-window-growth"></a>
 
-## Proposition 10.4 (growth of the product of consecutive bases), page 45
+## Proposition 10.4 (growth of the product of consecutive bases), page 46
 
 > *Put $`\theta_3=\log_32`$ and $`\theta_5=\log_52`$. For all $`\ell\ge0`$ and $`h\ge1`$,*
 > ``` math
@@ -1368,7 +1368,7 @@ Each Challenge states the same proposition as the Lean declaration it targets, w
 
 <a id="long269-res-no-bounded-length"></a>
 
-## Corollary 10.5 (a fixed maximum length cannot cover arbitrarily late starts), page 45
+## Corollary 10.5 (a fixed maximum length cannot cover arbitrarily late starts), page 46
 
 > *Fix $`B\ge1`$ coprime to $`30`$ and $`H\ge1`$. Only finitely many starts $`\ell`$ admit a segment of length at most $`H`$ satisfying the residue inequality against $`K`$.*
 
@@ -1397,7 +1397,7 @@ Each Challenge states the same proposition as the Lean declaration it targets, w
 
 <a id="long269-res-weighted-shift-identity"></a>
 
-## Lemma 12.1 (weighted shifts preserve the actual value), page 49
+## Lemma 12.1 (weighted shifts preserve the actual value), page 50
 
 > *Fix integers $`c_0,\ldots,c_\sigma`$, not all zero, independently of the positive integer shift $`r`$. Put*
 > ``` math
@@ -1454,7 +1454,7 @@ Each Challenge states the same proposition as the Lean declaration it targets, w
 
 <a id="long269-res-strip-decomposition"></a>
 
-## Proposition 12.2 (an exact interior-and-strip decomposition), page 50
+## Proposition 12.2 (an exact interior-and-strip decomposition), page 51
 
 > *For a fixed operator $`c_0,\ldots,c_\sigma`$ and $`r\ge1`$, let $`E_0=\mathcal T_a`$ and $`E_s=\mathcal T_{a+sr}\smallsetminus \mathcal T_{a+(s-1)r}`$ for $`1\le s\le\sigma`$. Then*
 > ``` math
@@ -1512,7 +1512,7 @@ Each Challenge states the same proposition as the Lean declaration it targets, w
 
 <a id="long269-res-fixed-base-recoding"></a>
 
-## Proposition 12.4 (what direct fixed-base recoding preserves), page 52
+## Proposition 12.4 (what direct fixed-base recoding preserves), page 53
 
 > *The following identities converge absolutely:*
 > ``` math
@@ -1554,7 +1554,7 @@ Each Challenge states the same proposition as the Lean declaration it targets, w
 
 <a id="long269-res-tails-equivalence"></a>
 
-## Proposition 12.6 (irrationality is equivalent to nonintegrality of every reduced tail), page 54
+## Proposition 12.6 (irrationality is equivalent to nonintegrality of every reduced tail), page 55
 
 > *Statement [\[long269:eq:tail-nonintegrality\]](#long269%3Aeq%3Atail-nonintegrality), quantified over every $`B\ge1`$ coprime to $`30`$ and every $`a\ge1`$, is equivalent to irrationality of $`S`$.*
 
@@ -1579,7 +1579,7 @@ Each Challenge states the same proposition as the Lean declaration it targets, w
 
 <a id="long269-long-denominator-reduction"></a>
 
-## Proposition 13.1 (conditional denominator reduction), page 61
+## Proposition 13.1 (conditional denominator reduction), page 62
 
 > *If $`c_n=D_{\mathrm{sm}}d_n`$ for every $`n`$, with $`D_{\mathrm{sm}}>0`$, then the recurrence and iterated recurrence for $`(d_n)`$ have multiplier $`B`$ in place of $`D`$. Moreover, for every $`n`$ and every real $`t`$,*
 > ``` math
@@ -1615,7 +1615,7 @@ Each Challenge states the same proposition as the Lean declaration it targets, w
 
 <a id="long269-long-windowconsumer"></a>
 
-## Proposition 13.2 (segments satisfying the residue inequality exclude a positive bounded integer solution), page 62
+## Proposition 13.2 (segments satisfying the residue inequality exclude a positive bounded integer solution), page 63
 
 > *Let $`(b_n)`$ and $`(m_n)`$ be sequences of nonnegative integers, let $`G:\mathbb{N}_{>0}\times\mathbb{N}\to\mathbb{N}`$, and assume the residue condition [\[long269:eq:actual-escape\]](#long269%3Aeq%3Aactual-escape) for these sequences and $`G`$, using $`|W_{\ell,h}|>0`$ as the modulus. Fix $`B>0`$ coprime to $`30`$. There is no integral sequence $`(d_n)`$ satisfying simultaneously $`d_{n+1}=b_nd_n-Bm_n`$, $`d_n>0`$ and $`|d_n|\le G(B,n)`$ for every $`n\ge0`$.*
 
