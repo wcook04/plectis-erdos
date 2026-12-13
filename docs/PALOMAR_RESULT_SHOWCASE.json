@@ -8,7 +8,7 @@
     "comparator_sha256": "c4f34656bac6072dccb7ff4b68604bd786808412decc06473652442f5a0fcaeb",
     "comparator_theorem_count": 53,
     "source_review_matrix": "HEAD:docs/claims.json::external_verification_packet.review_matrix",
-    "source_review_matrix_sha256": "72846b2b730c847722ce1f8909c1af3c3f27c2a608e3f8c54ac98c62f4afb15c",
+    "source_review_matrix_sha256": "e451e19623328d87515072034e2abd93bda6112f44862d8ec0623c6e203e1cb5",
     "source_review_family_count": 76,
     "source_review_family_count_at_dispatch": 60,
     "comparator_roster": [
@@ -585,7 +585,7 @@
   "candidate_universe": {
     "authority": "HEAD:docs/claims.json::external_verification_packet.review_matrix",
     "source_review_matrix_path": "docs/claims.json::external_verification_packet.review_matrix",
-    "source_review_matrix_sha256": "72846b2b730c847722ce1f8909c1af3c3f27c2a608e3f8c54ac98c62f4afb15c",
+    "source_review_matrix_sha256": "e451e19623328d87515072034e2abd93bda6112f44862d8ec0623c6e203e1cb5",
     "source_review_family_count": 76,
     "source_review_family_count_at_dispatch": 60,
     "selection_scope": "all_current_source_review_families_plus_targeted_theorem_forest_discoveries",
