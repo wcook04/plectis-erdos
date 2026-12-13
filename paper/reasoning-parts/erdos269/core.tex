@@ -4,7 +4,8 @@
 
 \begin{abstract}
 For three primes the reciprocal of the running least common multiple
-factors into functions of pairs of exponents. These pairs overlap.
+factors into functions of pairs of exponents. All three pairs are necessary if each factor is to omit an exponent.
+We determine exactly which sets of variables suffice for any finite support.
 Fixing one exponent gives a matrix of infinite rank in the other two.
 Even summing over that exponent gives a matrix of infinite rank. A carry in the third prime exponent
 explains both assertions. We also prove irrationality along each
@@ -59,10 +60,13 @@ for $P=\{p,q,r\}$. Then
       {\Kernel(i,0,0)\Kernel(0,j,0)\Kernel(0,0,k)} .
 \]
 All six factors use the same three primes. Each exponent now occurs in
-two numerator factors, so the three sums cannot be taken independently
-as in Section~\ref{long269:sec:two-prime}. Could a finite sum of
-products do better? Section~\ref{long269:sec:rank} answers this question,
-including the case in which one exponent has already been summed out.
+two numerator factors. Is this overlap avoidable? If each factor is
+to omit a variable, all three pairs are compulsory. More generally,
+with $d$ primes one needs every set of $d-1$ exponents.
+Section~\ref{long269:sec:rank} proves this and asks a second question.
+Can a finite \emph{sum} of products separate one variable from the rest?
+For three primes the obstruction persists even after summing out one
+variable and asking for separation of the two that remain.
 
 \paragraph{What is known about the values?}
 JenW1N's Lean proof~\cite{jenw1n269}, approved by Conjectures.io
@@ -1596,9 +1600,73 @@ $p$-exponent of the product of the three axis heights.
 The calculation for $q$ and $r$ is identical. Taking reciprocals proves
 the formula. Setting an exponent to zero keeps its prime in the height.
 
-At three primes the smallest rectangle for $\{2,3,5\}$ already disproves a single
-product. A factorisation $f(i)g(j)h(k)$ would force
-$\Kernel(0,0,0)\Kernel(1,1,0)=\Kernel(1,0,0)\Kernel(0,1,0)$.
+The overlap in this product is forced. The following argument also
+determines which variables must occur together for larger sets of primes.
+
+\begin{remark}[which factors are necessary]\label{long269:res:necessary-faces}
+Write $d=|P|\ge2$, $n\in\N^P$ and
+$K_P(n)=1/\hgt_P(\prod_{s\in P}s^{n_s})$.
+Given $S_1,\ldots,S_L\subseteq P$, an identity
+\[
+ K_P(n)=\prod_{\ell=1}^L f_\ell(n|_{S_\ell})\qquad(n\in\N^P)
+\]
+with complex-valued factors exists if and only if, for each $r\in P$,
+some $S_\ell$ contains $P\smallsetminus\{r\}$. Positive rational factors suffice.
+In particular, if every factor omits a variable, one needs all $d$
+sets of size $d-1$, and $d$ factors suffice.
+\end{remark}
+
+\begin{proof}
+Order the primes cyclically, writing $\tau(r)$ for the successor of $r$.
+The factor
+\[
+ \tau(r)^{-n_{\tau(r)}}\,
+ r^{-\lfloor\sum_{s\ne r} n_s\log_r s\rfloor}
+\]
+omits $r$. Multiplying over $r$ gives $K_P$, since $n_r$ comes
+out of the floor in the $r$-exponent. Assign each factor to an allowed
+set containing its variables, multiplying factors assigned to the same
+set and using $1$ on unused sets.
+
+For necessity, each variable must occur somewhere, which settles $d=2$.
+Fix $r$ and put $Q=P\smallsetminus\{r\}$, $m=|Q|\ge2$. Choose positive integers
+$a_s$ for $s\in Q$ with
+\[
+ \frac1m<\{a_s\log_r s\}<\frac1{m-1}.
+\]
+Each $\log_r s$ is irrational by unique factorisation, so density of
+each rotation separately permits these choices. For $T\subseteq Q$
+let $n(T)$ have exponent $a_s$ on $T$ and zero elsewhere. Form the quotient
+\[
+ \prod_{T\subseteq Q}K_P(n(T))^{(-1)^{m-|T|}} .
+\]
+Any factor missing a coordinate of $Q$ cancels by pairing subsets that
+differ in that coordinate. All factors are nonzero on these corners.
+For $s\in Q$ the contribution of $s$ to the height splits into
+$s^{n_s}$, which misses another coordinate of $Q$, and a power of $s$
+independent of $n_s$. Both cancel. For $r$ the exponent in the height is
+\[
+ \sum_{s\in T}\lfloor a_s\log_r s\rfloor+
+ \left\lfloor\sum_{s\in T}\{a_s\log_r s\}\right\rfloor .
+\]
+The first sum cancels term by term. In the second term the sum is below
+one for every proper subset and strictly between one and two for $Q$.
+Hence the quotient is $1/r$. If every factor missed some coordinate
+of $Q$, the quotient would be $1$.
+\end{proof}
+
+For example, take $P=\{2,3,5,17\}$ and abbreviate $1/\hgt_P(x)$ to $K(x)$.
+Every pairwise product of $2,3,5$ is below $17$, but $30$ is above it.
+Thus the same cancellation gives
+\[
+ \frac{K(30)K(2)K(3)K(5)}{K(1)K(6)K(10)K(15)}=\frac1{17}.
+\]
+This rules out even overlapping two-variable factors.
+
+\paragraph{From a product to a sum of products.}
+At three primes the corresponding quotient at $1,2,3,6$ is $1/5$.
+Writing this as a determinant suggests how to test a sum of any finite
+number of products.
 
 \begin{proposition}[non-separability at $\{2,3,5\}$]\label{long269:res:rank}
 With $(p,q,r)=(2,3,5)$,
@@ -2024,16 +2092,18 @@ in~\eqref{long269:eq:carry-matrix}. The same carry occurs at every
 $k$, and the other two carries can only decrease the term. Thus
 \[
  C(i,j)\le M(i,j)\le E_r C(i,j),\qquad
- E_r=\sum_{k\ge0}\frac1{\hgt(r^k)}<\sum_{k\ge0}r^{-k}
-     =\frac r{r-1}\le r .
+ E_r=\sum_{k\ge0}\frac1{\hgt(r^k)}<\sum_{k\ge0}2^{-k}=2\le r .
 \]
-Strictness holds because some power of $r$ passes another prime of
-the support. This matters when $r=2$. An entry without a carry is at
+Indeed $\hgt(r^k)\ge r^k\ge 2^k$, with strictness in the first
+inequality at $k=p$ since $r^p>p$. This matters when $r=2$. An entry without a carry is at
 least $1$, whereas an entry with a carry is at most $E_r/r<1$.
-Any two columns differ in their carry at some row, so their distance
-in the supremum norm is at least $1-E_r/r$. The columns are bounded
-by $E_r$. Such an infinite separated family cannot lie in a
-finite-dimensional normed space. The normalisation preserves rank.
+Two different columns have distinct cuts since $\log_r q$ is irrational.
+By density of the row phases, some row lies strictly between their cuts.
+The columns thus have pairwise distance at least $1-E_r/r$ in the
+supremum norm. All have norm at most $E_r$. If the matrix had finite
+rank, the span of its columns in $\ell^\infty$ would be finite-dimensional.
+Its closed ball of radius $E_r$ would be compact, contradicting this
+separation. The normalisation preserves rank.
 \end{proof}
 
 Thus even summing over one prime first does not restore independent
