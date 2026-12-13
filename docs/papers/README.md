@@ -376,7 +376,7 @@ Start here (selected for this guide): [The question: which infinite sums are irr
 
 **Running least common multiples: distinct values and multiplicities**
 
-[full text](full-text/erdos269-running-lcm-reasoning-surface.md) · [PDF](../../paper/269/erdos269-running-lcm-reasoning-surface.pdf) · [LaTeX source](../../paper/269/erdos269-running-lcm-reasoning-surface.tex) · 62 sections · `erdos269-running-lcm-reasoning-surface` · native to this repository
+[full text](full-text/erdos269-running-lcm-reasoning-surface.md) · [PDF](../../paper/269/erdos269-running-lcm-reasoning-surface.pdf) · [LaTeX source](../../paper/269/erdos269-running-lcm-reasoning-surface.tex) · 63 sections · `erdos269-running-lcm-reasoning-surface` · native to this repository
 
 Start here (selected for this guide): [Two sums from running least common multiples](full-text/erdos269-running-lcm-reasoning-surface.md#long269:sec:problem), [Separation of the three-prime kernel](full-text/erdos269-running-lcm-reasoning-surface.md#long269:sec:rank), [What the residue criterion tells us](full-text/erdos269-running-lcm-reasoning-surface.md#long269:sec:open), [Dependencies and remaining questions](full-text/erdos269-running-lcm-reasoning-surface.md#sec:erdos-269-complete-family-map).
 

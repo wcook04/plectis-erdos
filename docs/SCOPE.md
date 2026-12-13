@@ -14,10 +14,8 @@ targets remain open in this Lean corpus. JenW1N’s external Lean proof settles
 kernel acceptance. It cannot assess novelty or historical correspondence.
 
 The reported small-parameter family is not formalised. This release does not
-prove Erdős #68, #243, #249, #251, #257, #269, or #1049. Claims use only the
-immutable formal-source checkpoint in [`docs/claims.json`](claims.json); the
-last release tag is its citation identity,
-not a substitute for an exact proof-source identity.
+prove Erdős #68, #243, #249, #251, #257, #269, or #1049. [`docs/claims.json`](claims.json) pins
+the formal-source checkpoint. The release tag identifies the edition.
 
 Lean source checked by the pinned kernel is proof authority. Unreleased work, private repositories, generated/provider output, and hidden sketches are not public proof artefact. Committed `research_corpus/Erdos1041` is source-only and extends neither the checkpoint nor `docs/claims.json`; it makes no peer-review, priority, novelty, or significance claim. Later work is out of scope even if locally checked; a later tag is a separate citation action.
 

@@ -194,14 +194,14 @@
     },
     "erdos_269_reasoning_record": {
       "inputs": {
-        "paper/269/erdos269-running-lcm-reasoning-surface.tex": "sha256:5785945c37539d96775e463ffdf83b086f3822c70a120c2f54819b66954e3f11",
-        "paper/evidence/erdos269-running-lcm-reasoning-surface.tex": "sha256:56d5935d14afc5946fe25ded6681ba272819b03f02ebb5bab9ec604521805e21",
+        "paper/269/erdos269-running-lcm-reasoning-surface.tex": "sha256:28457f5d57b1dcb3a8e87900d1aa2db1db89fb0190141435441dca7c417bc768",
+        "paper/evidence/erdos269-running-lcm-reasoning-surface.tex": "sha256:3a4491af9222dd737965cc62b9d9453879e055fa61aa822d76f6b2e1d9d7e462",
         "paper/module-aliases.tex": "sha256:6d6d9640a9b7f04d003ebbffb78db279f5af838a2afc99ba6b5b247cc67b6954",
         "paper/paper-evidence.tex": "sha256:1ba1b3a112445f6fee7794f2083c29a60fb102d239d5e799808a36b9a5e562e3",
         "paper/paper-house-style.sty": "sha256:554ed85b5315bd936a4d09d58f8727547c5bb1b299f9684eb6ef720b329759a2",
         "paper/problem-note-preamble.tex": "sha256:088d36d7ba3d3ee0cee2df99e8915927999698f19889f8ea0b8d55b3721ec778"
       },
-      "rendered_content_digest": "sha256:3d1ae3860bac12c011deeaf10a7b94a15d564b2daf157f2952a73c2353c7c2ee",
+      "rendered_content_digest": "sha256:96a419c3f3e0573c5a8eaa2f95eaf0ecb0993e008e3ee1145bb04ebdf3aa4b6b",
       "source_path": "paper/269/erdos269-running-lcm-reasoning-surface.tex",
       "storage_path": "paper/269/erdos269-running-lcm-reasoning-surface.pdf"
     },

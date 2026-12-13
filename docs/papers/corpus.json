@@ -5805,12 +5805,12 @@
       "copyright": "2026 Will Cook",
       "local_full_text": "docs/papers/full-text/erdos269-running-lcm-reasoning-surface.md",
       "local_source": "paper/269/erdos269-running-lcm-reasoning-surface.tex",
-      "source_sha256": "sha256:5785945c37539d96775e463ffdf83b086f3822c70a120c2f54819b66954e3f11",
+      "source_sha256": "sha256:28457f5d57b1dcb3a8e87900d1aa2db1db89fb0190141435441dca7c417bc768",
       "canonical_source_commit": null,
       "canonical_source_pin_status": "local_unpublished",
       "canonical_source_url": null,
       "canonical_source_raw_url": null,
-      "section_count": 62,
+      "section_count": 63,
       "sections": [
         {
           "level": 1,
@@ -5940,255 +5940,261 @@
         },
         {
           "level": 4,
+          "id": "from-a-product-to-a-sum-of-products.",
+          "title": "From a product to a sum of products.",
+          "line": 1026
+        },
+        {
+          "level": 4,
           "id": "scope-of-the-rank-theorem.",
           "title": "Scope of the rank theorem.",
-          "line": 1124
+          "line": 1172
         },
         {
           "level": 2,
           "id": "long269:sec:selected-kernel-height",
           "title": "Smith factors of the selected staircase",
-          "line": 1130
+          "line": 1178
         },
         {
           "level": 2,
           "id": "long269:sec:approximation",
           "title": "Uniform approximation of the rescaled kernel",
-          "line": 1168
+          "line": 1216
         },
         {
           "level": 2,
           "id": "adding-primes-and-summing-over-one-exponent",
           "title": "Adding primes and summing over one exponent",
-          "line": 1237
+          "line": 1285
         },
         {
           "level": 1,
           "id": "long269:sec:blocks",
           "title": "The recurrence for tails between powers of two",
-          "line": 1290
+          "line": 1337
         },
         {
           "level": 1,
           "id": "long269:sec:actual-orbit",
           "title": "Bounding the tails and clearing a rational denominator",
-          "line": 1466
+          "line": 1513
         },
         {
           "level": 2,
           "id": "long269:sec:smaller-bound",
           "title": "A bound using the order of the jumps",
-          "line": 1639
+          "line": 1686
         },
         {
           "level": 4,
           "id": "relation-to-cantor-series-criteria.",
           "title": "Relation to Cantor-series criteria.",
-          "line": 1676
+          "line": 1723
         },
         {
           "level": 1,
           "id": "long269:sec:escape",
           "title": "A residue criterion and the bounds it allows",
-          "line": 1725
+          "line": 1772
         },
         {
           "level": 4,
           "id": "the-exact-growth-restriction-on-a-dominating-bound.",
           "title": "The exact growth restriction on a dominating bound.",
-          "line": 1867
+          "line": 1914
         },
         {
           "level": 2,
           "id": "how-fast-the-product-of-the-bases-grows",
           "title": "How fast the product of the bases grows",
-          "line": 1911
+          "line": 1958
         },
         {
           "level": 1,
           "id": "long269:sec:evidence",
           "title": "Finite computations and their limits",
-          "line": 1957
+          "line": 2004
         },
         {
           "level": 2,
           "id": "checking-individual-segments",
           "title": "Checking individual segments",
-          "line": 1963
+          "line": 2010
         },
         {
           "level": 2,
           "id": "finite-denominator-bounds",
           "title": "Finite denominator bounds",
-          "line": 1980
+          "line": 2027
         },
         {
           "level": 4,
           "id": "a-denominator-bound-from-twelve-blocks.",
           "title": "A denominator bound from twelve blocks.",
-          "line": 1984
+          "line": 2031
         },
         {
           "level": 4,
           "id": "long269:res:lead-block-exclusion",
           "title": "A denominator bound from 128 consecutive blocks.",
-          "line": 2009
+          "line": 2056
         },
         {
           "level": 4,
           "id": "long269:res:cf-exclusion",
           "title": "Continued-fraction exclusion.",
-          "line": 2026
+          "line": 2073
         },
         {
           "level": 1,
           "id": "long269:sec:open",
           "title": "What the residue criterion tells us",
-          "line": 2034
+          "line": 2081
         },
         {
           "level": 2,
           "id": "long269:sec:weighted-shifts",
           "title": "An exact weighted-shift identity for the repeated series",
-          "line": 2044
+          "line": 2091
         },
         {
           "level": 2,
           "id": "long269:sec:boundary-difference",
           "title": "Boundary terms in weighted finite differences",
-          "line": 2099
+          "line": 2146
         },
         {
           "level": 4,
           "id": "what-the-heckemahler-comparison-does-and-does-not-supply.",
           "title": "What the Hecke\u2013Mahler comparison does and does not supply.",
-          "line": 2174
+          "line": 2221
         },
         {
           "level": 4,
           "id": "why-a-finite-alphabet-of-bases-is-not-enough.",
           "title": "Why a finite alphabet of bases is not enough.",
-          "line": 2189
+          "line": 2236
         },
         {
           "level": 2,
           "id": "long269:sec:function-representation",
           "title": "Function-theoretic representations",
-          "line": 2296
+          "line": 2343
         },
         {
           "level": 4,
           "id": "the-cited-value-theorems-and-their-hypotheses.",
           "title": "The cited value theorems and their hypotheses.",
-          "line": 2319
+          "line": 2366
         },
         {
           "level": 2,
           "id": "long269:sec:carry-hypotheses",
           "title": "Hypotheses for auxiliary integer recurrences",
-          "line": 2331
+          "line": 2378
         },
         {
           "level": 2,
           "id": "long269:sec:remaining-question",
           "title": "Consequences for the repeated sum",
-          "line": 2368
+          "line": 2415
         },
         {
           "level": 2,
           "id": "long269:sec:proof-sources",
           "title": "Verification and reproducibility",
-          "line": 2376
+          "line": 2423
         },
         {
           "level": 4,
           "id": "proof-sources.",
           "title": "Proof sources.",
-          "line": 2382
+          "line": 2429
         },
         {
           "level": 4,
           "id": "artefact-and-data-availability.",
           "title": "Artefact and data availability.",
-          "line": 2394
+          "line": 2441
         },
         {
           "level": 4,
           "id": "funding-and-competing-interests.",
           "title": "Funding and competing interests.",
-          "line": 2400
+          "line": 2447
         },
         {
           "level": 4,
           "id": "authorship-and-review.",
           "title": "Authorship and review.",
-          "line": 2406
+          "line": 2453
         },
         {
           "level": 4,
           "id": "acknowledgements.",
           "title": "Acknowledgements.",
-          "line": 2412
+          "line": 2459
         },
         {
           "level": 1,
           "id": "long269:long:extended",
           "title": "Further examples, conditional lemmas and source references",
-          "line": 2418
+          "line": 2465
         },
         {
           "level": 2,
           "id": "long269:long:history",
           "title": "The historical and catalogue record",
-          "line": 2424
+          "line": 2471
         },
         {
           "level": 4,
           "id": "the-empty-prefix.",
           "title": "The empty prefix.",
-          "line": 2436
+          "line": 2483
         },
         {
           "level": 2,
           "id": "long269:long:general-carries",
           "title": "Integer recurrences in their general form",
-          "line": 2446
+          "line": 2493
         },
         {
           "level": 2,
           "id": "long269:long:finite-geometry",
           "title": "Worked finite examples",
-          "line": 2528
+          "line": 2575
         },
         {
           "level": 2,
           "id": "long269:long:experiments",
           "title": "The finite-scan histogram",
-          "line": 2552
+          "line": 2599
         },
         {
           "level": 2,
           "id": "long269:long:sources",
           "title": "Source inventory",
-          "line": 2582
+          "line": 2629
         },
         {
           "level": 1,
           "id": "sec:erdos-269-complete-family-map",
           "title": "Dependencies and remaining questions",
-          "line": 2726
+          "line": 2767
         },
         {
           "level": 2,
           "id": "long269:sec:coverage",
           "title": "The formal two-prime reduction",
-          "line": 2752
+          "line": 2794
         }
       ],
       "citations_rendered": 69,
       "local_pdf": "paper/269/erdos269-running-lcm-reasoning-surface.pdf",
-      "pdf_sha256": "sha256:3d1ae3860bac12c011deeaf10a7b94a15d564b2daf157f2952a73c2353c7c2ee",
-      "pdf_byte_count": 438416,
+      "pdf_sha256": "sha256:96a419c3f3e0573c5a8eaa2f95eaf0ecb0993e008e3ee1145bb04ebdf3aa4b6b",
+      "pdf_byte_count": 441704,
       "first_pass": {
         "stated_by_the_paper": false,
         "provenance": "editorial selection for this guide",
@@ -6206,12 +6212,12 @@
           {
             "id": "long269:sec:open",
             "title": "What the residue criterion tells us",
-            "line": 2034
+            "line": 2081
           },
           {
             "id": "sec:erdos-269-complete-family-map",
             "title": "Dependencies and remaining questions",
-            "line": 2726
+            "line": 2767
           }
         ],
         "unresolved_count": 0

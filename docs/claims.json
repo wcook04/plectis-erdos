@@ -1123,6 +1123,7 @@
             "long269:res:distinct-height-all",
             "long269:res:single-prime-subsums",
             "long269:res:shifted-fibres",
+            "long269:res:necessary-faces",
             "long269:res:finite-support-rank",
             "long269:res:summed-layer"
           ]
@@ -21965,7 +21966,7 @@
       "id": "remaining_open.erdos_269_three_prime_irrationality",
       "status": "open",
       "open_target_claim": "erdos_269",
-      "statement": "Reproduce JenW1N’s external proof of irrationality for the repeated running-LCM sum for finite sets of at least three primes in this Lean corpus. Check the empty-prefix shift and the resulting {2,3,5} cofinal local-window escape statement.",
+      "statement": "Replay JenW1N’s Lean proof for the repeated sum over at least three primes and check the empty-prefix shift.",
       "paper_anchor": {
         "source": "paper/269/erdos-269-three-prime-running-lcm.tex",
         "environment": "section",
@@ -22013,7 +22014,7 @@
       "id": "remaining_open.erdos_269_reduced_tail_nonintegrality",
       "status": "open",
       "open_target_claim": "erdos_269",
-      "statement": "Formalise the consequence of JenW1N’s external irrationality theorem that B·T_a ∉ ℤ for every B ≥ 1 coprime to 30 and every a ≥ 1.",
+      "statement": "In Lean, derive B·T_a ∉ ℤ for every positive B coprime to 30 and every a ≥ 1.",
       "paper_anchor": {
         "source": "paper/269/erdos-269-three-prime-running-lcm.tex",
         "environment": "problem",
@@ -22025,7 +22026,7 @@
       "id": "remaining_open.erdos_269_cofinal_local_window_escape",
       "status": "open",
       "open_target_claim": "erdos_269",
-      "statement": "Derive in this Lean corpus, using the external irrationality theorem or an independent proof, that for every B ≥ 1 coprime to 30 and every a₀ ≥ 1 there are ℓ ≥ a₀ and h ≥ 1 with lpr_{W(ℓ,h)}(−B·F(ℓ,h)) > K(B, ℓ+h), where K is the defined long-paper cap.",
+      "statement": "In Lean, prove that for every positive B coprime to 30 and every a₀ ≥ 1 there are ℓ ≥ a₀ and h ≥ 1 with lpr_{W(ℓ,h)}(−B·F(ℓ,h)) > K(B, ℓ+h).",
       "paper_anchor": {
         "source": "paper/269/erdos-269-three-prime-running-lcm.tex",
         "environment": "problem",
@@ -22042,7 +22043,7 @@
         "source": "paper/269/erdos269-running-lcm-reasoning-surface.tex",
         "environment": "problem",
         "title": "an exact function representing the distinct-height sum",
-        "line": 3665
+        "line": 3735
       }
     },
     {

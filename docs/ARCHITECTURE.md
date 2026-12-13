@@ -9,9 +9,8 @@ You do not need to know Lean or the project history.
 
 ## What this repository is
 
-Lean checks formal proofs. The papers explain the mathematics, including
-ordinary arguments and cited results. Source maps connect those explanations
-to their supporting records.
+Lean checks formal proofs. Papers explain arguments and cited results.
+Source maps link them to the evidence.
 
 The reviewed claim registry covers #68, #243, #249, #251, #257, #269, #1041 and
 #1049. It describes selected public claims and their status.
