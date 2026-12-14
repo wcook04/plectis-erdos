@@ -10,7 +10,7 @@ These checks establish that the stated propositions are proved. Whether each is 
 
 <a id="long269-res-distinct-height-235"></a>
 
-## Theorem 1.1 (the sum over distinct running LCMs at $`\{2,3,5\}`$), page 1
+## Theorem 1.1 (the sum over distinct running LCMs at $`\{2,3,5\}`$), page 2
 
 > *The sum $`\mathcal D_{\{2,3,5\}}`$ is irrational.*
 
@@ -230,11 +230,11 @@ Each Challenge states the same proposition as the Lean declaration it targets, w
 
 ## Proposition 3.4 (grouping equal running LCMs), page 7
 
-> *For every box $`\mathcal B`$,
+> *For every box $`\mathcal B`$,*
 > ``` math
 > \sum_{(i,j,k)\in\mathcal B}\operatorname{K}(i,j,k)=\sum_{H}\#F(H)/H,
 > ```
-> the outer sum ranging over the running LCMs attained on $`\mathcal B`$.*
+> *the outer sum ranging over the running LCMs attained on $`\mathcal B`$.*
 
 The Lean declaration below states this result.
 
@@ -389,7 +389,7 @@ Each Challenge states the same proposition as the Lean declaration it targets, w
 
 <a id="long269-res-distinct-height-criterion"></a>
 
-## Passage (beginning “long269:res:distinct-height-criterion…”), page 17
+## Passage (beginning “long269:res:distinct-height-criterion…”), page 16
 
 > *Remark 15* (a decoding criterion). Let $`P`$ be a finite set of at least two primes, and for every state $`s`$ let $`J(s)`$ be a closed interval containing the values of all infinite paths from $`s`$. For $`k\ge1`$ and each type $`\tau`$, let $`U_\tau`$ be the union of the intervals $`G_{u_1}\circ\cdots\circ G_{u_k}\bigl(J(s_k)\bigr)`$ over all states $`s`$ and all paths $`(u_1,s_1),\ldots,(u_k,s_k)`$ from $`s`$ with $`u_1=\tau`$. If the sets $`U_\tau`$ are pairwise disjoint, then $`\mathcal D_P`$ is irrational.
 
@@ -435,7 +435,7 @@ Each Challenge states the same proposition as the Lean declaration it targets, w
 
 ## Passage (beginning “long269:lem:late-swap…”), page 22
 
-> *Remark 19* (interchanging two letters after a long common prefix). Suppose $`V_c(w)`$ is rational. If for distinct letters $`a,b`$ and arbitrarily long words $`u`$ there is a common infinite suffix $`z`$ such that both $`uabz`$ and $`ubaz`$ belong to $`X_w`$, then
+> *Remark 20* (interchanging two letters after a long common prefix). Suppose $`V_c(w)`$ is rational. If for distinct letters $`a,b`$ and arbitrarily long words $`u`$ there is a common infinite suffix $`z`$ such that both $`uabz`$ and $`ubaz`$ belong to $`X_w`$, then
 > ``` math
 > c_a(b_b-1)=c_b(b_a-1).
 > ```
@@ -445,17 +445,17 @@ Each Challenge states the same proposition as the Lean declaration it targets, w
 
 <a id="long269-lem-clock-swaps"></a>
 
-## Passage (beginning “long269:lem:clock-swaps…”), page 23
+## Passage (beginning “long269:lem:clock-swaps…”), page 22
 
-> *Remark 20* (isolated interchanges in the crossing sequence). Every pair of distinct labels satisfies the late-interchange hypothesis of Remark 6.1 for $`X_w`$.
+> *Remark 21* (isolated interchanges in the crossing sequence). Every pair of distinct labels satisfies the late-interchange hypothesis of Remark [20](#long269%3Alem%3Alate-swap) for $`X_w`$.
 
 **No Lean proof of the whole statement.** In Lean, no proof of the full statement is recorded; the paper gives an ordinary proof reviewed by AI agents. Finite auxiliary checks have narrower scope, and independent human review is not recorded.
 
 <a id="long269-thm-clock-relations"></a>
 
-## Passage (beginning “long269:thm:clock-relations…”), page 24
+## Passage (beginning “long269:thm:clock-relations…”), page 23
 
-> *Remark 21* (rational relations among the subseries). Under the preceding hypotheses on the linear flow, choose integers $`b_i\ge2`$, put $`Q_n=\prod_{k\le n}b_{w_k}`$ and
+> *Remark 22* (rational relations among the subseries). Under the preceding hypotheses on the linear flow, choose integers $`b_i\ge2`$, put $`Q_n=\prod_{k\le n}b_{w_k}`$ and
 > ``` math
 > S_i=\sum_{n:\,w_n=i}\frac1{Q_n}\qquad(1\le i\le d).
 > ```
@@ -471,15 +471,15 @@ Each Challenge states the same proposition as the Lean declaration it targets, w
 
 <a id="long269-res-two-prime-rank"></a>
 
-## Proposition 7.1 (two generators separate), page 25
+## Proposition 7.1 (two generators separate), page 24
 
-> *For real $`p,q>1`$, with $`L_{p,q}(t)=p^{\lfloor\log_p t\rfloor}q^{\lfloor\log_q t\rfloor}`$ as above, and all integers $`i,j\ge0`$, the two-prime kernel $`\operatorname{K}_2(i,j)=1/L_{p,q}(p^iq^j)`$ is the outer product
+> *For real $`p,q>1`$, with $`L_{p,q}(t)=p^{\lfloor\log_p t\rfloor}q^{\lfloor\log_q t\rfloor}`$ as above, and all integers $`i,j\ge0`$, the two-prime kernel $`\operatorname{K}_2(i,j)=1/L_{p,q}(p^iq^j)`$ is the outer product*
 > ``` math
 > \operatorname{K}_2(i,j)
 >  =\bigl(p^{i}q^{\lfloor\log_q p^{i}\rfloor}\bigr)^{-1}
 >   \bigl(p^{\lfloor\log_p q^{j}\rfloor}q^{j}\bigr)^{-1},
 > ```
-> so every two-by-two minor of $`\operatorname{K}_2`$ vanishes.*
+> *so every two-by-two minor of $`\operatorname{K}_2`$ vanishes.*
 
 The Lean declaration below states this result or one that implies it. The Lean statement has the same hypotheses and conclusion as the printed one.
 
@@ -507,9 +507,9 @@ Each Challenge states the same proposition as the Lean declaration it targets, w
 
 <a id="long269-res-rank"></a>
 
-## Proposition 7.2 (non-separability at $`\{2,3,5\}`$), page 25
+## Proposition 7.3 (non-separability at $`\{2,3,5\}`$), page 26
 
-> *With $`(p,q,r)=(2,3,5)`$,
+> *With $`(p,q,r)=(2,3,5)`$,*
 > ``` math
 > \det\begin{pmatrix}
 >  \operatorname{K}(0,0,0)&\operatorname{K}(0,1,0)\\
@@ -517,7 +517,7 @@ Each Challenge states the same proposition as the Lean declaration it targets, w
 >  \end{pmatrix}
 >  =\det\begin{pmatrix}1&1/6\\1/2&1/60\end{pmatrix}
 >  =-\frac1{15}\ne0 .
-> ```*
+> ```
 
 The Lean declaration below states this result.
 
@@ -545,13 +545,13 @@ Each Challenge states the same proposition as the Lean declaration it targets, w
 
 <a id="long269-res-infinite-rank"></a>
 
-## Theorem 7.3 (no finite separation of the kernel), page 26
+## Theorem 7.4 (no finite separation of the kernel), page 26
 
-> *<span id="long269:res:lead-infinite-rank" label="long269:res:lead-infinite-rank"></span> Let $`p,q,r`$ be primes with $`p\ne q`$, $`p\ne r`$ and $`q\ne r`$. For every $`n\ge1`$ there are injective maps $`I,J:\{0,\ldots,n-1\}\to\mathbb{N}`$ such that, for every $`k\ge0`$,
+> *<span id="long269:res:lead-infinite-rank" label="long269:res:lead-infinite-rank"></span> Let $`p,q,r`$ be primes with $`p\ne q`$, $`p\ne r`$ and $`q\ne r`$. For every $`n\ge1`$ there are injective maps $`I,J:\{0,\ldots,n-1\}\to\mathbb{N}`$ such that, for every $`k\ge0`$,*
 > ``` math
 > \det\bigl(\operatorname{K}(I(a),J(b),k)\bigr)_{0\le a,b<n}\ne0 .
 > ```
-> Consequently, for no finite $`d`$ do there exist rational-valued functions $`f_\ell:\mathbb{N}\to\mathbb{Q}`$ and $`G_\ell:\mathbb{N}^{2}\to\mathbb{Q}`$, $`0\le\ell<d`$, satisfying $`\operatorname{K}(i,j,k)=\sum_{\ell<d}f_\ell(i)G_\ell(j,k)`$ for all $`i,j,k`$.*
+> *Consequently, for no finite $`d`$ do there exist rational-valued functions $`f_\ell:\mathbb{N}\to\mathbb{Q}`$ and $`G_\ell:\mathbb{N}^{2}\to\mathbb{Q}`$, $`0\le\ell<d`$, satisfying $`\operatorname{K}(i,j,k)=\sum_{\ell<d}f_\ell(i)G_\ell(j,k)`$ for all $`i,j,k`$.*
 
 The Lean declaration below states this result or one that implies it. The Lean statement also covers $n=0$, where the determinant is empty and equals $1$; for $n\ge1$ it is the printed minor statement, and its second clause is the printed nonseparation for every finite $d$.
 
@@ -581,12 +581,12 @@ Each Challenge states the same proposition as the Lean declaration it targets, w
 
 <a id="long269-res-finite-cut-rank"></a>
 
-## Proposition 7.4 (rank of threshold columns), page 27
+## Proposition 7.5 (rank of threshold columns), page 28
 
-> *Let $`m\ge1`$ and let $`c`$ lie in a field with $`c\ne0,1`$. For $`0\le h\le m`$, let $`v_h`$ be the length-$`m`$ column whose first $`h`$ entries are $`1`$ and whose remaining entries are $`c`$. If the distinct columns of a matrix are the $`v_h`$ with $`h`$ in a nonempty set $`E\subseteq\{0,\ldots,m\}`$, then its rank is
+> *Let $`m\ge1`$ and let $`c`$ lie in a field with $`c\ne0,1`$. For $`0\le h\le m`$, let $`v_h`$ be the length-$`m`$ column whose first $`h`$ entries are $`1`$ and whose remaining entries are $`c`$. If the distinct columns of a matrix are the $`v_h`$ with $`h`$ in a nonempty set $`E\subseteq\{0,\ldots,m\}`$, then its rank is*
 > ``` math
 > |E|-\mathbf 1_{\{0,m\}\subseteq E}.
-> ```*
+> ```
 
 The Lean declaration below states this result or one that implies it. The Lean statement drops the hypothesis that $E$ is nonempty; for nonempty $E\subseteq\{0,\ldots,m\}$ and any finite matrix whose set of columns is $\{v_h:h\in E\}$ it gives the printed rank $|E|-\mathbf 1_{\{0,m\}\subseteq E}$.
 
@@ -622,21 +622,21 @@ theorem rank_cutMatrix {F : Type*} [Field F] {ι : Type*} [Fintype ι]
 
 <a id="long269-lem-staircase-smith"></a>
 
-## Passage (beginning “long269:lem:staircase-smith…”), page 28
+## Passage (beginning “long269:lem:staircase-smith…”), page 29
 
-> *Remark 26* (Smith factors of the selected staircase). The Smith factors of $`A_N(r)`$ are $`1,r-1,\ldots,r-1`$, and $`\det A_N(r)=(1-r)^{N-1}`$.
+> *Remark 27* (Smith factors of the selected staircase). The Smith factors of $`A_N(r)`$ are $`1,r-1,\ldots,r-1`$, and $`\det A_N(r)=(1-r)^{N-1}`$.
 
 **No Lean proof of the whole statement.** In Lean, no proof of the full statement is recorded; the paper gives an ordinary proof reviewed by AI agents. Finite auxiliary checks have narrower scope, and independent human review is not recorded.
 
 <a id="long269-res-uniform-rank"></a>
 
-## Theorem 7.6 (distance from matrices of finite separated rank), page 29
+## Theorem 7.7 (distance from matrices of finite separated rank), page 30
 
-> *Let $`p,q,r`$ be pairwise distinct primes and let $`C`$ be as in (11). Then
+> *Let $`p,q,r`$ be pairwise distinct primes and let $`C`$ be as in [\[long269:eq:carry-matrix\]](#long269%3Aeq%3Acarry-matrix). Then*
 > ``` math
 > \inf_{A}\ \sup_{i,j\ge0}\ |C(i,j)-A(i,j)|=\frac{1-t}{2}=\frac{r-1}{2r},
 > ```
-> the infimum being over all matrices $`A`$ of finite separated rank, and it is attained by the constant matrix of value $`(1+t)/2`$.*
+> *the infimum being over all matrices $`A`$ of finite separated rank, and it is attained by the constant matrix of value $`(1+t)/2`$.*
 
 The Lean declaration below states this result or one that implies it. The Lean statement drops the hypothesis $p\ne q$, requiring only primes $p,q$ different from $r$; it gives both printed values $(1-t)/2=(r-1)/(2r)$ of the infimum and the constant matrix $(1+t)/2$, $t=r^{-1}$, attaining it.
 
@@ -668,16 +668,19 @@ Each Challenge states the same proposition as the Lean declaration it targets, w
 
 <a id="long269-res-dyadic-alphabet"></a>
 
-## Proposition 8.1 (four possible bases), page 31
+## Proposition 8.1 (four possible bases), page 33
 
-> *For every $`a`$,
+> *For every $`a`$,*
+>
+> <a id="long269:eq:dyadic-alphabet"></a>
+>
 > ``` math
 > \begin{equation}
 > \label{long269:eq:dyadic-alphabet}
 >  b_a=\frac{P_{a+1}}{P_a}=2\prod_{(p,e)\in I_a}p\in\{2,6,10,30\},
 >  \qquad\text{so}\qquad 2\le b_a\le30 .
 > \end{equation}
-> ```*
+> ```
 
 The Lean declarations below together state this result.
 
@@ -761,9 +764,12 @@ Each Challenge states the same proposition as the Lean declaration it targets, w
 
 <a id="long269-res-actual-orbit"></a>
 
-## Theorem 8.2 (the tail recurrence), page 32
+## Theorem 8.2 (the tail recurrence), page 34
 
-> *The block masses are summable and $`S=\sum_{a\ge0}s_a`$. For every $`a\ge0`$,
+> *The block masses are summable and $`S=\sum_{a\ge0}s_a`$. For every $`a\ge0`$,*
+>
+> <a id="long269:eq:shell-digit-identity"></a>
+>
 > ``` math
 > \begin{equation}
 > \label{long269:eq:shell-digit-identity}
@@ -773,7 +779,7 @@ Each Challenge states the same proposition as the Lean declaration it targets, w
 >  \qquad
 >  X_a=\sum_{j\ge a}\frac{m_j}{b_ab_{a+1}\cdots b_j} .
 > \end{equation}
-> ```*
+> ```
 
 The Lean declaration below states this result.
 
@@ -807,21 +813,21 @@ Each Challenge states the same proposition as the Lean declaration it targets, w
 
 <a id="long269-res-literal-triangle"></a>
 
-## Lemma 8.3 (the block numerator as a weighted lattice count), page 33
+## Lemma 8.3 (the block numerator as a weighted lattice count), page 35
 
-> *Put $`\lambda_3=\log_2 3`$, $`\lambda_5=\log_2 5`$ and $`\theta_p=1/\lambda_p`$ for $`p=3,5`$. For $`j,k\ge0`$ write $`w_{j,k}=j\lambda_3+k\lambda_5`$ and $`t_{j,k}=\{w_{j,k}\}`$. The block numerator is
+> *Put $`\lambda_3=\log_2 3`$, $`\lambda_5=\log_2 5`$ and $`\theta_p=1/\lambda_p`$ for $`p=3,5`$. For $`j,k\ge0`$ write $`w_{j,k}=j\lambda_3+k\lambda_5`$ and $`t_{j,k}=\{w_{j,k}\}`$. The block numerator is*
 > ``` math
 > m_a=\sum_{\substack{j,k\ge0\\w_{j,k}<a+1}}
 >  3^{\lfloor(a+1)\theta_3\rfloor-\lfloor(a+t_{j,k})\theta_3\rfloor}
 >  5^{\lfloor(a+1)\theta_5\rfloor-\lfloor(a+t_{j,k})\theta_5\rfloor}.
 > ```
-> Every summand is in $`\{1,3,5,15\}`$. In particular, for $`a\ge0`$,
+> *Every summand is in $`\{1,3,5,15\}`$. In particular, for $`a\ge0`$,*
 > ``` math
 > \bigl(\lfloor a/(2\lambda_3)\rfloor+1\bigr)
 >  \bigl(\lfloor a/(2\lambda_5)\rfloor+1\bigr)
 >  \le m_a\le15(a+1)^2.
 > ```
-> Thus $`m_a=\Theta((a+1)^2)`$ and the numerator sequence is unbounded. These are integer numerators, not positional digits restricted to $`\{0,\ldots,b_a-1\}`$.*
+> *Thus $`m_a=\Theta((a+1)^2)`$ and the numerator sequence is unbounded. These are integer numerators, not positional digits restricted to $`\{0,\ldots,b_a-1\}`$.*
 
 The Lean declaration below states this result or one that implies it. The Lean statement has the same hypotheses and conclusion as the printed one.
 
@@ -851,7 +857,7 @@ Each Challenge states the same proposition as the Lean declaration it targets, w
 
 <a id="long269-res-actual-dichotomy"></a>
 
-## Proposition 8.4 (integer tails or repeated separation from the integers), page 33
+## Proposition 8.4 (integer tails or repeated separation from the integers), page 35
 
 > *For every integer $`B\ge1`$, either $`BX_a\in\mathbb{Z}`$ for some $`a\ge0`$ and every later $`a`$, or for every $`a_0`$ there is $`a\ge a_0`$ with $`|BX_a-z|\ge1/31`$ for every $`z\in\mathbb{Z}`$.*
 
@@ -879,7 +885,7 @@ Each Challenge states the same proposition as the Lean declaration it targets, w
 
 <a id="long269-res-actual-tail-bound"></a>
 
-## Theorem 9.1 (a quadratic upper bound), page 34
+## Theorem 9.1 (a quadratic upper bound), page 36
 
 > *For every $`a\ge0`$, $`0<X_a\le Q(n_a)`$.*
 
@@ -905,7 +911,7 @@ Each Challenge states the same proposition as the Lean declaration it targets, w
 
 <a id="long269-res-all-scale-lattice"></a>
 
-## Lemma 9.2 (finite denominator clearing), page 35
+## Lemma 9.2 (finite denominator clearing), page 38
 
 > *For all integers $`0\le u\le b`$ the sum over the segment $`h_b\sum_{a=u}^{b-1}s_a`$ is a natural number. If $`S=N/D`$ with $`N\in\mathbb{Z}`$ and $`D\in\mathbb{N}_{>0}`$, then $`DX_a\in\mathbb{Z}`$ for every $`a\ge1`$, and there are indices $`1\le i<j\le D+1`$ for which $`X_i-X_j\in\mathbb{Z}`$.*
 
@@ -937,17 +943,17 @@ Each Challenge states the same proposition as the Lean declaration it targets, w
 
 <a id="long269-res-actual-cancellation"></a>
 
-## Theorem 9.3 (rationality gives positive integer tails), page 36
+## Theorem 9.3 (rationality gives positive integer tails), page 38
 
-> *<span id="long269:res:lead-carry-bridge" label="long269:res:lead-carry-bridge"></span> <span id="long269:res:actual-carry-bound" label="long269:res:actual-carry-bound"></span><span id="long269:res:denominator-reduction" label="long269:res:denominator-reduction"></span> Suppose $`S=N/D`$ with $`N\in\mathbb{Z}`$, $`D\in\mathbb{N}_{>0}`$, and write
+> *<span id="long269:res:lead-carry-bridge" label="long269:res:lead-carry-bridge"></span> <span id="long269:res:actual-carry-bound" label="long269:res:actual-carry-bound"></span><span id="long269:res:denominator-reduction" label="long269:res:denominator-reduction"></span> Suppose $`S=N/D`$ with $`N\in\mathbb{Z}`$, $`D\in\mathbb{N}_{>0}`$, and write*
 > ``` math
 > D=2^{u}3^{v}5^{w}B,\qquad u,v,w\in\mathbb{N},\quad B\in\mathbb{N}_{>0},\quad\gcd(B,30)=1,
 >  \qquad a_D=u+1+2v+3w .
 > ```
-> Then for every $`a\ge a_D`$ the number $`d_a=BX_a`$ is a positive integer and
+> *Then for every $`a\ge a_D`$ the number $`d_a=BX_a`$ is a positive integer and*
 > ``` math
 > d_{a+1}=b_ad_a-Bm_a,\qquad 1\le d_a\le K(B,a)\le90B(a+1)^{2} .
-> ```*
+> ```
 
 The Lean declarations below together state this result or one that implies it. The Lean statement drops $\gcd(B,30)=1$, so it applies to every factorisation $D=2^u3^v5^wB$ with $B\ge1$, and it proves $K(B,a)\le3B(a+1)^2$; the printed bound $K(B,a)\le90B(a+1)^2$ follows.
 
@@ -986,18 +992,18 @@ Each Challenge states the same proposition as the Lean declaration it targets, w
 
 <a id="long269-res-exact-denominator"></a>
 
-## Proposition 9.4 (exact denominators and minimal clearing), page 36
+## Proposition 9.4 (exact denominators and minimal clearing), page 38
 
-> *Suppose $`S=N/(MB)`$ is in lowest terms, with $`M=2^u3^v5^w`$ and $`\gcd(B,30)=1`$. For every $`a\ge1`$,
+> *Suppose $`S=N/(MB)`$ is in lowest terms, with $`M=2^u3^v5^w`$ and $`\gcd(B,30)=1`$. For every $`a\ge1`$,*
 > ``` math
 > \operatorname{den}(X_a)=\frac{MB}{\gcd(M,h_a)},\qquad
 >  \operatorname{den}(BX_a)=\frac{M}{\gcd(M,h_a)}.
 > ```
-> Hence the first integral reduced tail occurs at
+> *Hence the first integral reduced tail occurs at*
 > ``` math
 > a_* =\min\{a\ge1:2^a\ge\max(2^{u+1},3^v,5^w)\}\le a_D,
 > ```
-> and $`BX_a`$ is integral exactly for $`a\ge a_*`$. This onset is computable by integer powers; it is not an estimate obtained by rounding logarithms.*
+> *and $`BX_a`$ is integral exactly for $`a\ge a_*`$. This onset is computable by integer powers; it is not an estimate obtained by rounding logarithms.*
 
 The Lean declarations below together state this result.
 
@@ -1082,7 +1088,7 @@ Each Challenge states the same proposition as the Lean declaration it targets, w
 
 <a id="long269-res-pinning"></a>
 
-## Proposition 9.5 (propagation of integrality and uniqueness of a small solution), page 37
+## Proposition 9.5 (propagation of integrality and uniqueness of a small solution), page 39
 
 > *For every $`a`$, $`X_a=(m_a+X_{a+1})/b_a>0`$, and if $`X_a\in\mathbb{Z}`$ then $`X_n\in\mathbb{Z}`$ for every $`n\ge a`$. Moreover, fix $`A`$, a positive width function $`w`$ with $`w(A+k)/8^{k}\to0`$, and a real sequence $`(y_n)_{n\ge A}`$ satisfying $`y_{n+1}=b_ny_n-m_n`$. If $`y_n`$ and $`X_n`$ both lie in $`(m_n/b_n,\;m_n/b_n+w(n)]`$ for every $`n\ge A`$, then $`y_A=X_A`$.*
 
@@ -1124,13 +1130,13 @@ Each Challenge states the same proposition as the Lean declaration it targets, w
 
 <a id="long269-res-jump-constrained-bound"></a>
 
-## Proposition 9.6 (a smaller quadratic bound), page 38
+## Proposition 9.6 (a smaller quadratic bound), page 40
 
-> *For every $`a\ge0`$,
+> *For every $`a\ge0`$,*
 > ``` math
 > 0<X_a\le\widetilde Q(n_a)<Q(n_a),\qquad
 >  \widetilde Q(n)=\frac{1210n^2+9130n+18847}{11979}.
-> ```*
+> ```
 
 The Lean declaration below states this result or one that implies it. The Lean statement has the same hypotheses and conclusion as the printed one.
 
@@ -1156,7 +1162,7 @@ Each Challenge states the same proposition as the Lean declaration it targets, w
 
 <a id="long269-res-consumer"></a>
 
-## Proposition 10.1 (least positive residues), page 41
+## Proposition 10.1 (least positive residues), page 43
 
 > *Let $`C>0`$ and let $`c`$ be an integer with $`0<c`$ and $`|c|\le K`$. If $`c\equiv N\pmod C`$ and $`K<\operatorname{lpr}_C(N)`$, then the hypotheses are contradictory.*
 
@@ -1187,13 +1193,13 @@ Each Challenge states the same proposition as the Lean declaration it targets, w
 
 <a id="long269-res-actual-escape-endpoint"></a>
 
-## Theorem 10.2 (a residue criterion for every dominating bound of size $`o(8^a)`$), page 41
+## Theorem 10.2 (a residue criterion for every dominating bound of size $`o(8^a)`$), page 43
 
-> *<span id="long269:res:lead-escape-equivalence" label="long269:res:lead-escape-equivalence"></span><span id="long269:res:windowconsumer" label="long269:res:windowconsumer"></span> Let $`G:\mathbb{N}_{>0}\times\mathbb{N}\to\mathbb{N}`$ satisfy $`K(B,a)\le G(B,a)`$ for all $`B`$ and $`a`$, and $`G(B,a)/8^{a}\to0`$ as $`a\to\infty`$ for each fixed $`B`$. Then
+> *<span id="long269:res:lead-escape-equivalence" label="long269:res:lead-escape-equivalence"></span><span id="long269:res:windowconsumer" label="long269:res:windowconsumer"></span> Let $`G:\mathbb{N}_{>0}\times\mathbb{N}\to\mathbb{N}`$ satisfy $`K(B,a)\le G(B,a)`$ for all $`B`$ and $`a`$, and $`G(B,a)/8^{a}\to0`$ as $`a\to\infty`$ for each fixed $`B`$. Then*
 > ``` math
 > \mathsf E(G)\quad\Longleftrightarrow\quad S\notin\mathbb{Q}.
 > ```
-> Both $`K`$ of (18) and $`K_0(B,a)=90B(a+1)^{2}`$ satisfy these hypotheses, so $`\mathsf E(K)`$, $`\mathsf E(K_0)`$ and irrationality of $`S`$ are mutually equivalent. By contrast, $`\mathsf E(0)`$ holds automatically, since every least positive residue is at least $`1`$; its truth alone therefore provides no contradiction to an integral tail.*
+> *Both $`K`$ of [\[long269:eq:actual-bound\]](#long269%3Aeq%3Aactual-bound) and $`K_0(B,a)=90B(a+1)^{2}`$ satisfy these hypotheses, so $`\mathsf E(K)`$, $`\mathsf E(K_0)`$ and irrationality of $`S`$ are mutually equivalent. By contrast, $`\mathsf E(0)`$ holds automatically, since every least positive residue is at least $`1`$; its truth alone therefore provides no contradiction to an integral tail.*
 
 The Lean declaration below states this result or one that implies it. The Lean statement has the same hypotheses and conclusion as the printed one.
 
@@ -1251,22 +1257,22 @@ theorem octic_escape_whole :
 
 <a id="long269-res-residue-limit"></a>
 
-## Proposition 10.3 (the fixed-start residue limit), page 42
+## Proposition 10.3 (the fixed-start residue limit), page 44
 
-> *For fixed integers $`B,\ell\ge1`$, write
+> *For fixed integers $`B,\ell\ge1`$, write*
 > ``` math
 > R_h=\operatorname{lpr}_{W_{\ell,h}}(-BF_{\ell,h}).
 > ```
-> For all sufficiently large $`h`$,
+> *For all sufficiently large $`h`$,*
 > ``` math
 > R_h=(\lceil BX_\ell\rceil-BX_\ell)W_{\ell,h}+BX_{\ell+h},
 > ```
-> and consequently
+> *and consequently*
 > ``` math
 > \lim_{h\to\infty}\frac{R_h}{W_{\ell,h}}
 >  =\lceil BX_\ell\rceil-BX_\ell.
 > ```
-> In particular, if $`BX_\ell`$ is integral, then $`R_h=BX_{\ell+h}`$ for all sufficiently large $`h`$.*
+> *In particular, if $`BX_\ell`$ is integral, then $`R_h=BX_{\ell+h}`$ for all sufficiently large $`h`$.*
 
 The Lean declarations below together state this result or one that implies it. The Lean statements hold for every start $\ell\ge0$, of which the printed statement takes $\ell\ge1$, and give for each $B\ge1$ the eventual formula $R_h=(\lceil BX_\ell\rceil-BX_\ell)W_{\ell,h}+BX_{\ell+h}$, the limit of $R_h/W_{\ell,h}$, and $R_h=BX_{\ell+h}$ eventually when $BX_\ell$ is integral.
 
@@ -1323,16 +1329,16 @@ Each Challenge states the same proposition as the Lean declaration it targets, w
 
 <a id="long269-res-window-growth"></a>
 
-## Proposition 10.4 (growth of the product of consecutive bases), page 44
+## Proposition 10.4 (growth of the product of consecutive bases), page 46
 
-> *Put $`\theta_3=\log_32`$ and $`\theta_5=\log_52`$. For all $`\ell\ge0`$ and $`h\ge1`$,
+> *Put $`\theta_3=\log_32`$ and $`\theta_5=\log_52`$. For all $`\ell\ge0`$ and $`h\ge1`$,*
 > ``` math
 > W_{\ell,h}=2^{h}\,
 >  3^{\lfloor(\ell+h)\theta_3\rfloor-\lfloor\ell\theta_3\rfloor}\,
 >  5^{\lfloor(\ell+h)\theta_5\rfloor-\lfloor\ell\theta_5\rfloor},
 >  \qquad
 >  \frac{8^{h}}{15}<W_{\ell,h}<15\cdot8^{h} .
-> ```*
+> ```
 
 The Lean declaration below states this result or one that implies it. The Lean statement has the same hypotheses and conclusion as the printed one.
 
@@ -1362,7 +1368,7 @@ Each Challenge states the same proposition as the Lean declaration it targets, w
 
 <a id="long269-res-no-bounded-length"></a>
 
-## Corollary 10.5 (a fixed maximum length cannot cover arbitrarily late starts), page 44
+## Corollary 10.5 (a fixed maximum length cannot cover arbitrarily late starts), page 46
 
 > *Fix $`B\ge1`$ coprime to $`30`$ and $`H\ge1`$. Only finitely many starts $`\ell`$ admit a segment of length at most $`H`$ satisfying the residue inequality against $`K`$.*
 
@@ -1391,27 +1397,30 @@ Each Challenge states the same proposition as the Lean declaration it targets, w
 
 <a id="long269-res-weighted-shift-identity"></a>
 
-## Lemma 12.1 (weighted shifts preserve the actual value), page 48
+## Lemma 12.1 (weighted shifts preserve the actual value), page 50
 
-> *Fix integers $`c_0,\ldots,c_\sigma`$, not all zero, independently of the positive integer shift $`r`$. Put
+> *Fix integers $`c_0,\ldots,c_\sigma`$, not all zero, independently of the positive integer shift $`r`$. Put*
 > ``` math
 > \gamma_{a,t}=\frac{P_tP_{a+1}}{P_{a+t+1}},\qquad
 >  D_{r,a}=15\sum_{j=0}^{\sigma}c_j\gamma_{a,jr}m_{a+jr}.
 > ```
-> Then $`\gamma_{a,t}\in\{1,1/3,1/5,1/15\}`$ and $`D_{r,a}\in\mathbb{Z}`$. Furthermore, with
+> *Then $`\gamma_{a,t}\in\{1,1/3,1/5,1/15\}`$ and $`D_{r,a}\in\mathbb{Z}`$. Furthermore, with*
 > ``` math
 > A_r=15\sum_{j=0}^{\sigma}c_jP_{jr},\qquad
 >  Z_r=15\sum_{j=0}^{\sigma}c_jP_{jr}
 >        \sum_{k<jr}\frac{m_k}{P_{k+1}}\in\mathbb{Z},
 > ```
-> we have the absolutely convergent identity
+> *we have the absolutely convergent identity*
+>
+> <a id="long269:eq:weighted-shift-identity"></a>
+>
 > ``` math
 > \begin{equation}
 > \label{long269:eq:weighted-shift-identity}
 >  A_r\alpha-Z_r=\sum_{a\ge0}\frac{D_{r,a}}{P_{a+1}}.
 > \end{equation}
 > ```
-> One may take $`C=225\sum_{j=0}^{\sigma}|c_j|\max(1,j)^2`$ in $`|D_{r,a}|\le C(a+r+1)^2`$. If $`J`$ is the largest index with $`c_J\ne0`$, then $`A_r\ne0`$ whenever $`\sum_{j<J}|c_j|2^{-(J-j)r}<|c_J|`$; an empty sum is zero.*
+> *One may take $`C=225\sum_{j=0}^{\sigma}|c_j|\max(1,j)^2`$ in $`|D_{r,a}|\le C(a+r+1)^2`$. If $`J`$ is the largest index with $`c_J\ne0`$, then $`A_r\ne0`$ whenever $`\sum_{j<J}|c_j|2^{-(J-j)r}<|c_J|`$; an empty sum is zero.*
 
 The Lean declaration below states this result or one that implies it. The Lean statement holds for every integer sequence $c_0,\ldots,c_\sigma$, the zero sequence included, and every shift $r\ge0$, of which the printed statement takes $c\ne0$ and $r\ge1$; with $\alpha=S/2$ its clauses are the printed ones, including the constant $C=225\sum_j|c_j|\max(1,j)^2$ and the criterion for $A_r\ne0$.
 
@@ -1445,20 +1454,20 @@ Each Challenge states the same proposition as the Lean declaration it targets, w
 
 <a id="long269-res-strip-decomposition"></a>
 
-## Proposition 12.2 (an exact interior-and-strip decomposition), page 49
+## Proposition 12.2 (an exact interior-and-strip decomposition), page 51
 
-> *For a fixed operator $`c_0,\ldots,c_\sigma`$ and $`r\ge1`$, let $`E_0=\mathcal T_a`$ and $`E_s=\mathcal T_{a+sr}\smallsetminus \mathcal T_{a+(s-1)r}`$ for $`1\le s\le\sigma`$. Then
+> *For a fixed operator $`c_0,\ldots,c_\sigma`$ and $`r\ge1`$, let $`E_0=\mathcal T_a`$ and $`E_s=\mathcal T_{a+sr}\smallsetminus \mathcal T_{a+(s-1)r}`$ for $`1\le s\le\sigma`$. Then*
 > ``` math
 > \frac{D_{r,a}}{15}=
 >  \sum_{s=0}^{\sigma}\ \sum_{(j,k)\in E_s}
 >  \omega_a(t_{j,k})\sum_{\nu=s}^{\sigma}c_\nu\chi_\nu(a,t_{j,k}).
 > ```
-> For the cubic operator $`(1,-3,3,-1)`$, if all these crossing bits vanish, then
+> *For the cubic operator $`(1,-3,3,-1)`$, if all these crossing bits vanish, then*
 > ``` math
 > \frac{D_{r,a}}{15}=-M_0+2M_1-M_2,\qquad
 >  M_s=\sum_{(j,k)\in \mathcal T_{a+(s+1)r}\smallsetminus \mathcal T_{a+sr}}\omega_a(t_{j,k}).
 > ```
-> Thus absence of floor crossings cancels the common interior, but not necessarily the three boundary strips.*
+> *Thus absence of floor crossings cancels the common interior, but not necessarily the three boundary strips.*
 
 The Lean declarations below together state this result or one that implies it. The Lean statements hold for every shift $r\ge0$, of which the printed statement takes $r\ge1$; the cubic hypothesis is the vanishing of both floor carries at every $(j,k)\in\mathcal T_{a+\nu r}$, $\nu\le3$, which are the crossing bits appearing in the sum.
 
@@ -1503,16 +1512,16 @@ Each Challenge states the same proposition as the Lean declaration it targets, w
 
 <a id="long269-res-fixed-base-recoding"></a>
 
-## Proposition 12.4 (what direct fixed-base recoding preserves), page 51
+## Proposition 12.4 (what direct fixed-base recoding preserves), page 53
 
-> *The following identities converge absolutely:
+> *The following identities converge absolutely:*
 > ``` math
 > \alpha=\sum_{a\ge0}\frac{e_a}{30^{a+1}}
 >         =\sum_{a\ge0}\frac{v_a}{8^{a+1}},\qquad
 >  e_a=\frac{m_a30^{a+1}}{P_{a+1}},\quad
 >  v_a=\frac{m_a8^{a+1}}{P_{a+1}}.
 > ```
-> Here $`e_a\in\mathbb Z_{>0}`$ and $`e_a\ge(15/4)^{a+1}`$, whereas $`v_a\in\mathbb Z[1/15]`$ and $`0<v_a<225(a+1)^2`$. For an integer $`q\ge2`$, the termwise divisibility $`P_n\mid q^n`$ for every $`n\ge1`$ holds exactly when $`30\mid q`$; that direct recoding then has coefficients at least $`(q/8)^{a+1}`$.*
+> *Here $`e_a\in\mathbb Z_{>0}`$ and $`e_a\ge(15/4)^{a+1}`$, whereas $`v_a\in\mathbb Z[1/15]`$ and $`0<v_a<225(a+1)^2`$. For an integer $`q\ge2`$, the termwise divisibility $`P_n\mid q^n`$ for every $`n\ge1`$ holds exactly when $`30\mid q`$; that direct recoding then has coefficients at least $`(q/8)^{a+1}`$.*
 
 The Lean declaration below states this result or one that implies it. The Lean statement gives $v_a\in15^{-(a+1)}\mathbb Z$, a sharper form of $v_a\in\mathbb Z[1/15]$, and the lower bound $(q/8)^{a+1}$ for the coefficients $m_aq^{a+1}/P_{a+1}$ at every integer $q\ge2$, of which the printed statement uses $30\mid q$; its other clauses are the printed identities and bounds.
 
@@ -1545,9 +1554,9 @@ Each Challenge states the same proposition as the Lean declaration it targets, w
 
 <a id="long269-res-tails-equivalence"></a>
 
-## Proposition 12.6 (irrationality is equivalent to nonintegrality of every reduced tail), page 53
+## Proposition 12.6 (irrationality is equivalent to nonintegrality of every reduced tail), page 55
 
-> *Statement (22), quantified over every $`B\ge1`$ coprime to $`30`$ and every $`a\ge1`$, is equivalent to irrationality of $`S`$.*
+> *Statement [\[long269:eq:tail-nonintegrality\]](#long269%3Aeq%3Atail-nonintegrality), quantified over every $`B\ge1`$ coprime to $`30`$ and every $`a\ge1`$, is equivalent to irrationality of $`S`$.*
 
 The Lean declaration below states this result or one that implies it. The Lean statement has the same hypotheses and conclusion as the printed one.
 
@@ -1570,12 +1579,12 @@ Each Challenge states the same proposition as the Lean declaration it targets, w
 
 <a id="long269-long-denominator-reduction"></a>
 
-## Proposition 13.1 (conditional denominator reduction), page 60
+## Proposition 13.1 (conditional denominator reduction), page 62
 
-> *If $`c_n=D_{\mathrm{sm}}d_n`$ for every $`n`$, with $`D_{\mathrm{sm}}>0`$, then the recurrence and iterated recurrence for $`(d_n)`$ have multiplier $`B`$ in place of $`D`$. Moreover, for every $`n`$ and every real $`t`$,
+> *If $`c_n=D_{\mathrm{sm}}d_n`$ for every $`n`$, with $`D_{\mathrm{sm}}>0`$, then the recurrence and iterated recurrence for $`(d_n)`$ have multiplier $`B`$ in place of $`D`$. Moreover, for every $`n`$ and every real $`t`$,*
 > ``` math
 > 0<c_n\le Dt\quad\Longleftrightarrow\quad0<d_n\le Bt.
-> ```*
+> ```
 
 The Lean declaration below states this result or one that implies it. The Lean statement allows any positive integer factor $s$ in place of $D_{\mathrm{sm}}=2^u3^v5^w$ and any integer $B$, without $B>0$ or $\gcd(B,30)=1$; with $s=D_{\mathrm{sm}}$ and $D=sB$ its three conclusions (the recurrence with multiplier $B$, the window identity, and $0<c_n\le Dt\Leftrightarrow0<d_n\le Bt$) are the printed ones.
 
@@ -1606,9 +1615,9 @@ Each Challenge states the same proposition as the Lean declaration it targets, w
 
 <a id="long269-long-windowconsumer"></a>
 
-## Proposition 13.2 (segments satisfying the residue inequality exclude a positive bounded integer solution), page 61
+## Proposition 13.2 (segments satisfying the residue inequality exclude a positive bounded integer solution), page 63
 
-> *Let $`(b_n)`$ and $`(m_n)`$ be sequences of nonnegative integers, let $`G:\mathbb{N}_{>0}\times\mathbb{N}\to\mathbb{N}`$, and assume the residue condition (20) for these sequences and $`G`$, using $`|W_{\ell,h}|>0`$ as the modulus. Fix $`B>0`$ coprime to $`30`$. There is no integral sequence $`(d_n)`$ satisfying simultaneously $`d_{n+1}=b_nd_n-Bm_n`$, $`d_n>0`$ and $`|d_n|\le G(B,n)`$ for every $`n\ge0`$.*
+> *Let $`(b_n)`$ and $`(m_n)`$ be sequences of nonnegative integers, let $`G:\mathbb{N}_{>0}\times\mathbb{N}\to\mathbb{N}`$, and assume the residue condition [\[long269:eq:actual-escape\]](#long269%3Aeq%3Aactual-escape) for these sequences and $`G`$, using $`|W_{\ell,h}|>0`$ as the modulus. Fix $`B>0`$ coprime to $`30`$. There is no integral sequence $`(d_n)`$ satisfying simultaneously $`d_{n+1}=b_nd_n-Bm_n`$, $`d_n>0`$ and $`|d_n|\le G(B,n)`$ for every $`n\ge0`$.*
 
 The Lean declaration below states this result or one that implies it. The Lean statement has the same hypotheses and conclusion as the printed one.
 

@@ -372,15 +372,15 @@ Start here (selected for this guide): [Support criteria and their proofs](full-t
 
 Start here (selected for this guide): [The question: which infinite sums are irrational?](full-text/erdos257-expository-sums-never-fractions.md#sec:intro), [A rational number has a fixed positive gap](full-text/erdos257-expository-sums-never-fractions.md#sec:test), [A complete example: the doubling exponents](full-text/erdos257-expository-sums-never-fractions.md#sec:doubling), [Combining the estimates](full-text/erdos257-expository-sums-never-fractions.md#sec:proof).
 
-### What infinite-rank and tail-arithmetic facts are proved for the three-prime running LCM, and which residue windows remain open?
+### Why does Steve Fan’s two-prime factorisation fail at three primes, even after summing over one exponent?
 
 **Running least common multiples: distinct values and multiplicities**
 
-[full text](full-text/erdos269-running-lcm-reasoning-surface.md) · [PDF](../../paper/269/erdos269-running-lcm-reasoning-surface.pdf) · [LaTeX source](../../paper/269/erdos269-running-lcm-reasoning-surface.tex) · 58 sections · `erdos269-running-lcm-reasoning-surface` · native to this repository
+[full text](full-text/erdos269-running-lcm-reasoning-surface.md) · [PDF](../../paper/269/erdos269-running-lcm-reasoning-surface.pdf) · [LaTeX source](../../paper/269/erdos269-running-lcm-reasoning-surface.tex) · 63 sections · `erdos269-running-lcm-reasoning-surface` · native to this repository
 
-Start here (selected for this guide): [Two sums from running least common multiples](full-text/erdos269-running-lcm-reasoning-surface.md#long269:sec:problem), [Separation of the three-prime kernel](full-text/erdos269-running-lcm-reasoning-surface.md#long269:sec:rank), [The remaining arithmetic questions](full-text/erdos269-running-lcm-reasoning-surface.md#long269:sec:open), [Dependencies and remaining questions](full-text/erdos269-running-lcm-reasoning-surface.md#sec:erdos-269-complete-family-map).
+Start here (selected for this guide): [Two sums from running least common multiples](full-text/erdos269-running-lcm-reasoning-surface.md#long269:sec:problem), [Separation of the three-prime kernel](full-text/erdos269-running-lcm-reasoning-surface.md#long269:sec:rank), [What the residue criterion tells us](full-text/erdos269-running-lcm-reasoning-surface.md#long269:sec:open), [Dependencies and remaining questions](full-text/erdos269-running-lcm-reasoning-surface.md#sec:erdos-269-complete-family-map).
 
-### Why are distinct-height running-LCM sums irrational for finite prime sets of size at least two, and what remains open for the repeated-value Erdős #269 sum?
+### Why is the sum over distinct running LCMs of the 5-smooth integers irrational?
 
 **Distinct running least common multiples**
 
@@ -521,8 +521,8 @@ responsibility for proof verification, status and explanation as follows:
 - `erdos-257-mersenne-support-subseries` is not authority for the validity of claims tagged Lean, which belongs to the cited kernel-checked source, or a solution to Erdős #257, which remains open.
 - `erdos257-mersenne-reasoning-surface` is not authority for the validity of claims tagged Lean, which belongs to the cited kernel-checked source, or a solution to Erdős #257, whose universal and half-value questions remain open.
 - `erdos257-expository-sums-never-fractions` is not authority for the validity of the Lean theorem it quotes, which belongs to the cited kernel-checked source, or a solution to Erdős #257, which remains open.
-- `erdos269-running-lcm-reasoning-surface` is not authority for the validity of claims tagged Lean, which belongs to the cited kernel-checked source, or a solution to Erdős #269, which remains open.
-- `erdos-269-three-prime-running-lcm` is not authority for the validity of claims tagged Lean, which belongs to the cited kernel-checked source, or a solution to Erdős #269, which remains open.
+- `erdos269-running-lcm-reasoning-surface` is not authority for the validity of the linked Lean proofs or the verification of JenW1N’s separate proof of Erdős #269.
+- `erdos-269-three-prime-running-lcm` is not authority for the validity of the linked Lean proofs or the verification of JenW1N’s separate proof of Erdős #269.
 - `erdos-1041-lemniscate-newton-flow` is not authority for the validity of claims tagged Lean, which belongs to the cited kernel-checked source, or the current status of Erdős #1041 and the correspondence between its historical curve-length formulation and the checked total-variation formulation; those distinctions belong to docs/claims.json in the mathematics repository.
 - `erdos1041-lemniscate-reasoning-surface` is not authority for the validity of claims tagged Lean, which belongs to the cited kernel-checked source, or the current status of Erdős #1041 and the correspondence between its historical curve-length formulation and the checked total-variation formulation; those distinctions belong to docs/claims.json in the mathematics repository.
 - `erdos-1049-rational-base-lambert` is not authority for the validity of claims tagged Lean, which belongs to the cited kernel-checked source, or a solution to Erdős #1049, which remains open.

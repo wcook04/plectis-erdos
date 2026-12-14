@@ -332,35 +332,35 @@
       "artifact_links": [
         {
           "path": "paper/269/erdos269-running-lcm-reasoning-surface.tex",
-          "line_start": 4439,
-          "line_end": 4442,
+          "line_start": 4584,
+          "line_end": 4587,
           "expected_text": "\\bibitem{formalconjectures269}",
           "excerpt_sha256": "sha256:dad66e1d91ee56df1368adfe2ef9592eef350506274c14cc06dcf5ad03ef77ed"
         },
         {
           "path": "paper/reasoning-parts/erdos269/core.tex",
-          "line_start": 4381,
-          "line_end": 4384,
+          "line_start": 4526,
+          "line_end": 4529,
           "expected_text": "\\bibitem{formalconjectures269}",
           "excerpt_sha256": "sha256:dad66e1d91ee56df1368adfe2ef9592eef350506274c14cc06dcf5ad03ef77ed"
         },
         {
           "path": "paper/reasoning-parts/erdos269/core.tex",
-          "line_start": 3888,
-          "line_end": 3888,
-          "excerpt_sha256": "sha256:70156aa149e95bc051830fe62c9e4dead62a9dfae84a47de933e386647c09bdb"
+          "line_start": 4032,
+          "line_end": 4032,
+          "excerpt_sha256": "sha256:e7d9f4cd34258d9c342c6a50e396d8033eec7b207f8ba37420f27a25efc47c44"
         },
         {
           "path": "paper/reasoning-parts/erdos269/core.tex",
-          "line_start": 3888,
-          "line_end": 3888,
-          "excerpt_sha256": "sha256:70156aa149e95bc051830fe62c9e4dead62a9dfae84a47de933e386647c09bdb"
+          "line_start": 4032,
+          "line_end": 4032,
+          "excerpt_sha256": "sha256:e7d9f4cd34258d9c342c6a50e396d8033eec7b207f8ba37420f27a25efc47c44"
         },
         {
           "path": "paper/269/erdos269-running-lcm-reasoning-surface.tex",
-          "line_start": 3946,
-          "line_end": 3946,
-          "excerpt_sha256": "sha256:70156aa149e95bc051830fe62c9e4dead62a9dfae84a47de933e386647c09bdb"
+          "line_start": 4090,
+          "line_end": 4090,
+          "excerpt_sha256": "sha256:e7d9f4cd34258d9c342c6a50e396d8033eec7b207f8ba37420f27a25efc47c44"
         }
       ],
       "relation": "External formal statement/corpus context cited by the paper. It is not proof authority for this repository and does not make the local result an upstream contribution.",
@@ -2049,35 +2049,35 @@
       "artifact_links": [
         {
           "path": "paper/269/erdos269-running-lcm-reasoning-surface.tex",
-          "line_start": 4461,
-          "line_end": 4464,
+          "line_start": 4606,
+          "line_end": 4609,
           "expected_text": "\\bibitem{loxtonvdp1977}",
           "excerpt_sha256": "sha256:c0c58cb7c064ff51cdf457f20ba15d04a78eb43f30bbf3764f9162de257e6a00"
         },
         {
           "path": "paper/269/erdos-269-three-prime-running-lcm.tex",
-          "line_start": 1021,
-          "line_end": 1024,
+          "line_start": 1028,
+          "line_end": 1031,
           "expected_text": "\\bibitem{loxtonvdp1977}",
           "excerpt_sha256": "sha256:c0c58cb7c064ff51cdf457f20ba15d04a78eb43f30bbf3764f9162de257e6a00"
         },
         {
           "path": "paper/reasoning-parts/erdos269/core.tex",
-          "line_start": 4403,
-          "line_end": 4406,
+          "line_start": 4548,
+          "line_end": 4551,
           "expected_text": "\\bibitem{loxtonvdp1977}",
           "excerpt_sha256": "sha256:c0c58cb7c064ff51cdf457f20ba15d04a78eb43f30bbf3764f9162de257e6a00"
         },
         {
           "path": "paper/reasoning-parts/erdos269/core.tex",
-          "line_start": 83,
-          "line_end": 83,
+          "line_start": 114,
+          "line_end": 114,
           "excerpt_sha256": "sha256:072346b11faedd93181d1f5ba983b7885b1d5fd9b4292dcfa07310184ac025ab"
         },
         {
           "path": "paper/reasoning-parts/erdos269/core.tex",
-          "line_start": 83,
-          "line_end": 83,
+          "line_start": 114,
+          "line_end": 114,
           "excerpt_sha256": "sha256:072346b11faedd93181d1f5ba983b7885b1d5fd9b4292dcfa07310184ac025ab"
         }
       ],
@@ -2775,15 +2775,15 @@
         },
         {
           "path": "paper/269/erdos269-running-lcm-reasoning-surface.tex",
-          "line_start": 4485,
-          "line_end": 4488,
+          "line_start": 4630,
+          "line_end": 4633,
           "expected_text": "\\bibitem{bosmaCF}",
           "excerpt_sha256": "sha256:3bb82e6b41bc7ebd606d251e5b57d3c92e82927c527268e1c978c3131c24c529"
         },
         {
           "path": "paper/reasoning-parts/erdos269/core.tex",
-          "line_start": 4427,
-          "line_end": 4430,
+          "line_start": 4572,
+          "line_end": 4575,
           "expected_text": "\\bibitem{bosmaCF}",
           "excerpt_sha256": "sha256:3bb82e6b41bc7ebd606d251e5b57d3c92e82927c527268e1c978c3131c24c529"
         }
@@ -3504,22 +3504,22 @@
       "artifact_links": [
         {
           "path": "paper/269/erdos269-running-lcm-reasoning-surface.tex",
-          "line_start": 4442,
-          "line_end": 4445,
+          "line_start": 4587,
+          "line_end": 4590,
           "expected_text": "\\bibitem{apostol1976}",
           "excerpt_sha256": "sha256:24eacdd006d27f46e0ea49feb1a0b92cc03b5cd554204a5ff82c31aef527f7d2"
         },
         {
           "path": "paper/reasoning-parts/erdos269/core.tex",
-          "line_start": 4384,
-          "line_end": 4387,
+          "line_start": 4529,
+          "line_end": 4532,
           "expected_text": "\\bibitem{apostol1976}",
           "excerpt_sha256": "sha256:24eacdd006d27f46e0ea49feb1a0b92cc03b5cd554204a5ff82c31aef527f7d2"
         },
         {
           "path": "paper/reasoning-parts/erdos269/core.tex",
-          "line_start": 317,
-          "line_end": 317,
+          "line_start": 339,
+          "line_end": 339,
           "excerpt_sha256": "sha256:714f7e7837698f5625120d30f22eb2fd6a2f960836d9458c5bd06eb68baabd97"
         },
         {
@@ -5002,29 +5002,29 @@
       "artifact_links": [
         {
           "path": "paper/269/erdos269-running-lcm-reasoning-surface.tex",
-          "line_start": 4417,
-          "line_end": 4420,
+          "line_start": 4562,
+          "line_end": 4565,
           "expected_text": "\\bibitem{erdos1974letter}",
           "excerpt_sha256": "sha256:c96fc6ec675af873515b2c54bc711717a8fc43e0ef49d8237f9f330492b2bfa1"
         },
         {
           "path": "paper/269/erdos-269-three-prime-running-lcm.tex",
-          "line_start": 1012,
-          "line_end": 1015,
+          "line_start": 1019,
+          "line_end": 1022,
           "expected_text": "\\bibitem{erdos1974letter}",
           "excerpt_sha256": "sha256:c96fc6ec675af873515b2c54bc711717a8fc43e0ef49d8237f9f330492b2bfa1"
         },
         {
           "path": "paper/reasoning-parts/erdos269/core.tex",
-          "line_start": 4359,
-          "line_end": 4362,
+          "line_start": 4504,
+          "line_end": 4507,
           "expected_text": "\\bibitem{erdos1974letter}",
           "excerpt_sha256": "sha256:c96fc6ec675af873515b2c54bc711717a8fc43e0ef49d8237f9f330492b2bfa1"
         },
         {
           "path": "paper/reasoning-parts/erdos269/core.tex",
-          "line_start": 3827,
-          "line_end": 3827,
+          "line_start": 3973,
+          "line_end": 3973,
           "excerpt_sha256": "sha256:8dbf333f1a138fb93ccef0608ac25e384cc5c3099760d92e2c9e99b5995e8837"
         }
       ],
@@ -6459,15 +6459,15 @@
         },
         {
           "path": "paper/269/erdos269-running-lcm-reasoning-surface.tex",
-          "line_start": 4411,
-          "line_end": 4414,
+          "line_start": 4556,
+          "line_end": 4559,
           "expected_text": "\\bibitem{erdosgraham1980}",
           "excerpt_sha256": "sha256:8466f5a9dd4ced1a4f291d5d67e847f3b2fca1cf34f259ca712ff23fe61bbc42"
         },
         {
           "path": "paper/269/erdos-269-three-prime-running-lcm.tex",
-          "line_start": 1006,
-          "line_end": 1009,
+          "line_start": 1013,
+          "line_end": 1016,
           "expected_text": "\\bibitem{erdosgraham1980}",
           "excerpt_sha256": "sha256:8466f5a9dd4ced1a4f291d5d67e847f3b2fca1cf34f259ca712ff23fe61bbc42"
         },
@@ -6499,16 +6499,16 @@
         },
         {
           "path": "paper/reasoning-parts/erdos269/core.tex",
-          "line_start": 4353,
-          "line_end": 4356,
+          "line_start": 4498,
+          "line_end": 4501,
           "expected_text": "\\bibitem{erdosgraham1980}",
           "excerpt_sha256": "sha256:8466f5a9dd4ced1a4f291d5d67e847f3b2fca1cf34f259ca712ff23fe61bbc42"
         },
         {
           "path": "paper/reasoning-parts/erdos269/core.tex",
-          "line_start": 60,
-          "line_end": 60,
-          "excerpt_sha256": "sha256:89b37a0d3340796c5590d761a39d83444f6987ea56bf2f2eaf180f3f1f9e9178"
+          "line_start": 38,
+          "line_end": 38,
+          "excerpt_sha256": "sha256:d77c34ae153c41e8ec3488e51dccb539d76dfb8b5313b3ade09905483ecedf43"
         },
         {
           "path": "paper/249/erdos249-totient-reasoning-surface.tex",
@@ -7408,8 +7408,8 @@
         },
         {
           "path": "paper/269/erdos269-running-lcm-reasoning-surface.tex",
-          "line_start": 4451,
-          "line_end": 4454,
+          "line_start": 4596,
+          "line_end": 4599,
           "expected_text": "\\bibitem{kovactao2024}",
           "excerpt_sha256": "sha256:854363997d348b739079081250c9280b18fc2f8b82b9e98cfd71f3fe5d758fdf"
         },
@@ -7473,15 +7473,15 @@
         },
         {
           "path": "paper/reasoning-parts/erdos269/core.tex",
-          "line_start": 4393,
-          "line_end": 4396,
+          "line_start": 4538,
+          "line_end": 4541,
           "expected_text": "\\bibitem{kovactao2024}",
           "excerpt_sha256": "sha256:854363997d348b739079081250c9280b18fc2f8b82b9e98cfd71f3fe5d758fdf"
         },
         {
           "path": "paper/reasoning-parts/erdos269/core.tex",
-          "line_start": 126,
-          "line_end": 126,
+          "line_start": 148,
+          "line_end": 148,
           "excerpt_sha256": "sha256:3abef61fe6288d78d30765ceaf472ba30b63436843d7f7cb71bd57725ce6dfa1"
         },
         {
@@ -7574,8 +7574,8 @@
         },
         {
           "path": "paper/269/erdos-269-three-prime-running-lcm.tex",
-          "line_start": 1058,
-          "line_end": 1061,
+          "line_start": 1065,
+          "line_end": 1068,
           "expected_text": "\\bibitem{kovactao2024}",
           "excerpt_sha256": "sha256:9c3c5db10d94904b54c40a45565db137f38253e6cc98c36fb7f0446f37302911"
         }
@@ -8635,22 +8635,22 @@
         },
         {
           "path": "paper/269/erdos-269-three-prime-running-lcm.tex",
-          "line_start": 1031,
-          "line_end": 1034,
+          "line_start": 1038,
+          "line_end": 1041,
           "expected_text": "\\bibitem{erdosstraus1974}",
           "excerpt_sha256": "sha256:38cd73fc723cb87858bf5ad1ff85bc3a6aed38bc336429f816ee84816442c7d9"
         },
         {
           "path": "paper/269/erdos269-running-lcm-reasoning-surface.tex",
-          "line_start": 4467,
-          "line_end": 4470,
+          "line_start": 4612,
+          "line_end": 4615,
           "expected_text": "\\bibitem{erdosstraus1974}",
           "excerpt_sha256": "sha256:38cd73fc723cb87858bf5ad1ff85bc3a6aed38bc336429f816ee84816442c7d9"
         },
         {
           "path": "paper/reasoning-parts/erdos269/core.tex",
-          "line_start": 4409,
-          "line_end": 4412,
+          "line_start": 4554,
+          "line_end": 4557,
           "expected_text": "\\bibitem{erdosstraus1974}",
           "excerpt_sha256": "sha256:38cd73fc723cb87858bf5ad1ff85bc3a6aed38bc336429f816ee84816442c7d9"
         },
@@ -9274,15 +9274,15 @@
         },
         {
           "path": "paper/269/erdos269-running-lcm-reasoning-surface.tex",
-          "line_start": 4414,
-          "line_end": 4417,
+          "line_start": 4559,
+          "line_end": 4562,
           "expected_text": "\\bibitem{erdos1988}",
           "excerpt_sha256": "sha256:a170cdfc562020c04faf65c58a81863df6e925b08eae36eba6e3fe186dbf1eb0"
         },
         {
           "path": "paper/269/erdos-269-three-prime-running-lcm.tex",
-          "line_start": 1009,
-          "line_end": 1012,
+          "line_start": 1016,
+          "line_end": 1019,
           "expected_text": "\\bibitem{erdos1988}",
           "excerpt_sha256": "sha256:a170cdfc562020c04faf65c58a81863df6e925b08eae36eba6e3fe186dbf1eb0"
         },
@@ -9353,28 +9353,28 @@
         },
         {
           "path": "paper/reasoning-parts/erdos269/core.tex",
-          "line_start": 4356,
-          "line_end": 4359,
+          "line_start": 4501,
+          "line_end": 4504,
           "expected_text": "\\bibitem{erdos1988}",
           "excerpt_sha256": "sha256:a170cdfc562020c04faf65c58a81863df6e925b08eae36eba6e3fe186dbf1eb0"
         },
         {
           "path": "paper/reasoning-parts/erdos269/core.tex",
-          "line_start": 60,
-          "line_end": 60,
-          "excerpt_sha256": "sha256:89b37a0d3340796c5590d761a39d83444f6987ea56bf2f2eaf180f3f1f9e9178"
+          "line_start": 38,
+          "line_end": 38,
+          "excerpt_sha256": "sha256:d77c34ae153c41e8ec3488e51dccb539d76dfb8b5313b3ade09905483ecedf43"
         },
         {
           "path": "paper/reasoning-parts/erdos269/core.tex",
-          "line_start": 60,
-          "line_end": 60,
-          "excerpt_sha256": "sha256:89b37a0d3340796c5590d761a39d83444f6987ea56bf2f2eaf180f3f1f9e9178"
+          "line_start": 38,
+          "line_end": 38,
+          "excerpt_sha256": "sha256:d77c34ae153c41e8ec3488e51dccb539d76dfb8b5313b3ade09905483ecedf43"
         },
         {
           "path": "paper/reasoning-parts/erdos269/core.tex",
-          "line_start": 60,
-          "line_end": 60,
-          "excerpt_sha256": "sha256:89b37a0d3340796c5590d761a39d83444f6987ea56bf2f2eaf180f3f1f9e9178"
+          "line_start": 38,
+          "line_end": 38,
+          "excerpt_sha256": "sha256:d77c34ae153c41e8ec3488e51dccb539d76dfb8b5313b3ade09905483ecedf43"
         },
         {
           "path": "paper/reasoning-parts/erdos68/core.tex",
@@ -10293,22 +10293,22 @@
       "artifact_links": [
         {
           "path": "paper/269/erdos269-running-lcm-reasoning-surface.tex",
-          "line_start": 4445,
-          "line_end": 4448,
+          "line_start": 4590,
+          "line_end": 4593,
           "expected_text": "\\bibitem{hildebrand1986}",
           "excerpt_sha256": "sha256:5eafead45851c5d9d3dbc7e8333b2811c3bfb396c82d092e088a35955fc4a00e"
         },
         {
           "path": "paper/reasoning-parts/erdos269/core.tex",
-          "line_start": 4387,
-          "line_end": 4390,
+          "line_start": 4532,
+          "line_end": 4535,
           "expected_text": "\\bibitem{hildebrand1986}",
           "excerpt_sha256": "sha256:5eafead45851c5d9d3dbc7e8333b2811c3bfb396c82d092e088a35955fc4a00e"
         },
         {
           "path": "paper/reasoning-parts/erdos269/core.tex",
-          "line_start": 122,
-          "line_end": 122,
+          "line_start": 144,
+          "line_end": 144,
           "excerpt_sha256": "sha256:46b167725fbe089dbde15bd1c1125d18dbd277b79357403bbf40c73a4a9a1c6c"
         }
       ],
@@ -12896,22 +12896,22 @@
       "artifact_links": [
         {
           "path": "paper/269/erdos269-running-lcm-reasoning-surface.tex",
-          "line_start": 4448,
-          "line_end": 4451,
+          "line_start": 4593,
+          "line_end": 4596,
           "expected_text": "\\bibitem{montgomeryvaughan2007}",
           "excerpt_sha256": "sha256:0db3df8cac9eaa008e4ba1fc69bf370097ffa91fb0e512033da28a1cab6e2dbc"
         },
         {
           "path": "paper/reasoning-parts/erdos269/core.tex",
-          "line_start": 4390,
-          "line_end": 4393,
+          "line_start": 4535,
+          "line_end": 4538,
           "expected_text": "\\bibitem{montgomeryvaughan2007}",
           "excerpt_sha256": "sha256:0db3df8cac9eaa008e4ba1fc69bf370097ffa91fb0e512033da28a1cab6e2dbc"
         },
         {
           "path": "paper/reasoning-parts/erdos269/core.tex",
-          "line_start": 318,
-          "line_end": 318,
+          "line_start": 340,
+          "line_end": 340,
           "excerpt_sha256": "sha256:a48dbfded735816b42a100262684c9bca03496f8812e5b3646266716ccf5cc33"
         }
       ],
@@ -13131,35 +13131,35 @@
       "artifact_links": [
         {
           "path": "paper/269/erdos269-running-lcm-reasoning-surface.tex",
-          "line_start": 4458,
-          "line_end": 4461,
+          "line_start": 4603,
+          "line_end": 4606,
           "expected_text": "\\bibitem{bugeaudlaurent2023}",
           "excerpt_sha256": "sha256:3566f4017e8d66bd416398ee1ff4829b468fbfc27cdd460a22f7d3c1443a3892"
         },
         {
           "path": "paper/269/erdos-269-three-prime-running-lcm.tex",
-          "line_start": 1018,
-          "line_end": 1021,
+          "line_start": 1025,
+          "line_end": 1028,
           "expected_text": "\\bibitem{bugeaudlaurent2023}",
           "excerpt_sha256": "sha256:3566f4017e8d66bd416398ee1ff4829b468fbfc27cdd460a22f7d3c1443a3892"
         },
         {
           "path": "paper/reasoning-parts/erdos269/core.tex",
-          "line_start": 4400,
-          "line_end": 4403,
+          "line_start": 4545,
+          "line_end": 4548,
           "expected_text": "\\bibitem{bugeaudlaurent2023}",
           "excerpt_sha256": "sha256:3566f4017e8d66bd416398ee1ff4829b468fbfc27cdd460a22f7d3c1443a3892"
         },
         {
           "path": "paper/reasoning-parts/erdos269/core.tex",
-          "line_start": 84,
-          "line_end": 84,
+          "line_start": 115,
+          "line_end": 115,
           "excerpt_sha256": "sha256:83a2da03f72cdfe7d20a66a82e8d957584ade075bfcbcc042444582792ef211e"
         },
         {
           "path": "paper/reasoning-parts/erdos269/core.tex",
-          "line_start": 84,
-          "line_end": 84,
+          "line_start": 115,
+          "line_end": 115,
           "excerpt_sha256": "sha256:83a2da03f72cdfe7d20a66a82e8d957584ade075bfcbcc042444582792ef211e"
         }
       ],
@@ -13386,47 +13386,47 @@
       "artifact_links": [
         {
           "path": "paper/269/erdos269-running-lcm-reasoning-surface.tex",
-          "line_start": 4464,
-          "line_end": 4467,
+          "line_start": 4609,
+          "line_end": 4612,
           "expected_text": "\\bibitem{fan2026comment}",
           "excerpt_sha256": "sha256:1e613e1240ad72300abf67c0d0bb0f8876f0fc68cf51b5a579626af38b8177e5"
         },
         {
           "path": "paper/269/erdos-269-three-prime-running-lcm.tex",
-          "line_start": 1024,
-          "line_end": 1027,
+          "line_start": 1031,
+          "line_end": 1034,
           "expected_text": "\\bibitem{fan2026comment}",
           "excerpt_sha256": "sha256:38d333be83004c73220542c256f0931ce00bb2390b3a5378c76418f76b198689"
         },
         {
           "path": "paper/reasoning-parts/erdos269/core.tex",
-          "line_start": 4406,
-          "line_end": 4409,
+          "line_start": 4551,
+          "line_end": 4554,
           "expected_text": "\\bibitem{fan2026comment}",
           "excerpt_sha256": "sha256:1e613e1240ad72300abf67c0d0bb0f8876f0fc68cf51b5a579626af38b8177e5"
         },
         {
           "path": "paper/reasoning-parts/erdos269/core.tex",
-          "line_start": 79,
-          "line_end": 79,
+          "line_start": 110,
+          "line_end": 110,
           "excerpt_sha256": "sha256:af947109aab559bea882df279e8e9f19ecaf9561d6fded648d1ef904f80ea733"
         },
         {
           "path": "paper/reasoning-parts/erdos269/core.tex",
-          "line_start": 79,
-          "line_end": 79,
+          "line_start": 110,
+          "line_end": 110,
           "excerpt_sha256": "sha256:af947109aab559bea882df279e8e9f19ecaf9561d6fded648d1ef904f80ea733"
         },
         {
           "path": "paper/reasoning-parts/erdos269/core.tex",
-          "line_start": 79,
-          "line_end": 79,
+          "line_start": 110,
+          "line_end": 110,
           "excerpt_sha256": "sha256:af947109aab559bea882df279e8e9f19ecaf9561d6fded648d1ef904f80ea733"
         },
         {
           "path": "paper/reasoning-parts/erdos269/core.tex",
-          "line_start": 79,
-          "line_end": 79,
+          "line_start": 110,
+          "line_end": 110,
           "excerpt_sha256": "sha256:af947109aab559bea882df279e8e9f19ecaf9561d6fded648d1ef904f80ea733"
         },
         {
@@ -13672,15 +13672,15 @@
         },
         {
           "path": "paper/269/erdos269-running-lcm-reasoning-surface.tex",
-          "line_start": 4420,
-          "line_end": 4423,
+          "line_start": 4565,
+          "line_end": 4568,
           "expected_text": "\\bibitem{erdosproblems}",
           "excerpt_sha256": "sha256:537273daefc24b11ce4957528c7e9ccf4d6f1dded43341bd70c16ddf413cbaec"
         },
         {
           "path": "paper/269/erdos-269-three-prime-running-lcm.tex",
-          "line_start": 1015,
-          "line_end": 1018,
+          "line_start": 1022,
+          "line_end": 1025,
           "expected_text": "\\bibitem{erdosproblems}",
           "excerpt_sha256": "sha256:1f96b54624b74012e10f2b0eb737b72d04c0a867978035159fb1c8d591f76534"
         },
@@ -13803,28 +13803,28 @@
         },
         {
           "path": "paper/reasoning-parts/erdos269/core.tex",
-          "line_start": 4362,
-          "line_end": 4365,
+          "line_start": 4507,
+          "line_end": 4510,
           "expected_text": "\\bibitem{erdosproblems}",
           "excerpt_sha256": "sha256:537273daefc24b11ce4957528c7e9ccf4d6f1dded43341bd70c16ddf413cbaec"
         },
         {
           "path": "paper/reasoning-parts/erdos269/core.tex",
-          "line_start": 61,
-          "line_end": 61,
-          "excerpt_sha256": "sha256:a70f5c34effd84c3fbdebb08f7c02886f19fea4ea5a96f7f4cadf1eef3d5c97b"
+          "line_start": 39,
+          "line_end": 39,
+          "excerpt_sha256": "sha256:7a69deae2061916f9ae86959b0031de7b0dbde01a346d6d2f776a281d07cb291"
         },
         {
           "path": "paper/reasoning-parts/erdos269/core.tex",
-          "line_start": 61,
-          "line_end": 61,
-          "excerpt_sha256": "sha256:a70f5c34effd84c3fbdebb08f7c02886f19fea4ea5a96f7f4cadf1eef3d5c97b"
+          "line_start": 39,
+          "line_end": 39,
+          "excerpt_sha256": "sha256:7a69deae2061916f9ae86959b0031de7b0dbde01a346d6d2f776a281d07cb291"
         },
         {
           "path": "paper/reasoning-parts/erdos269/core.tex",
-          "line_start": 61,
-          "line_end": 61,
-          "excerpt_sha256": "sha256:a70f5c34effd84c3fbdebb08f7c02886f19fea4ea5a96f7f4cadf1eef3d5c97b"
+          "line_start": 39,
+          "line_end": 39,
+          "excerpt_sha256": "sha256:7a69deae2061916f9ae86959b0031de7b0dbde01a346d6d2f776a281d07cb291"
         },
         {
           "path": "paper/reasoning-parts/erdos68/core.tex",
@@ -14413,9 +14413,9 @@
       "artifact_links": [
         {
           "path": "docs/PRIOR_ART.md",
-          "line_start": 330,
-          "line_end": 346,
-          "excerpt_sha256": "sha256:f4d1278504a386c4d49236ab4efd039ef5ddd233f5bae878c29728b527bd5417"
+          "line_start": 347,
+          "line_end": 363,
+          "excerpt_sha256": "sha256:f78b7804b2923d03df1a37fbab92f829c59e295040bf334972897edabaa3a990"
         }
       ],
       "relation": "Earlier public disclosure of the two-channel factorisation and transcendence conclusion; current PRIOR_ART explicitly disclaims priority for the later note.",
@@ -15840,7 +15840,7 @@
           "path": "formalization.yaml",
           "line_start": 1,
           "line_end": 60,
-          "excerpt_sha256": "sha256:301b260737a1b5176e64724b27eb990eaeda45fba3a6cb92b482ca3bfe6bfd0f"
+          "excerpt_sha256": "sha256:1ff63d6c9f79e308622a334cc3460c023fe201282f4db45a25c515db2ca8a837"
         },
         {
           "path": "verification/comparator.json",
@@ -15858,7 +15858,7 @@
           "path": "docs/EXTERNAL_VERIFICATION.md",
           "line_start": 4,
           "line_end": 14,
-          "excerpt_sha256": "sha256:841f2dd16d4a52b7d08408468dd3f4f231b7d8aeb174d9ffad383abbde1acfe9"
+          "excerpt_sha256": "sha256:39eb7d5f896d008d080f11b523586949f615ae2f1fcdf36b5bee5f7c8dc60a23"
         }
       ],
       "relation": "Implemented advice to classify each selected result, expose exact statements, proof provenance, novelty status, sorry count, axiom budget, and boundaries in formalization.yaml, and to provide a cheap Comparator inspection route with an altered-statement rejection fixture. The current public surface has evolved beyond the original interface count; the durable implementation is the manifest-plus-Comparator pattern and its explicit scope ceiling.",
@@ -15973,8 +15973,8 @@
         },
         {
           "path": "docs/PRIOR_ART.md",
-          "line_start": 389,
-          "line_end": 393,
+          "line_start": 406,
+          "line_end": 410,
           "excerpt_sha256": "sha256:c9f8d191bbf7d39a3e75436d9d7036604d3f396d1223d6f8d505668cafc4971e"
         },
         {
@@ -17039,36 +17039,36 @@
       "artifact_links": [
         {
           "path": "paper/269/erdos269-running-lcm-reasoning-surface.tex",
-          "line_start": 4479,
-          "line_end": 4482,
+          "line_start": 4624,
+          "line_end": 4627,
           "expected_text": "\\bibitem{fan2026strongly}",
           "excerpt_sha256": "sha256:4fd45772ff7add1f64a2a0aceb707abf3ec134b84b8189985e359c4a31876a7b"
         },
         {
           "path": "paper/269/erdos-269-three-prime-running-lcm.tex",
-          "line_start": 1040,
-          "line_end": 1043,
+          "line_start": 1047,
+          "line_end": 1050,
           "expected_text": "\\bibitem{fan2026strongly}",
           "excerpt_sha256": "sha256:89365f17cd5c9375bfee104214e4355cd14808bfdc25bae5d0d57d71698246ad"
         },
         {
           "path": "paper/reasoning-parts/erdos269/core.tex",
-          "line_start": 4421,
-          "line_end": 4424,
+          "line_start": 4566,
+          "line_end": 4569,
           "expected_text": "\\bibitem{fan2026strongly}",
           "excerpt_sha256": "sha256:4fd45772ff7add1f64a2a0aceb707abf3ec134b84b8189985e359c4a31876a7b"
         },
         {
           "path": "paper/reasoning-parts/erdos269/core.tex",
-          "line_start": 2173,
-          "line_end": 2173,
+          "line_start": 2327,
+          "line_end": 2327,
           "expected_text": "{fan2026strongly}",
           "excerpt_sha256": "sha256:b87bb3e4a7af82e9910a8693bb635b75f50fdfb4e5b86a06543454c0545aca25"
         },
         {
           "path": "paper/269/erdos-269-three-prime-running-lcm.tex",
-          "line_start": 974,
-          "line_end": 974,
+          "line_start": 976,
+          "line_end": 976,
           "expected_text": "{fan2026strongly}",
           "excerpt_sha256": "sha256:25f62404517277408df2984823356363c2bc4a97bfc1509a78dca579fdbc0562"
         }
@@ -17353,22 +17353,22 @@
       "artifact_links": [
         {
           "path": "paper/269/erdos-269-three-prime-running-lcm.tex",
-          "line_start": 1034,
-          "line_end": 1037,
+          "line_start": 1041,
+          "line_end": 1044,
           "expected_text": "\\bibitem{hancltijdeman2004}",
           "excerpt_sha256": "sha256:102b617cbf408f358626ce785399d55baf63d64228a12995ce76a5747cad8bfb"
         },
         {
           "path": "paper/269/erdos269-running-lcm-reasoning-surface.tex",
-          "line_start": 4470,
-          "line_end": 4473,
+          "line_start": 4615,
+          "line_end": 4618,
           "expected_text": "\\bibitem{hancltijdeman2004}",
           "excerpt_sha256": "sha256:d7d4cedfe807acd8fbf6994b4c4ea185099dead717184730b0485ff8e4adf7fe"
         },
         {
           "path": "paper/reasoning-parts/erdos269/core.tex",
-          "line_start": 4412,
-          "line_end": 4415,
+          "line_start": 4557,
+          "line_end": 4560,
           "expected_text": "\\bibitem{hancltijdeman2004}",
           "excerpt_sha256": "sha256:d7d4cedfe807acd8fbf6994b4c4ea185099dead717184730b0485ff8e4adf7fe"
         }
@@ -17424,22 +17424,22 @@
       "artifact_links": [
         {
           "path": "paper/269/erdos-269-three-prime-running-lcm.tex",
-          "line_start": 1037,
-          "line_end": 1040,
+          "line_start": 1044,
+          "line_end": 1047,
           "expected_text": "\\bibitem{erdostaylor1957}",
           "excerpt_sha256": "sha256:a90c5dfbfb8e145cf527f538fca7dae79167bd3b9090eb55e85806bc4d0edba4"
         },
         {
           "path": "paper/269/erdos269-running-lcm-reasoning-surface.tex",
-          "line_start": 4476,
-          "line_end": 4479,
+          "line_start": 4621,
+          "line_end": 4624,
           "expected_text": "\\bibitem{erdostaylor1957}",
           "excerpt_sha256": "sha256:a90c5dfbfb8e145cf527f538fca7dae79167bd3b9090eb55e85806bc4d0edba4"
         },
         {
           "path": "paper/reasoning-parts/erdos269/core.tex",
-          "line_start": 4418,
-          "line_end": 4421,
+          "line_start": 4563,
+          "line_end": 4566,
           "expected_text": "\\bibitem{erdostaylor1957}",
           "excerpt_sha256": "sha256:a90c5dfbfb8e145cf527f538fca7dae79167bd3b9090eb55e85806bc4d0edba4"
         }
@@ -17497,15 +17497,15 @@
       "artifact_links": [
         {
           "path": "paper/269/erdos269-running-lcm-reasoning-surface.tex",
-          "line_start": 4473,
-          "line_end": 4476,
+          "line_start": 4618,
+          "line_end": 4621,
           "expected_text": "\\bibitem{afperdosstraus2020}",
           "excerpt_sha256": "sha256:fc54218ee2caf5338f8576a083a77ebf02ded7474aabe6fadbda0c33f1624c08"
         },
         {
           "path": "paper/reasoning-parts/erdos269/core.tex",
-          "line_start": 4415,
-          "line_end": 4418,
+          "line_start": 4560,
+          "line_end": 4563,
           "expected_text": "\\bibitem{afperdosstraus2020}",
           "excerpt_sha256": "sha256:fc54218ee2caf5338f8576a083a77ebf02ded7474aabe6fadbda0c33f1624c08"
         },
@@ -17532,8 +17532,8 @@
         },
         {
           "path": "paper/269/erdos-269-three-prime-running-lcm.tex",
-          "line_start": 1061,
-          "line_end": 1064,
+          "line_start": 1068,
+          "line_end": 1071,
           "expected_text": "\\bibitem{afperdosstraus2020}",
           "excerpt_sha256": "sha256:997988654d9ef70ccc079da055de714cc3514f6ed4822ee4b84eab7c073da669"
         }
@@ -17579,15 +17579,15 @@
       "artifact_links": [
         {
           "path": "paper/269/erdos269-running-lcm-reasoning-surface.tex",
-          "line_start": 4482,
-          "line_end": 4485,
+          "line_start": 4627,
+          "line_end": 4630,
           "expected_text": "\\bibitem{levy1936}",
           "excerpt_sha256": "sha256:53305164d06918956b307b2a2bd9e37d95e4d93aff557246b8ebc65eee173fbd"
         },
         {
           "path": "paper/reasoning-parts/erdos269/core.tex",
-          "line_start": 4424,
-          "line_end": 4427,
+          "line_start": 4569,
+          "line_end": 4572,
           "expected_text": "\\bibitem{levy1936}",
           "excerpt_sha256": "sha256:53305164d06918956b307b2a2bd9e37d95e4d93aff557246b8ebc65eee173fbd"
         }
@@ -17970,29 +17970,29 @@
         },
         {
           "path": "paper/269/erdos269-running-lcm-reasoning-surface.tex",
-          "line_start": 4454,
-          "line_end": 4458,
+          "line_start": 4599,
+          "line_end": 4603,
           "expected_text": "\\bibitem{stanley2016}",
           "excerpt_sha256": "sha256:e828b32afe869265193334410009d5198e4188e0ff2dbfb72332db658f289473"
         },
         {
           "path": "paper/269/erdos269-running-lcm-reasoning-surface.tex",
-          "line_start": 1931,
-          "line_end": 1931,
+          "line_start": 2003,
+          "line_end": 2003,
           "expected_text": "used here in its standard sense~\\cite{stanley2016}",
           "excerpt_sha256": "sha256:16452cca21c31d1c0ed13a43089946f8ae7c468e95a04481e8bfeb79ff69f18c"
         },
         {
           "path": "paper/reasoning-parts/erdos269/core.tex",
-          "line_start": 4396,
-          "line_end": 4400,
+          "line_start": 4541,
+          "line_end": 4545,
           "expected_text": "\\bibitem{stanley2016}",
           "excerpt_sha256": "sha256:e828b32afe869265193334410009d5198e4188e0ff2dbfb72332db658f289473"
         },
         {
           "path": "paper/reasoning-parts/erdos269/core.tex",
-          "line_start": 1873,
-          "line_end": 1873,
+          "line_start": 1945,
+          "line_end": 1945,
           "expected_text": "used here in its standard sense~\\cite{stanley2016}",
           "excerpt_sha256": "sha256:16452cca21c31d1c0ed13a43089946f8ae7c468e95a04481e8bfeb79ff69f18c"
         }
@@ -18759,22 +18759,22 @@
         },
         {
           "path": "paper/269/erdos-269-three-prime-running-lcm.tex",
-          "line_start": 1064,
-          "line_end": 1068,
+          "line_start": 1071,
+          "line_end": 1075,
           "expected_text": "\\bibitem{adamczewskibugeaud2007}",
           "excerpt_sha256": "sha256:2d8e8e60c166ca01ea9461e45af9157b2f035c8a50a7d38749db5dbf50c5e728"
         },
         {
           "path": "paper/269/erdos269-running-lcm-reasoning-surface.tex",
-          "line_start": 4503,
-          "line_end": 4507,
+          "line_start": 4648,
+          "line_end": 4652,
           "expected_text": "\\bibitem{adamczewskibugeaud2007}",
           "excerpt_sha256": "sha256:ef78f91a2a53616a917a9b8d574a5da55953d5024938b45990e8decb1515b07b"
         },
         {
           "path": "paper/reasoning-parts/erdos269/core.tex",
-          "line_start": 4445,
-          "line_end": 4449,
+          "line_start": 4590,
+          "line_end": 4594,
           "expected_text": "\\bibitem{adamczewskibugeaud2007}",
           "excerpt_sha256": "sha256:ef78f91a2a53616a917a9b8d574a5da55953d5024938b45990e8decb1515b07b"
         }
@@ -20587,22 +20587,22 @@
         },
         {
           "path": "paper/269/erdos-269-three-prime-running-lcm.tex",
-          "line_start": 1043,
-          "line_end": 1046,
+          "line_start": 1050,
+          "line_end": 1053,
           "expected_text": "\\bibitem{hancltijdeman2008}",
           "excerpt_sha256": "sha256:45604844b23b875721c499f1d941719928dcc2b6bb269b97c8564702e5d3051b"
         },
         {
           "path": "paper/269/erdos269-running-lcm-reasoning-surface.tex",
-          "line_start": 4488,
-          "line_end": 4491,
+          "line_start": 4633,
+          "line_end": 4636,
           "expected_text": "\\bibitem{hancltijdeman2008}",
           "excerpt_sha256": "sha256:45604844b23b875721c499f1d941719928dcc2b6bb269b97c8564702e5d3051b"
         },
         {
           "path": "paper/reasoning-parts/erdos269/core.tex",
-          "line_start": 4430,
-          "line_end": 4433,
+          "line_start": 4575,
+          "line_end": 4578,
           "expected_text": "\\bibitem{hancltijdeman2008}",
           "excerpt_sha256": "sha256:45604844b23b875721c499f1d941719928dcc2b6bb269b97c8564702e5d3051b"
         }
@@ -21675,15 +21675,15 @@
       "artifact_links": [
         {
           "path": "paper/269/erdos269-running-lcm-reasoning-surface.tex",
-          "line_start": 4512,
-          "line_end": 4516,
+          "line_start": 4657,
+          "line_end": 4661,
           "expected_text": "\\bibitem{adamczewskifaverjon2023}",
           "excerpt_sha256": "sha256:66c2a5257f58be1672dd0343ef38da2c5d2f46e01935b51c3b7cec7dcf17b0ea"
         },
         {
           "path": "paper/reasoning-parts/erdos269/core.tex",
-          "line_start": 4454,
-          "line_end": 4458,
+          "line_start": 4599,
+          "line_end": 4603,
           "expected_text": "\\bibitem{adamczewskifaverjon2023}",
           "excerpt_sha256": "sha256:66c2a5257f58be1672dd0343ef38da2c5d2f46e01935b51c3b7cec7dcf17b0ea"
         }
@@ -21729,22 +21729,22 @@
       "artifact_links": [
         {
           "path": "paper/269/erdos-269-three-prime-running-lcm.tex",
-          "line_start": 1068,
-          "line_end": 1074,
+          "line_start": 1075,
+          "line_end": 1081,
           "expected_text": "\\bibitem{adamczewskifaverjon2026}",
           "excerpt_sha256": "sha256:f0b413584f891c1a725c23699a9efae2e7cbaba89e97347422243d21325f0020"
         },
         {
           "path": "paper/269/erdos269-running-lcm-reasoning-surface.tex",
-          "line_start": 4516,
-          "line_end": 4522,
+          "line_start": 4661,
+          "line_end": 4667,
           "expected_text": "\\bibitem{adamczewskifaverjon2026}",
           "excerpt_sha256": "sha256:f0b413584f891c1a725c23699a9efae2e7cbaba89e97347422243d21325f0020"
         },
         {
           "path": "paper/reasoning-parts/erdos269/core.tex",
-          "line_start": 4458,
-          "line_end": 4464,
+          "line_start": 4603,
+          "line_end": 4609,
           "expected_text": "\\bibitem{adamczewskifaverjon2026}",
           "excerpt_sha256": "sha256:f0b413584f891c1a725c23699a9efae2e7cbaba89e97347422243d21325f0020"
         }
@@ -21796,22 +21796,22 @@
       "artifact_links": [
         {
           "path": "paper/269/erdos-269-three-prime-running-lcm.tex",
-          "line_start": 1049,
-          "line_end": 1052,
+          "line_start": 1056,
+          "line_end": 1059,
           "expected_text": "\\bibitem{kebis2024echoing}",
           "excerpt_sha256": "sha256:b9e2249bc4d01297697400d9029b3c8e7883b75d69de50546f4bde27319bc74f"
         },
         {
           "path": "paper/269/erdos269-running-lcm-reasoning-surface.tex",
-          "line_start": 4494,
-          "line_end": 4497,
+          "line_start": 4639,
+          "line_end": 4642,
           "expected_text": "\\bibitem{kebis2024echoing}",
           "excerpt_sha256": "sha256:b9e2249bc4d01297697400d9029b3c8e7883b75d69de50546f4bde27319bc74f"
         },
         {
           "path": "paper/reasoning-parts/erdos269/core.tex",
-          "line_start": 4436,
-          "line_end": 4439,
+          "line_start": 4581,
+          "line_end": 4584,
           "expected_text": "\\bibitem{kebis2024echoing}",
           "excerpt_sha256": "sha256:b9e2249bc4d01297697400d9029b3c8e7883b75d69de50546f4bde27319bc74f"
         }
@@ -21862,22 +21862,22 @@
       "artifact_links": [
         {
           "path": "paper/269/erdos-269-three-prime-running-lcm.tex",
-          "line_start": 1055,
-          "line_end": 1058,
+          "line_start": 1062,
+          "line_end": 1065,
           "expected_text": "\\bibitem{languasco2025}",
           "excerpt_sha256": "sha256:4882a3b299d75653e0733b29ff553b0c30bef3f7e4584c239baa2dc69d719f05"
         },
         {
           "path": "paper/269/erdos269-running-lcm-reasoning-surface.tex",
-          "line_start": 4500,
-          "line_end": 4503,
+          "line_start": 4645,
+          "line_end": 4648,
           "expected_text": "\\bibitem{languasco2025}",
           "excerpt_sha256": "sha256:d2de58d8a1aef218af5e1cbe7a8d2d2e6c1b7fa33cca90bcee80d5265ac4b37f"
         },
         {
           "path": "paper/reasoning-parts/erdos269/core.tex",
-          "line_start": 4442,
-          "line_end": 4445,
+          "line_start": 4587,
+          "line_end": 4590,
           "expected_text": "\\bibitem{languasco2025}",
           "excerpt_sha256": "sha256:d2de58d8a1aef218af5e1cbe7a8d2d2e6c1b7fa33cca90bcee80d5265ac4b37f"
         }
@@ -21927,22 +21927,22 @@
       "artifact_links": [
         {
           "path": "paper/269/erdos-269-three-prime-running-lcm.tex",
-          "line_start": 1046,
-          "line_end": 1049,
+          "line_start": 1053,
+          "line_end": 1056,
           "expected_text": "\\bibitem{lucaouaknineworrell2025}",
           "excerpt_sha256": "sha256:c38b879eb5217d10f2aed8b52d4612ade541384e4d3e5da0fc7060cf204a573b"
         },
         {
           "path": "paper/269/erdos269-running-lcm-reasoning-surface.tex",
-          "line_start": 4491,
-          "line_end": 4494,
+          "line_start": 4636,
+          "line_end": 4639,
           "expected_text": "\\bibitem{lucaouaknineworrell2025}",
           "excerpt_sha256": "sha256:c38b879eb5217d10f2aed8b52d4612ade541384e4d3e5da0fc7060cf204a573b"
         },
         {
           "path": "paper/reasoning-parts/erdos269/core.tex",
-          "line_start": 4433,
-          "line_end": 4436,
+          "line_start": 4578,
+          "line_end": 4581,
           "expected_text": "\\bibitem{lucaouaknineworrell2025}",
           "excerpt_sha256": "sha256:c38b879eb5217d10f2aed8b52d4612ade541384e4d3e5da0fc7060cf204a573b"
         }
@@ -21988,15 +21988,15 @@
       "artifact_links": [
         {
           "path": "paper/269/erdos269-running-lcm-reasoning-surface.tex",
-          "line_start": 4507,
-          "line_end": 4512,
+          "line_start": 4652,
+          "line_end": 4657,
           "expected_text": "\\bibitem{pellarin2006}",
           "excerpt_sha256": "sha256:4d3c475c2dd44a15da10bb68d05eedaa5bb7ef373c98a81bf0994e003e8022e6"
         },
         {
           "path": "paper/reasoning-parts/erdos269/core.tex",
-          "line_start": 4449,
-          "line_end": 4454,
+          "line_start": 4594,
+          "line_end": 4599,
           "expected_text": "\\bibitem{pellarin2006}",
           "excerpt_sha256": "sha256:4d3c475c2dd44a15da10bb68d05eedaa5bb7ef373c98a81bf0994e003e8022e6"
         }
@@ -22039,22 +22039,22 @@
       "artifact_links": [
         {
           "path": "paper/269/erdos-269-three-prime-running-lcm.tex",
-          "line_start": 1052,
-          "line_end": 1055,
+          "line_start": 1059,
+          "line_end": 1062,
           "expected_text": "\\bibitem{tijdemanmeijer1974}",
           "excerpt_sha256": "sha256:56c3313573f1c66b97e759caddfa08857ff02beecce742ca74aa60516751dfb8"
         },
         {
           "path": "paper/269/erdos269-running-lcm-reasoning-surface.tex",
-          "line_start": 4497,
-          "line_end": 4500,
+          "line_start": 4642,
+          "line_end": 4645,
           "expected_text": "\\bibitem{tijdemanmeijer1974}",
           "excerpt_sha256": "sha256:56c3313573f1c66b97e759caddfa08857ff02beecce742ca74aa60516751dfb8"
         },
         {
           "path": "paper/reasoning-parts/erdos269/core.tex",
-          "line_start": 4439,
-          "line_end": 4442,
+          "line_start": 4584,
+          "line_end": 4587,
           "expected_text": "\\bibitem{tijdemanmeijer1974}",
           "excerpt_sha256": "sha256:56c3313573f1c66b97e759caddfa08857ff02beecce742ca74aa60516751dfb8"
         }
@@ -24359,6 +24359,76 @@
       ],
       "relation": "Advice adopted in the maintainer’s communication process and recorded publicly in the linked credit-policy passage. This credits the change in explanation or scope only. It does not credit a theorem, a completed comparison experiment, a mathematical review or endorsement. Private messages and identity records remain outside the public repository.",
       "paper_reported_locators": []
+    },
+    {
+      "id": "erdos269_jenw1n_repeated_sum",
+      "kind": "website_contribution",
+      "title": "Erdős problem 269, irrationality",
+      "authors": [
+        "JenW1N"
+      ],
+      "publication_years": [
+        "2026"
+      ],
+      "urls": [
+        "https://conjectures.io/results/c16c51a8-730f-4a9c-8f3c-b6d417249936",
+        "https://conjectures.io/results/c16c51a8-730f-4a9c-8f3c-b6d417249936/solution/download"
+      ],
+      "problems": [
+        "269"
+      ],
+      "source_locators": [
+        {
+          "url": "https://conjectures.io/results/c16c51a8-730f-4a9c-8f3c-b6d417249936",
+          "locator": "Conjectures.io review decision of 12 December 2026. Lean verification recorded on 20 November 2026."
+        },
+        {
+          "url": "https://conjectures.io/results/c16c51a8-730f-4a9c-8f3c-b6d417249936/solution/download",
+          "locator": "Erdos269Proof.series_eq_smooth_tsum (line 113111), Erdos269Proof.erdos269_exact (line 132362) and Bounty.target. SHA-256 a941a1a198810d14816cb42218ecfcde247719939eff055677581567c8f43fb8."
+        }
+      ],
+      "artifact_links": [
+        {
+          "path": "paper/269/erdos269-running-lcm-reasoning-surface.tex",
+          "line_start": 4551,
+          "line_end": 4556,
+          "expected_text": "\\bibitem{jenw1n269}",
+          "excerpt_sha256": "sha256:4616b2bacf206c56af854a967edfbea462a40bcbf662954353b5de640ce50bef"
+        },
+        {
+          "path": "paper/269/erdos-269-three-prime-running-lcm.tex",
+          "line_start": 1008,
+          "line_end": 1013,
+          "expected_text": "\\bibitem{jenw1n269}",
+          "excerpt_sha256": "sha256:4616b2bacf206c56af854a967edfbea462a40bcbf662954353b5de640ce50bef"
+        },
+        {
+          "path": "paper/reasoning-parts/erdos269/core.tex",
+          "line_start": 4493,
+          "line_end": 4498,
+          "expected_text": "\\bibitem{jenw1n269}",
+          "excerpt_sha256": "sha256:4616b2bacf206c56af854a967edfbea462a40bcbf662954353b5de640ce50bef"
+        },
+        {
+          "path": "docs/PRIOR_ART.md",
+          "line_start": 324,
+          "line_end": 324,
+          "excerpt_sha256": "sha256:17f38185f9ab2bfc328ccfc21a69e713951d6c98e004230ef9ecf530cc835329"
+        }
+      ],
+      "relation": "JenW1N proved irrationality for every finite set of at least two primes with every repeated denominator retained. The extra initial 1 in the formal series comes from the empty prefix. The proof and its verification are external to this repository.",
+      "verification_state": "source_verified",
+      "bibliography_keys": [
+        {
+          "path": "paper/269/erdos-269-three-prime-running-lcm.tex",
+          "key": "jenw1n269"
+        },
+        {
+          "path": "paper/269/erdos269-running-lcm-reasoning-surface.tex",
+          "key": "jenw1n269"
+        }
+      ],
+      "verification_scope": "Checked the attribution, review date, statement and index shift against the Conjectures.io decision and downloaded Lean source. No local replay or independent certification of the external proof is claimed."
     }
   ],
   "lean_reviews": [

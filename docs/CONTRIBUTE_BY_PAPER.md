@@ -166,11 +166,11 @@ python3 scripts/query_route_memory.py --problem 257
 
 ## Problem 269
 
-For a finite set of at least two primes, is the sum of reciprocals of the running least common multiples of the smooth numbers irrational? This library treats the three-prime case.
+JenW1N proved irrationality of the running-LCM sum with multiplicities for every finite set of at least two primes. Why does Steve Fan’s two-prime factorisation fail for three primes?
 
 That for three pairwise distinct primes the least common multiple of the smooth prefix equals the product of the three maximal pure prime powers below the cutoff.
 
-For every finite set P of at least two primes, the distinct-height sum D_P (each running LCM value of the P-smooth integers counted once) is irrational (res:distinct-height-all; ordinary proof checked by a second AI agent, no human review), as Erdős asserted without an argument in 1973; for |P| = 2 it follows from Hecke-Mahler transcendence, and D_{2,3,5} is Lean-checked (res:distinct-height-235; Comparator not yet run). Each single-prime sub-sum E_p of the catalogue sum is irrational (res:single-prime-subsums; same evidence class as D_P). The catalogue sum for three or more primes is unresolved in this release: for {2,3,5} the rationality-to-positive-reduced-carry bridge is checked, and the remaining endpoint is cofinal local-window escape, equivalently exclusion of the integral branch.
+For every finite set P of at least two primes, the distinct-height sum D_P (each running LCM value of the P-smooth integers counted once) is irrational (res:distinct-height-all; ordinary proof checked by a second AI agent, no human review), as Erdős asserted without an argument in 1973; for |P| = 2 it follows from Hecke-Mahler transcendence, and D_{2,3,5} is Lean-checked (res:distinct-height-235; Comparator not yet run). Each single-prime sub-sum E_p of the catalogue sum is irrational (res:single-prime-subsums; same evidence class as D_P). JenW1N proved irrationality of the sum with multiplicities for all such P. Conjectures.io approved that separate Lean proof on 12 December 2026. It includes an extra initial 1. The open status here records the absence of a local replay. The {2,3,5} residue criterion then gives cofinal local-window escape as a consequence of the external theorem.
 
 [Long record](../paper/269/erdos269-running-lcm-reasoning-surface.pdf) · [Read as text](../docs/papers/full-text/erdos269-running-lcm-reasoning-surface.md)
 
@@ -180,11 +180,11 @@ For every finite set P of at least two primes, the distinct-height sum D_P (each
 
 Existing questions:
 
-- For every positive B coprime to 30 and every starting index, produce a later actual {2,3,5} window whose least positive forcing residue exceeds the exact denominator-dependent carry bound.
+- Formalise the {2,3,5} consequence of JenW1N’s theorem. For every positive B coprime to 30 and every starting index, produce a later window whose least positive forcing residue exceeds the denominator-dependent carry bound.
 - Prove a genuinely higher-dimensional analytic theorem for the phase cocycle or the associated contraction.
 - Replace one finite denominator exclusion by a family whose exclusion bound tends to infinity.
 
-[Return work on #269](https://github.com/wcook04/plectis-erdos/issues/new?template=research_progress.yml&title=%5Bresearch+progress%5D+Erd%C5%91s+%23269&question=Erd%C5%91s+%23269%3A+For+a+finite+set+of+at+least+two+primes%2C+is+the+sum+of+reciprocals+of+the+running+least+common+multiples+of+the+smooth+numbers+irrational%3F+This+library+treats+the+three-prime+case.) · [Email and credit preferences](../CONTRIBUTING.md#return-what-you-learned)
+[Return work on #269](https://github.com/wcook04/plectis-erdos/issues/new?template=research_progress.yml&title=%5Bresearch+progress%5D+Erd%C5%91s+%23269&question=Erd%C5%91s+%23269%3A+JenW1N+proved+irrationality+of+the+running-LCM+sum+with+multiplicities+for+every+finite+set+of+at+least+two+primes.+Why+does+Steve+Fan%E2%80%99s+two-prime+factorisation+fail+for+three+primes%3F) · [Email and credit preferences](../CONTRIBUTING.md#return-what-you-learned)
 
 For a coding agent:
 

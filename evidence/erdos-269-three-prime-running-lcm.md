@@ -28,7 +28,7 @@ theorem distinctHeightSum235_irrational : Irrational distinctHeightSum235
 
 <a id="res-dyadic-alphabet"></a>
 
-## Lemma 3.1 (integer coefficients and four possible bases), page 6
+## Lemma 3.1 (integer coefficients and four possible bases), page 5
 
 > *For every $`a\ge0`$, $`m_a`$ is a positive integer and $`b_a\in\{2,6,10,30\}`$. The word “numerator” does not impose the positional-digit restriction $`m_a<b_a`$; that restriction need not hold.*
 
@@ -58,14 +58,14 @@ Each Challenge states the same proposition as the Lean declaration it targets, w
 
 <a id="res-actual-orbit"></a>
 
-## Proposition 3.2 (the tail recurrence and a quadratic bound), page 6
+## Proposition 3.2 (the tail recurrence and a quadratic bound), page 5
 
-> *The series defining $`S,T_a`$ converge. For every $`a\ge0`$,
+> *The series defining $`S,T_a`$ converge. For every $`a\ge0`$,*
 > ``` math
 > X_{a+1}=b_aX_a-m_a,\qquad
 >  0<X_a\le\frac{8640}{343}(a+1)^2<90(a+1)^2.
 > ```
-> For every integer $`B\ge1`$, either $`BX_a`$ is integral at some index (and hence at every later index), or $`\operatorname{dist}(BX_a,\mathbb Z)\ge1/31`$ at arbitrarily large indices.*
+> *For every integer $`B\ge1`$, either $`BX_a`$ is integral at some index (and hence at every later index), or $`\operatorname{dist}(BX_a,\mathbb Z)\ge1/31`$ at arbitrarily large indices.*
 
 The Lean declaration below states this result or one that implies it. The dichotomy is proved for every integer $B$, and the printed statement takes $B\ge1$; convergence of $S$ and $T_a$, the recurrence and the bounds $0<X_a\le\frac{8640}{343}(a+1)^2<90(a+1)^2$ are stated as printed. In the recurrence $b_a$ and $m_a$ enter through closed forms that `threePrimeHeight_dyadicBlock_succ` and `literalForcing235_eq_digit` identify with $\hgt(2^{a+1})/\hgt(2^a)$ and the printed sum defining $m_a$.
 
@@ -104,11 +104,11 @@ Each Challenge states the same proposition as the Lean declaration it targets, w
 
 ## Theorem 3.3 (rationality gives positive integer tails), page 6
 
-> *If $`S=A/D`$ in lowest terms, where $`D=2^u3^v5^wB`$ and $`\gcd(B,30)=1`$, then for every $`a\ge a_0=u+1+2v+3w`$,
+> *If $`S=A/D`$ in lowest terms, where $`D=2^u3^v5^wB`$ and $`\gcd(B,30)=1`$, then for every $`a\ge a_0=u+1+2v+3w`$,*
 > ``` math
 > d_a=BX_a\in\mathbb Z_{>0},\qquad
 >  d_{a+1}=b_ad_a-Bm_a,\qquad d_a\le90B(a+1)^2.
-> ```*
+> ```
 
 The Lean declaration below states this result or one that implies it. The Lean statement drops the hypotheses that $A/D$ is in lowest terms and that $\gcd(B,30)=1$: it applies to every representation $S=A/D$ with $D=2^u3^v5^wB$ and $B\ge1$, and gives for $a\ge u+1+2v+3w$ that $d_a=BX_a$ is a positive integer with $d_{a+1}=b_ad_a-Bm_a$ and $d_a\le90B(a+1)^2$. There $b_a$ and $m_a$ enter through closed forms that `threePrimeHeight_dyadicBlock_succ` and `literalForcing235_eq_digit` identify with the printed definitions.
 
@@ -139,13 +139,13 @@ Each Challenge states the same proposition as the Lean declaration it targets, w
 
 <a id="res-exact-onset"></a>
 
-## Corollary 3.4 (the first index at which the denominator clears), page 7
+## Corollary 3.4 (the first index at which the denominator clears), page 6
 
-> *Under the same lowest-terms hypothesis, put $`M=2^u3^v5^w`$ and let $`\operatorname{den}`$ denote the positive reduced denominator. For $`a\ge1`$,
+> *Under the same lowest-terms hypothesis, put $`M=2^u3^v5^w`$ and let $`\operatorname{den}`$ denote the positive reduced denominator. For $`a\ge1`$,*
 > ``` math
 > \operatorname{den}(BX_a)=\frac{M}{\gcd(M,h_a)}.
 > ```
-> Consequently $`BX_a`$ is integral exactly when $`2^a\ge\max(2^{u+1},3^v,5^w)`$. The first such $`a`$ can be found by integer comparisons, without logarithmic rounding.*
+> *Consequently $`BX_a`$ is integral exactly when $`2^a\ge\max(2^{u+1},3^v,5^w)`$. The first such $`a`$ can be found by integer comparisons, without logarithmic rounding.*
 
 The Lean declarations below together state this result.
 
@@ -235,7 +235,10 @@ Each Challenge states the same proposition as the Lean declaration it targets, w
 
 ## Theorem 4.2 (a residue criterion for irrationality), page 8
 
-> *The number $`S`$ is irrational if and only if
+> *The number $`S`$ is irrational if and only if*
+>
+> <a id="eq:escape"></a>
+>
 > ``` math
 > \begin{equation}
 > \label{eq:escape}
@@ -246,7 +249,7 @@ Each Challenge states the same proposition as the Lean declaration it targets, w
 >  \operatorname{lpr}_{W_{\ell,h}}(-BF_{\ell,h})>K(B,\ell+h).
 >  \end{gathered}
 > \end{equation}
-> ```*
+> ```
 
 The Lean declaration below states this result or one that implies it. The Lean statement has the same hypotheses and conclusion as the printed one, with $K(B,\ell+h)=90B(\ell+h+1)^2$ written out. The windows are built from closed forms for $b_a$ and $m_a$ that `threePrimeHeight_dyadicBlock_succ` and `literalForcing235_eq_digit` identify with the printed definitions.
 
@@ -271,7 +274,10 @@ Each Challenge states the same proposition as the Lean declaration it targets, w
 
 ## Theorem 5.1 (both two-prime sums), page 9
 
-> *<span id="res:two-prime-repeated-transcendence" label="res:two-prime-repeated-transcendence"></span> Let $`p<q`$ be distinct primes. Put $`\theta=\log p/\log q`$ and $`A=\sum_{n\ge0}p^{-n}q^{-\lfloor n\theta\rfloor}`$. Let $`\mathcal R_{p,q}`$ sum the reciprocal running LCM at every positive $`\{p,q\}`$-smooth integer, and let $`\mathcal D_{p,q}`$ count each distinct running LCM once. Then
+> *<span id="res:two-prime-repeated-transcendence" label="res:two-prime-repeated-transcendence"></span> Let $`p<q`$ be distinct primes. Put $`\theta=\log p/\log q`$ and $`A=\sum_{n\ge0}p^{-n}q^{-\lfloor n\theta\rfloor}`$. Let $`\mathcal R_{p,q}`$ sum the reciprocal running LCM at every positive $`\{p,q\}`$-smooth integer, and let $`\mathcal D_{p,q}`$ count each distinct running LCM once. Then*
+>
+> <a id="eq:two-prime-affine"></a>
+>
 > ``` math
 > \begin{equation}
 > \label{eq:two-prime-affine}
@@ -279,7 +285,7 @@ Each Challenge states the same proposition as the Lean declaration it targets, w
 >  \mathcal R_{p,q}=\frac{(p+q-1)A-(p-1)A^2}{q-1}.
 > \end{equation}
 > ```
-> Both numbers are transcendental.*
+> *Both numbers are transcendental.*
 
 The Lean proof assumes the transcendence theorem of Bugeaud and Laurent. Lean takes this input as a hypothesis (`BugeaudLaurentTranscendence`); it is not proved in Lean.
 
@@ -519,13 +525,16 @@ Each Challenge states the same proposition as the Lean declaration it targets, w
 
 ## Proposition A.3 (grouping terms with the same running LCM), page 11
 
-> *For a finite exponent box $`\mathcal B`$, set $`F(H)=\{(i,j,k)\in\mathcal B:\operatorname{H}(p^iq^jr^k)=H\}`$. Then
+> *For a finite exponent box $`\mathcal B`$, set $`F(H)=\{(i,j,k)\in\mathcal B:\operatorname{H}(p^iq^jr^k)=H\}`$. Then*
+>
+> <a id="res:fibre"></a>
+>
 > ``` math
 > \begin{equation}
 > \label{res:fibre}
 >  \sum_{(i,j,k)\in\mathcal B}\operatorname{K}(i,j,k)=\sum_H\frac{\#F(H)}H.
 > \end{equation}
-> ```*
+> ```
 
 The Lean declaration below states this result.
 
@@ -554,15 +563,15 @@ Each Challenge states the same proposition as the Lean declaration it targets, w
 
 ## Theorem B.2 (no finite separation of the kernel), page 11
 
-> *Let $`p,q,r`$ be primes with $`p\ne q`$, $`p\ne r`$ and $`q\ne r`$. For every $`n\ge0`$ there are injective maps $`I,J:\{0,\ldots,n-1\}\to\mathbb{N}`$ such that, for every $`k\ge0`$,
+> *Let $`p,q,r`$ be primes with $`p\ne q`$, $`p\ne r`$ and $`q\ne r`$. For every $`n\ge0`$ there are injective maps $`I,J:\{0,\ldots,n-1\}\to\mathbb{N}`$ such that, for every $`k\ge0`$,*
 > ``` math
 > \det\bigl(\operatorname{K}(I(a),J(b),k)\bigr)_{0\le a,b<n}\ne0.
 > ```
-> Consequently, for no finite $`d`$ do there exist rational-valued functions $`f_\ell(i)`$ and $`G_\ell(j,k)`$, $`0\le\ell<d`$, satisfying
+> *Consequently, for no finite $`d`$ do there exist rational-valued functions $`f_\ell(i)`$ and $`G_\ell(j,k)`$, $`0\le\ell<d`$, satisfying*
 > ``` math
 > \operatorname{K}(i,j,k)=\sum_{\ell<d}f_\ell(i)G_\ell(j,k)
 >  \qquad\hbox{for all }i,j,k.
-> ```*
+> ```
 
 The Lean declaration below states this result or one that implies it. The Lean statement has the same hypotheses and conclusion as the printed one.
 
@@ -592,7 +601,7 @@ Each Challenge states the same proposition as the Lean declaration it targets, w
 
 <a id="res-admissible-modular-minors"></a>
 
-## Corollary B.3 (the same minors modulo integers coprime to $`30`$), page 13
+## Corollary B.3 (the same minors modulo integers coprime to $`30`$), page 12
 
 > *For $`(p,q,r)=(2,3,5)`$ and every $`n\ge1`$, there are injective maps $`I,J:\{0,\ldots,n-1\}\to\mathbb{N}`$, chosen independently of $`B`$ and $`k`$, such that for every $`B\ge2`$ coprime to $`30`$ and every $`k\ge0`$, the selected $`n\times n`$ kernel matrix has unit determinant over $`\mathbb Z/B\mathbb Z`$, with each reciprocal prime power interpreted by its modular inverse.*
 

@@ -492,7 +492,7 @@
       "erdos_number": 269,
       "short_title": "Three-prime running least common multiples",
       "status": "open",
-      "question": "For a finite set of at least two primes, is the sum of reciprocals of the running least common multiples of the smooth numbers irrational? This library treats the three-prime case.",
+      "question": "JenW1N proved irrationality of the running-LCM sum with multiplicities for every finite set of at least two primes. Why does Steve Fan’s two-prime factorisation fail for three primes?",
       "directory": "lean/ErdosProblems/Erdos269",
       "principal_module": "ErdosProblems.Erdos269.ThreePrimeRunningLcm",
       "companion_modules": [
@@ -618,8 +618,8 @@
         "Irrationality of the distinct-height sum for {2,3,5}, which counts each running value once."
       ],
       "what_is_not_checked": [
-        "Irrationality of the repeated sum, or transcendence, in any three-prime case.",
-        "CofinalLocalWindowEscape for those actual words; it is an explicit hypothesis of the checked consumer, not a theorem.",
+        "A local replay of JenW1N’s external proof for the repeated sum, or a proof of transcendence in any three-prime case.",
+        "A local proof of CofinalLocalWindowEscape for the actual words. The checked carry argument takes it as a hypothesis.",
         "A proof that the actual three-channel word satisfies the block-null, anchor, or factorisation hypotheses of the migrated abstract consumers.",
         "The infinite limit of the jump expansion; only its finite core is checked.",
         "Any unbounded denominator exclusion. The finite certificates exclude denominators below an explicit bound and no further."
@@ -627,7 +627,7 @@
       "open_obligations": [
         {
           "id": "actual_local_window_residue_escape",
-          "statement": "For every positive B coprime to 30 and every starting index, produce a later actual {2,3,5} window whose least positive forcing residue exceeds the exact denominator-dependent carry bound."
+          "statement": "Formalise the {2,3,5} consequence of JenW1N’s theorem. For every positive B coprime to 30 and every starting index, produce a later window whose least positive forcing residue exceeds the denominator-dependent carry bound."
         },
         {
           "id": "nonstationary_analytic_theorem",
@@ -639,7 +639,7 @@
         }
       ],
       "finite_search": "The integer-only dyadic-window checker reproduces three exact packet certificates and, for all 106,666 pairs with denominator B <= 1000 coprime to 30 and dyadic start 100 <= a <= 500, finds an escaping window of length at most 18; the largest first successful length is 14. This is finite proof-consumer evidence only and proves neither unbounded-denominator nor cofinal escape.",
-      "source_priority_note": "Every two-prime case is settled at transcendence level by a paper argument in the problem note, with Loxton-van der Poorten 1977 (quoted in Bugeaud-Laurent form) as the external engine; the same argument was posted publicly by Steve Fan on the problem's erdosproblems.com discussion page on 26 June 2026, before the note was finalised, so the note claims no priority. The argument is deliberately not formalised here and no Lean declaration asserts it.",
+      "source_priority_note": "Steve Fan posted the two-prime factorisation and transcendence argument on 26 June 2026. The local Lean transfer assumes the Hecke–Mahler value theorem. On 12 December 2026 Conjectures.io approved JenW1N’s Lean proof of repeated-sum irrationality for all finite sets of at least two primes. The open status records local proof coverage. See https://conjectures.io/results/c16c51a8-730f-4a9c-8f3c-b6d417249936.",
       "programme_claim_id": "erdos_269"
     },
     {

@@ -2,15 +2,15 @@
   "boundary": "Checks registered asserting environments and registered claim spans. Unregistered prose assertions, mathematical equivalence, correctness of ordinary proofs, Lean compilation, Comparator replay and PDF freshness are not established by this audit.",
   "global_findings": [],
   "input_sha256": {
-    "docs/paper_lean_coverage.json": "sha256:4a8bd134b024e5d82b013056649267151fb5b7e526268669a079a117a6287aaa",
-    "docs/papers/corpus.json": "sha256:2147734a5b917e431a35a2a96792bfad29ca8136e23ec80954186d9a851aa3de",
+    "docs/paper_lean_coverage.json": "sha256:22a31fc08136d42bf418793462e71cf07b0b1d9f627dd8a9c476141b240bf215",
+    "docs/papers/corpus.json": "sha256:d012567f53ac4f1fd02ac62078df4ad3c0266bd3db278cfae18114a1bea22351",
     "docs/papers/full-text/erdos-1041-lemniscate-newton-flow.md": "sha256:485fc1d89029edcfcc5ba1a628700e9eafe153cf93df10f569826e95c8455ca1",
     "docs/papers/full-text/erdos-1049-rational-base-lambert.md": "sha256:9a68e578ac35c79fc3c1eb5757565a46bcacab3b65eca71ee8390d4fd5cfebf6",
     "docs/papers/full-text/erdos-243-reciprocal-tail-rigidity.md": "sha256:3940ec6f92e386f6663a0761c72e4fed8bd31f7e624ba7967e5b906aacf5ede5",
     "docs/papers/full-text/erdos-249-binary-totient-series.md": "sha256:2c847bf432391ccda1ec01c4461413d710585c6a9234f095b97e7f8b009b0fe4",
     "docs/papers/full-text/erdos-251-prime-gap-dyadic-series.md": "sha256:16e39f718430189bf7c0713381d8225e346c28607e0f65009c85cf1136135178",
     "docs/papers/full-text/erdos-257-mersenne-support-subseries.md": "sha256:d608e5d9d4fc8220c7a7cde73f3acc80e5a8896ab51c42aeef836bc923727bf4",
-    "docs/papers/full-text/erdos-269-three-prime-running-lcm.md": "sha256:f3c1c2ce5ff1f91334f6768a648738b785854520fd622a110066ae0163d0d0e2",
+    "docs/papers/full-text/erdos-269-three-prime-running-lcm.md": "sha256:2efd4880afffde8d9a919b3cfb5dd434a3559e6dc4ad06e6b7e720aca8cc7f35",
     "docs/papers/full-text/erdos-68-factorial-denominator-irrationality.md": "sha256:7cd74177e49ca2539c68d05e38214521d7e060ad55677c0ab5022be30a610c24",
     "docs/papers/full-text/erdos1041-lemniscate-reasoning-surface.md": "sha256:7251fa2e93dc36383dadb4b8a356df976846048c1af636eab13042354c14c1df",
     "docs/papers/full-text/erdos1049-rational-base-lambert-reasoning-surface.md": "sha256:a0f6ba0a8d4b36a8764cb5b52d361af50c2a47d24b1aca5e6f18edfc410fdeb2",
@@ -18,10 +18,10 @@
     "docs/papers/full-text/erdos249-totient-reasoning-surface.md": "sha256:a8dfc3250a33fd0c0c0281b49960fc294c3d61a53d089e55e9911e26a601b8e2",
     "docs/papers/full-text/erdos251-prime-gap-reasoning-surface.md": "sha256:ddfc4be759b93827ea282e30285b97b40fc04b4598b1caf566da84f9f335c064",
     "docs/papers/full-text/erdos257-mersenne-reasoning-surface.md": "sha256:d8dce35192eec3ba17065ada80ef0136d175f672dd5f2822d8de9a7a40e6c2b6",
-    "docs/papers/full-text/erdos269-running-lcm-reasoning-surface.md": "sha256:2a882392b695457f8cbb79166cc990b20c744d496f972de5b4978c6c1c275b67",
+    "docs/papers/full-text/erdos269-running-lcm-reasoning-surface.md": "sha256:1163e518965b0071b8f4a146dbed95c22d0710aba42a737a6b4b46f5ea3df2bb",
     "docs/papers/full-text/erdos68-factorial-reasoning-surface.md": "sha256:4f5854cf808789d2bb8111724a69918766ccfe6b25afebc0e25ec63b7d072fb0",
     "docs/papers/paper_corpus_renderer.py": "sha256:0bd25eba944e333c6fe63756e3cc274bcc9561337f79079df7f4bcee4645028c",
-    "evidence/paper_evidence.json": "sha256:ba369ea724e12e141f0ac42e84d750773548e053115f4551b9541bf75c3f892e",
+    "evidence/paper_evidence.json": "sha256:5f8994c36458d3d9afa59b537b421e745b6622bd1f6d600b2fc2435f835f531c",
     "lean/ErdosProblems/Erdos1041/Counterexample/Assembly.lean": "sha256:c6174888a3c59acf20f827b01a42bbffce05112eb7c7a3f30350dc1af0fb8f19",
     "lean/ErdosProblems/Erdos1041/Counterexample/HausdorffLength.lean": "sha256:069ea76e27304bd34e020cf8aab0fcc9200c495ff892127612e8afe571e3fcb4",
     "lean/ErdosProblems/Erdos1049/AllRow/Producer.lean": "sha256:d144b89024846b30a267eb4879b2cf9406c98d9602061b399094e4a1296a4e30",
@@ -58,8 +58,8 @@
     "paper/251/erdos251-prime-gap-reasoning-surface.tex": "sha256:db2a5b20038e07a9770ef3d11493bbe706ee883da69d3add57267bc2534c84bd",
     "paper/257/erdos-257-mersenne-support-subseries.tex": "sha256:08a800d07fe36361cb0f545bd8d3e6247060552c11efa98356fadf02aade36fb",
     "paper/257/erdos257-mersenne-reasoning-surface.tex": "sha256:124e5bfacaf9a76302db80f8aed0fb78d2825b4195268a637a74ecda2d44665a",
-    "paper/269/erdos-269-three-prime-running-lcm.tex": "sha256:ac61a4c170358ab7006ac37c42a8201bd1c4dc8502d010204fcff66995fc1e2f",
-    "paper/269/erdos269-running-lcm-reasoning-surface.tex": "sha256:27b68b4b0cf24ce2b4ca045ed96a303fc713164e33a2e646792c62fcddfa4f4c",
+    "paper/269/erdos-269-three-prime-running-lcm.tex": "sha256:83d787f8ccf0423cc54302a714d390b6de74c9053e29420d9fa596a4d69020ad",
+    "paper/269/erdos269-running-lcm-reasoning-surface.tex": "sha256:28457f5d57b1dcb3a8e87900d1aa2db1db89fb0190141435441dca7c417bc768",
     "paper/68/erdos-68-factorial-denominator-irrationality.tex": "sha256:b4eba8fb48d81d851b0679a5d77bdc3b20e60913d48f403184365009d4f30edd",
     "paper/68/erdos68-factorial-reasoning-surface.tex": "sha256:0af0d85ec1beab46b63ef9a54e0326abb872d3c38403af575b2ca63ae9dea60d",
     "paper/evidence/erdos-1041-lemniscate-newton-flow.tex": "sha256:c60b85cd02a4f493465fbd32c1bccecab7e8d11a0e28a5321ac62a8c2612ec6c",
@@ -68,7 +68,7 @@
     "paper/evidence/erdos-249-binary-totient-series.tex": "sha256:14e84041b4cec4a73ce38c89903cfffc431d1d5a0d526bedac6273f11136dcaf",
     "paper/evidence/erdos-251-prime-gap-dyadic-series.tex": "sha256:1503e2c6bd58455fe1bd1c53e5288b1af4d8bd76c16108a050589063d20700ab",
     "paper/evidence/erdos-257-mersenne-support-subseries.tex": "sha256:722ce3fc0640d2a265e5dd747e1c1d9a5d87a65aa5975d51a664acfed4135fef",
-    "paper/evidence/erdos-269-three-prime-running-lcm.tex": "sha256:3423b65aad1bfd226e7dde1b807177e87e05cc3d618bef4928f830acb38d80f2",
+    "paper/evidence/erdos-269-three-prime-running-lcm.tex": "sha256:4f627265859a609b54fcab4f9d7b244ad1a89414bc3893d754b773d88f6a875b",
     "paper/evidence/erdos-68-factorial-denominator-irrationality.tex": "sha256:b769fad136514a48e1ea36d23191d3140b849fbf9676ea4e2279ebfe64f2abe5",
     "paper/evidence/erdos1041-lemniscate-reasoning-surface.tex": "sha256:9da9d47d30da5719a9568419f21fa0ef6ee2ca6a4b6b5ea20c987cb1766ec2e3",
     "paper/evidence/erdos1049-rational-base-lambert-reasoning-surface.tex": "sha256:40598a8029bfe0c8db72229ad40d1ffef53b110185e6238bffaff99aecfb0062",
@@ -76,7 +76,7 @@
     "paper/evidence/erdos249-totient-reasoning-surface.tex": "sha256:91d61a5d18554ffe705e1fdd27c1c77ba20fe6f82bd194990aa0f73097947fc8",
     "paper/evidence/erdos251-prime-gap-reasoning-surface.tex": "sha256:1d722846605b1bd9faaedd3a9034a8f33d36984f1d6826bccb4c0e722ee6284d",
     "paper/evidence/erdos257-mersenne-reasoning-surface.tex": "sha256:15ae25a970b6947076fc505b40a86b2baf168771818137cbb7b5d8d88373e0aa",
-    "paper/evidence/erdos269-running-lcm-reasoning-surface.tex": "sha256:f62bede753be77e31c5015dc5546ed26b63a49bdfb0931c7c552418a39063de4",
+    "paper/evidence/erdos269-running-lcm-reasoning-surface.tex": "sha256:3a4491af9222dd737965cc62b9d9453879e055fa61aa822d76f6b2e1d9d7e462",
     "paper/evidence/erdos68-factorial-reasoning-surface.tex": "sha256:1a4adf5d82ec871f1b62e3b9af6d6e0c6470e6de5b5650392144acd526c84c85",
     "paper/problem-note-preamble.tex": "sha256:088d36d7ba3d3ee0cee2df99e8915927999698f19889f8ea0b8d55b3721ec778",
     "paper/reasoning-parts/erdos1041/back.tex": "sha256:7c0796754f02f5feb9aadd6a37d7145d65bd53ddb0779dba48832b3bbb06fcb2",
@@ -120,10 +120,10 @@
     "paper/reasoning-parts/erdos257/a257_p5.tex": "sha256:7c0796754f02f5feb9aadd6a37d7145d65bd53ddb0779dba48832b3bbb06fcb2",
     "paper/reasoning-parts/erdos257/preamble.tex": "sha256:1deb043326661007c7d751e5b3dc946431a7ae2f829c9ae993160bc082a52958",
     "paper/reasoning-parts/erdos269/back.tex": "sha256:7c0796754f02f5feb9aadd6a37d7145d65bd53ddb0779dba48832b3bbb06fcb2",
-    "paper/reasoning-parts/erdos269/core.tex": "sha256:4f99225a08be9a239f94f4e603d59109cb8ec4098f3d34c73d645109d875399b",
+    "paper/reasoning-parts/erdos269/core.tex": "sha256:9b1725cf98c8b3f39826e9dd5af220542a699ba434cd2d2e0fbcc3567567bff9",
     "paper/reasoning-parts/erdos269/extended_record.tex": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "paper/reasoning-parts/erdos269/family_catalogue.tex": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "paper/reasoning-parts/erdos269/preamble.tex": "sha256:c89017a41e5746e10a8189c6954cbb057417a21dc34e4a1137e6984d98789117",
+    "paper/reasoning-parts/erdos269/preamble.tex": "sha256:e5a001beab16e3c67043a2b4e3151fc334c931c9ee99cd7667ef34a1d7f58c84",
     "paper/reasoning-parts/erdos68/back.tex": "sha256:7c0796754f02f5feb9aadd6a37d7145d65bd53ddb0779dba48832b3bbb06fcb2",
     "paper/reasoning-parts/erdos68/core.tex": "sha256:50ea5d3112132cbc3e696eaa8c96acae622183e32dc0ee5bf8e5e3876e97f95d",
     "paper/reasoning-parts/erdos68/extended_record.tex": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
@@ -144,7 +144,7 @@
     "docs/reading-edition/records/erdos249.md": "sha256:17f07b24a181f6f491ec80a6308b06c57679c12610f75ca1a4f85742bc7a3f6a",
     "docs/reading-edition/records/erdos251.md": "sha256:12c0302b5da2ccbacd1c4a7f04c100ce7580550c0d754268b161c7d38e99afe6",
     "docs/reading-edition/records/erdos257.md": "sha256:d6cb7f1c1cca9750ec5fce8cb3086bf426acb16665c6b0e0dfe2d4c4f0c4f6ec",
-    "docs/reading-edition/records/erdos269.md": "sha256:e1cf7d2e5666de1f92267f5cebfb3372fc59ab411dfdb0c4b8c0155117f1664e",
+    "docs/reading-edition/records/erdos269.md": "sha256:89bf0a49c766b99dc735a5608639a5b30c1bc9cf187cbf4422984f98c8fd9128",
     "docs/reading-edition/records/erdos68.md": "sha256:a55fc05c420c652948917e305419453181673a09cf37de87e78b383562a89485"
   },
   "pairs": [
@@ -11072,9 +11072,9 @@
             {
               "basis": "complete_declaration_set",
               "location": {
-                "end_line": 1646,
+                "end_line": 1701,
                 "label": "long269:res:infinite-rank",
-                "line": 1635,
+                "line": 1690,
                 "path": "paper/reasoning-parts/erdos269/core.tex"
               },
               "long_claim": "erdos269-running-lcm-reasoning-surface#long269:res:infinite-rank",
@@ -11088,9 +11088,9 @@
           "ledger_lean_status": "exact_or_stronger",
           "long_locations": [
             {
-              "end_line": 1646,
+              "end_line": 1701,
               "label": "long269:res:infinite-rank",
-              "line": 1635,
+              "line": 1690,
               "path": "paper/reasoning-parts/erdos269/core.tex"
             }
           ],
@@ -11132,9 +11132,9 @@
           ],
           "short_claim": "erdos-269-three-prime-running-lcm#res:infinite-rank",
           "short_location": {
-            "end_line": 793,
+            "end_line": 796,
             "label": "res:infinite-rank",
-            "line": 780,
+            "line": 783,
             "path": "paper/269/erdos-269-three-prime-running-lcm.tex"
           },
           "state": "registered_evidence_linked",
@@ -11145,9 +11145,9 @@
             {
               "basis": "complete_declaration_set",
               "location": {
-                "end_line": 36,
+                "end_line": 81,
                 "label": "long269:res:distinct-height-235",
-                "line": 34,
+                "line": 79,
                 "path": "paper/reasoning-parts/erdos269/core.tex"
               },
               "long_claim": "erdos269-running-lcm-reasoning-surface#long269:res:distinct-height-235",
@@ -11161,9 +11161,9 @@
           "ledger_lean_status": "exact",
           "long_locations": [
             {
-              "end_line": 36,
+              "end_line": 81,
               "label": "long269:res:distinct-height-235",
-              "line": 34,
+              "line": 79,
               "path": "paper/reasoning-parts/erdos269/core.tex"
             }
           ],
@@ -11213,18 +11213,18 @@
           "matches": [],
           "short_claim": "erdos-269-three-prime-running-lcm#res:admissible-modular-minors",
           "short_location": {
-            "end_line": 875,
+            "end_line": 878,
             "label": "res:admissible-modular-minors",
-            "line": 868,
+            "line": 871,
             "path": "paper/269/erdos-269-three-prime-running-lcm.tex"
           },
           "short_proof": {
             "availability": "located",
             "kind": "ordinary_proof_text",
             "locator": {
-              "end_line": 880,
+              "end_line": 883,
               "label": null,
-              "line": 876,
+              "line": 879,
               "path": "paper/269/erdos-269-three-prime-running-lcm.tex"
             },
             "long_correspondence": "open; this disposition does not establish a long-record link",
@@ -11241,9 +11241,9 @@
             {
               "basis": "complete_declaration_set",
               "location": {
-                "end_line": 1740,
+                "end_line": 1810,
                 "label": "long269:res:finite-cut-rank",
-                "line": 1732,
+                "line": 1802,
                 "path": "paper/reasoning-parts/erdos269/core.tex"
               },
               "long_claim": "erdos269-running-lcm-reasoning-surface#long269:res:finite-cut-rank",
@@ -11257,9 +11257,9 @@
           "ledger_lean_status": "exact_or_stronger",
           "long_locations": [
             {
-              "end_line": 1740,
+              "end_line": 1810,
               "label": "long269:res:finite-cut-rank",
-              "line": 1732,
+              "line": 1802,
               "path": "paper/reasoning-parts/erdos269/core.tex"
             }
           ],
@@ -11301,9 +11301,9 @@
           ],
           "short_claim": "erdos-269-three-prime-running-lcm#res:finite-cut-rank",
           "short_location": {
-            "end_line": 908,
+            "end_line": 911,
             "label": "res:finite-cut-rank",
-            "line": 902,
+            "line": 905,
             "path": "paper/269/erdos-269-three-prime-running-lcm.tex"
           },
           "state": "registered_evidence_linked",
@@ -11314,9 +11314,9 @@
             {
               "basis": "partial_declaration_overlap",
               "location": {
-                "end_line": 73,
+                "end_line": 104,
                 "label": "long269:res:lead-two-prime",
-                "line": 70,
+                "line": 101,
                 "path": "paper/reasoning-parts/erdos269/core.tex"
               },
               "long_claim": "erdos269-running-lcm-reasoning-surface#long269:res:lead-two-prime",
@@ -11333,9 +11333,9 @@
           "matches": [],
           "short_claim": "erdos-269-three-prime-running-lcm#res:two-prime-transcendence",
           "short_location": {
-            "end_line": 645,
+            "end_line": 648,
             "label": "res:two-prime-transcendence",
-            "line": 632,
+            "line": 635,
             "path": "paper/269/erdos-269-three-prime-running-lcm.tex"
           },
           "state": "unresolved",
@@ -11346,9 +11346,9 @@
             {
               "basis": "complete_declaration_set",
               "location": {
-                "end_line": 333,
+                "end_line": 355,
                 "label": "long269:res:lcm",
-                "line": 330,
+                "line": 352,
                 "path": "paper/reasoning-parts/erdos269/core.tex"
               },
               "long_claim": "erdos269-running-lcm-reasoning-surface#long269:res:lcm",
@@ -11362,9 +11362,9 @@
           "ledger_lean_status": "exact_or_stronger",
           "long_locations": [
             {
-              "end_line": 333,
+              "end_line": 355,
               "label": "long269:res:lcm",
-              "line": 330,
+              "line": 352,
               "path": "paper/reasoning-parts/erdos269/core.tex"
             }
           ],
@@ -11406,9 +11406,9 @@
           ],
           "short_claim": "erdos-269-three-prime-running-lcm#res:lcm",
           "short_location": {
-            "end_line": 726,
+            "end_line": 729,
             "label": "res:lcm",
-            "line": 723,
+            "line": 726,
             "path": "paper/269/erdos-269-three-prime-running-lcm.tex"
           },
           "state": "registered_evidence_linked",
@@ -11419,9 +11419,9 @@
             {
               "basis": "label_alias",
               "location": {
-                "end_line": 370,
+                "end_line": 392,
                 "label": "long269:res:cell",
-                "line": 364,
+                "line": 386,
                 "path": "paper/reasoning-parts/erdos269/core.tex"
               },
               "long_claim": "erdos269-running-lcm-reasoning-surface#long269:res:cell",
@@ -11435,9 +11435,9 @@
             {
               "basis": "partial_declaration_overlap",
               "location": {
-                "end_line": 384,
+                "end_line": 406,
                 "label": "long269:res:count",
-                "line": 380,
+                "line": 402,
                 "path": "paper/reasoning-parts/erdos269/core.tex"
               },
               "long_claim": "erdos269-running-lcm-reasoning-surface#long269:res:count",
@@ -11453,9 +11453,9 @@
           "matches": [],
           "short_claim": "erdos-269-three-prime-running-lcm#res:cell",
           "short_location": {
-            "end_line": 742,
+            "end_line": 745,
             "label": "res:cell",
-            "line": 737,
+            "line": 740,
             "path": "paper/269/erdos-269-three-prime-running-lcm.tex"
           },
           "state": "unresolved",
@@ -11466,9 +11466,9 @@
             {
               "basis": "complete_declaration_set",
               "location": {
-                "end_line": 405,
+                "end_line": 427,
                 "label": "long269:res:fibre",
-                "line": 399,
+                "line": 421,
                 "path": "paper/reasoning-parts/erdos269/core.tex"
               },
               "long_claim": "erdos269-running-lcm-reasoning-surface#long269:res:fibre",
@@ -11482,9 +11482,9 @@
           "ledger_lean_status": "exact",
           "long_locations": [
             {
-              "end_line": 405,
+              "end_line": 427,
               "label": "long269:res:fibre",
-              "line": 399,
+              "line": 421,
               "path": "paper/reasoning-parts/erdos269/core.tex"
             }
           ],
@@ -11526,9 +11526,9 @@
           ],
           "short_claim": "erdos-269-three-prime-running-lcm#res:fibre-prop",
           "short_location": {
-            "end_line": 755,
+            "end_line": 758,
             "label": "res:fibre-prop",
-            "line": 749,
+            "line": 752,
             "path": "paper/269/erdos-269-three-prime-running-lcm.tex"
           },
           "state": "registered_evidence_linked",
@@ -11539,9 +11539,9 @@
             {
               "basis": "label_alias",
               "location": {
-                "end_line": 2003,
+                "end_line": 2157,
                 "label": "long269:res:dyadic-alphabet",
-                "line": 1997,
+                "line": 2151,
                 "path": "paper/reasoning-parts/erdos269/core.tex"
               },
               "long_claim": "erdos269-running-lcm-reasoning-surface#long269:res:dyadic-alphabet",
@@ -11555,18 +11555,18 @@
           "matches": [],
           "short_claim": "erdos-269-three-prime-running-lcm#res:dyadic-alphabet",
           "short_location": {
-            "end_line": 361,
+            "end_line": 364,
             "label": "res:dyadic-alphabet",
-            "line": 356,
+            "line": 359,
             "path": "paper/269/erdos-269-three-prime-running-lcm.tex"
           },
           "short_proof": {
             "availability": "located",
             "kind": "ordinary_proof_text",
             "locator": {
-              "end_line": 368,
+              "end_line": 371,
               "label": null,
-              "line": 362,
+              "line": 365,
               "path": "paper/269/erdos-269-three-prime-running-lcm.tex"
             },
             "long_correspondence": "open; this disposition does not establish a long-record link",
@@ -11583,9 +11583,9 @@
             {
               "basis": "label_alias",
               "location": {
-                "end_line": 2067,
+                "end_line": 2221,
                 "label": "long269:res:actual-orbit",
-                "line": 2058,
+                "line": 2212,
                 "path": "paper/reasoning-parts/erdos269/core.tex"
               },
               "long_claim": "erdos269-running-lcm-reasoning-surface#long269:res:actual-orbit",
@@ -11599,9 +11599,9 @@
           "matches": [],
           "short_claim": "erdos-269-three-prime-running-lcm#res:actual-orbit",
           "short_location": {
-            "end_line": 379,
+            "end_line": 382,
             "label": "res:actual-orbit",
-            "line": 370,
+            "line": 373,
             "path": "paper/269/erdos-269-three-prime-running-lcm.tex"
           },
           "state": "unresolved",
@@ -11616,18 +11616,18 @@
           "matches": [],
           "short_claim": "erdos-269-three-prime-running-lcm#res:denominator-reduction",
           "short_location": {
-            "end_line": 433,
+            "end_line": 436,
             "label": "res:denominator-reduction",
-            "line": 424,
+            "line": 427,
             "path": "paper/269/erdos-269-three-prime-running-lcm.tex"
           },
           "short_proof": {
             "availability": "located",
             "kind": "ordinary_proof_text",
             "locator": {
-              "end_line": 445,
+              "end_line": 448,
               "label": null,
-              "line": 434,
+              "line": 437,
               "path": "paper/269/erdos-269-three-prime-running-lcm.tex"
             },
             "long_correspondence": "open; this disposition does not establish a long-record link",
@@ -11644,9 +11644,9 @@
             {
               "basis": "partial_declaration_overlap",
               "location": {
-                "end_line": 2368,
+                "end_line": 2522,
                 "label": "long269:res:exact-denominator",
-                "line": 2354,
+                "line": 2508,
                 "path": "paper/reasoning-parts/erdos269/core.tex"
               },
               "long_claim": "erdos269-running-lcm-reasoning-surface#long269:res:exact-denominator",
@@ -11664,18 +11664,18 @@
           "matches": [],
           "short_claim": "erdos-269-three-prime-running-lcm#res:exact-onset",
           "short_location": {
-            "end_line": 456,
+            "end_line": 459,
             "label": "res:exact-onset",
-            "line": 447,
+            "line": 450,
             "path": "paper/269/erdos-269-three-prime-running-lcm.tex"
           },
           "short_proof": {
             "availability": "located",
             "kind": "ordinary_proof_text",
             "locator": {
-              "end_line": 462,
+              "end_line": 465,
               "label": null,
-              "line": 457,
+              "line": 460,
               "path": "paper/269/erdos-269-three-prime-running-lcm.tex"
             },
             "long_correspondence": "open; this disposition does not establish a long-record link",
@@ -11692,9 +11692,9 @@
             {
               "basis": "label_alias",
               "location": {
-                "end_line": 2632,
+                "end_line": 2786,
                 "label": "long269:res:consumer",
-                "line": 2629,
+                "line": 2783,
                 "path": "paper/reasoning-parts/erdos269/core.tex"
               },
               "long_claim": "erdos269-running-lcm-reasoning-surface#long269:res:consumer",
@@ -11708,18 +11708,18 @@
           "matches": [],
           "short_claim": "erdos-269-three-prime-running-lcm#res:consumer",
           "short_location": {
-            "end_line": 528,
+            "end_line": 531,
             "label": "res:consumer",
-            "line": 525,
+            "line": 528,
             "path": "paper/269/erdos-269-three-prime-running-lcm.tex"
           },
           "short_proof": {
             "availability": "located",
             "kind": "ordinary_proof_text",
             "locator": {
-              "end_line": 532,
+              "end_line": 535,
               "label": null,
-              "line": 529,
+              "line": 532,
               "path": "paper/269/erdos-269-three-prime-running-lcm.tex"
             },
             "long_correspondence": "open; this disposition does not establish a long-record link",
@@ -11740,18 +11740,18 @@
           "matches": [],
           "short_claim": "erdos-269-three-prime-running-lcm#res:windowconsumer",
           "short_location": {
-            "end_line": 557,
+            "end_line": 560,
             "label": "res:windowconsumer",
-            "line": 547,
+            "line": 550,
             "path": "paper/269/erdos-269-three-prime-running-lcm.tex"
           },
           "short_proof": {
             "availability": "located",
             "kind": "ordinary_proof_text",
             "locator": {
-              "end_line": 585,
+              "end_line": 588,
               "label": null,
-              "line": 558,
+              "line": 561,
               "path": "paper/269/erdos-269-three-prime-running-lcm.tex"
             },
             "long_correspondence": "open; this disposition does not establish a long-record link",
@@ -11771,9 +11771,9 @@
           "severity": "warning",
           "short_claim": "erdos-269-three-prime-running-lcm#res:admissible-modular-minors",
           "short_location": {
-            "end_line": 875,
+            "end_line": 878,
             "label": "res:admissible-modular-minors",
-            "line": 868,
+            "line": 871,
             "path": "paper/269/erdos-269-three-prime-running-lcm.tex"
           }
         },
@@ -11783,9 +11783,9 @@
           "severity": "error",
           "short_claim": "erdos-269-three-prime-running-lcm#res:two-prime-transcendence",
           "short_location": {
-            "end_line": 645,
+            "end_line": 648,
             "label": "res:two-prime-transcendence",
-            "line": 632,
+            "line": 635,
             "path": "paper/269/erdos-269-three-prime-running-lcm.tex"
           }
         },
@@ -11794,9 +11794,9 @@
           "detail": "No accepted complete evidence match or hash-bound authored proof link. This is a correspondence gap, not a finding that the mathematics is false or absent.",
           "long_locations": [
             {
-              "end_line": 73,
+              "end_line": 104,
               "label": "long269:res:lead-two-prime",
-              "line": 70,
+              "line": 101,
               "path": "paper/reasoning-parts/erdos269/core.tex"
             }
           ],
@@ -11804,9 +11804,9 @@
           "severity": "error",
           "short_claim": "erdos-269-three-prime-running-lcm#res:two-prime-transcendence",
           "short_location": {
-            "end_line": 645,
+            "end_line": 648,
             "label": "res:two-prime-transcendence",
-            "line": 632,
+            "line": 635,
             "path": "paper/269/erdos-269-three-prime-running-lcm.tex"
           }
         },
@@ -11816,9 +11816,9 @@
           "severity": "error",
           "short_claim": "erdos-269-three-prime-running-lcm#res:cell",
           "short_location": {
-            "end_line": 742,
+            "end_line": 745,
             "label": "res:cell",
-            "line": 737,
+            "line": 740,
             "path": "paper/269/erdos-269-three-prime-running-lcm.tex"
           }
         },
@@ -11827,15 +11827,15 @@
           "detail": "No accepted complete evidence match or hash-bound authored proof link. This is a correspondence gap, not a finding that the mathematics is false or absent.",
           "long_locations": [
             {
-              "end_line": 370,
+              "end_line": 392,
               "label": "long269:res:cell",
-              "line": 364,
+              "line": 386,
               "path": "paper/reasoning-parts/erdos269/core.tex"
             },
             {
-              "end_line": 384,
+              "end_line": 406,
               "label": "long269:res:count",
-              "line": 380,
+              "line": 402,
               "path": "paper/reasoning-parts/erdos269/core.tex"
             }
           ],
@@ -11843,9 +11843,9 @@
           "severity": "error",
           "short_claim": "erdos-269-three-prime-running-lcm#res:cell",
           "short_location": {
-            "end_line": 742,
+            "end_line": 745,
             "label": "res:cell",
-            "line": 737,
+            "line": 740,
             "path": "paper/269/erdos-269-three-prime-running-lcm.tex"
           }
         },
@@ -11855,9 +11855,9 @@
           "severity": "warning",
           "short_claim": "erdos-269-three-prime-running-lcm#res:dyadic-alphabet",
           "short_location": {
-            "end_line": 361,
+            "end_line": 364,
             "label": "res:dyadic-alphabet",
-            "line": 356,
+            "line": 359,
             "path": "paper/269/erdos-269-three-prime-running-lcm.tex"
           }
         },
@@ -11867,9 +11867,9 @@
           "severity": "error",
           "short_claim": "erdos-269-three-prime-running-lcm#res:actual-orbit",
           "short_location": {
-            "end_line": 379,
+            "end_line": 382,
             "label": "res:actual-orbit",
-            "line": 370,
+            "line": 373,
             "path": "paper/269/erdos-269-three-prime-running-lcm.tex"
           }
         },
@@ -11878,9 +11878,9 @@
           "detail": "No accepted complete evidence match or hash-bound authored proof link. This is a correspondence gap, not a finding that the mathematics is false or absent.",
           "long_locations": [
             {
-              "end_line": 2067,
+              "end_line": 2221,
               "label": "long269:res:actual-orbit",
-              "line": 2058,
+              "line": 2212,
               "path": "paper/reasoning-parts/erdos269/core.tex"
             }
           ],
@@ -11888,9 +11888,9 @@
           "severity": "error",
           "short_claim": "erdos-269-three-prime-running-lcm#res:actual-orbit",
           "short_location": {
-            "end_line": 379,
+            "end_line": 382,
             "label": "res:actual-orbit",
-            "line": 370,
+            "line": 373,
             "path": "paper/269/erdos-269-three-prime-running-lcm.tex"
           }
         },
@@ -11900,9 +11900,9 @@
           "severity": "warning",
           "short_claim": "erdos-269-three-prime-running-lcm#res:denominator-reduction",
           "short_location": {
-            "end_line": 433,
+            "end_line": 436,
             "label": "res:denominator-reduction",
-            "line": 424,
+            "line": 427,
             "path": "paper/269/erdos-269-three-prime-running-lcm.tex"
           }
         },
@@ -11912,9 +11912,9 @@
           "severity": "warning",
           "short_claim": "erdos-269-three-prime-running-lcm#res:exact-onset",
           "short_location": {
-            "end_line": 456,
+            "end_line": 459,
             "label": "res:exact-onset",
-            "line": 447,
+            "line": 450,
             "path": "paper/269/erdos-269-three-prime-running-lcm.tex"
           }
         },
@@ -11924,9 +11924,9 @@
           "severity": "warning",
           "short_claim": "erdos-269-three-prime-running-lcm#res:consumer",
           "short_location": {
-            "end_line": 528,
+            "end_line": 531,
             "label": "res:consumer",
-            "line": 525,
+            "line": 528,
             "path": "paper/269/erdos-269-three-prime-running-lcm.tex"
           }
         },
@@ -11936,9 +11936,9 @@
           "severity": "warning",
           "short_claim": "erdos-269-three-prime-running-lcm#res:windowconsumer",
           "short_location": {
-            "end_line": 557,
+            "end_line": 560,
             "label": "res:windowconsumer",
-            "line": 547,
+            "line": 550,
             "path": "paper/269/erdos-269-three-prime-running-lcm.tex"
           }
         }
@@ -11946,387 +11946,387 @@
       "long_only_or_unmatched": [
         {
           "location": {
-            "end_line": 73,
+            "end_line": 104,
             "label": "long269:res:lead-two-prime",
-            "line": 70,
+            "line": 101,
             "path": "paper/reasoning-parts/erdos269/core.tex"
           },
           "long_claim": "erdos269-running-lcm-reasoning-surface#long269:res:lead-two-prime"
         },
         {
           "location": {
-            "end_line": 370,
+            "end_line": 392,
             "label": "long269:res:cell",
-            "line": 364,
+            "line": 386,
             "path": "paper/reasoning-parts/erdos269/core.tex"
           },
           "long_claim": "erdos269-running-lcm-reasoning-surface#long269:res:cell"
         },
         {
           "location": {
-            "end_line": 384,
+            "end_line": 406,
             "label": "long269:res:count",
-            "line": 380,
+            "line": 402,
             "path": "paper/reasoning-parts/erdos269/core.tex"
           },
           "long_claim": "erdos269-running-lcm-reasoning-surface#long269:res:count"
         },
         {
           "location": {
-            "end_line": 421,
+            "end_line": 443,
             "label": "long269:res:short",
-            "line": 418,
+            "line": 440,
             "path": "paper/reasoning-parts/erdos269/core.tex"
           },
           "long_claim": "erdos269-running-lcm-reasoning-surface#long269:res:short"
         },
         {
           "location": {
-            "end_line": 440,
+            "end_line": 462,
             "label": "long269:res:drop",
-            "line": 434,
+            "line": 456,
             "path": "paper/reasoning-parts/erdos269/core.tex"
           },
           "long_claim": "erdos269-running-lcm-reasoning-surface#long269:res:drop"
         },
         {
           "location": {
-            "end_line": 1597,
+            "end_line": 1579,
             "label": "long269:res:two-prime-rank",
-            "line": 1587,
+            "line": 1569,
             "path": "paper/reasoning-parts/erdos269/core.tex"
           },
           "long_claim": "erdos269-running-lcm-reasoning-surface#long269:res:two-prime-rank"
         },
         {
           "location": {
-            "end_line": 1626,
+            "end_line": 1681,
             "label": "long269:res:rank",
-            "line": 1616,
+            "line": 1671,
             "path": "paper/reasoning-parts/erdos269/core.tex"
           },
           "long_claim": "erdos269-running-lcm-reasoning-surface#long269:res:rank"
         },
         {
           "location": {
-            "end_line": 1902,
+            "end_line": 1974,
             "label": "long269:res:uniform-rank",
-            "line": 1894,
+            "line": 1966,
             "path": "paper/reasoning-parts/erdos269/core.tex"
           },
           "long_claim": "erdos269-running-lcm-reasoning-surface#long269:res:uniform-rank"
         },
         {
           "location": {
-            "end_line": 2003,
+            "end_line": 2157,
             "label": "long269:res:dyadic-alphabet",
-            "line": 1997,
+            "line": 2151,
             "path": "paper/reasoning-parts/erdos269/core.tex"
           },
           "long_claim": "erdos269-running-lcm-reasoning-surface#long269:res:dyadic-alphabet"
         },
         {
           "location": {
-            "end_line": 2067,
+            "end_line": 2221,
             "label": "long269:res:actual-orbit",
-            "line": 2058,
+            "line": 2212,
             "path": "paper/reasoning-parts/erdos269/core.tex"
           },
           "long_claim": "erdos269-running-lcm-reasoning-surface#long269:res:actual-orbit"
         },
         {
           "location": {
-            "end_line": 2124,
+            "end_line": 2278,
             "label": "long269:res:literal-triangle",
-            "line": 2104,
+            "line": 2258,
             "path": "paper/reasoning-parts/erdos269/core.tex"
           },
           "long_claim": "erdos269-running-lcm-reasoning-surface#long269:res:literal-triangle"
         },
         {
           "location": {
-            "end_line": 2154,
+            "end_line": 2308,
             "label": "long269:res:actual-dichotomy",
-            "line": 2150,
+            "line": 2304,
             "path": "paper/reasoning-parts/erdos269/core.tex"
           },
           "long_claim": "erdos269-running-lcm-reasoning-surface#long269:res:actual-dichotomy"
         },
         {
           "location": {
-            "end_line": 2218,
+            "end_line": 2372,
             "label": "long269:res:actual-tail-bound",
-            "line": 2216,
+            "line": 2370,
             "path": "paper/reasoning-parts/erdos269/core.tex"
           },
           "long_claim": "erdos269-running-lcm-reasoning-surface#long269:res:actual-tail-bound"
         },
         {
           "location": {
-            "end_line": 2300,
+            "end_line": 2454,
             "label": "long269:res:all-scale-lattice",
-            "line": 2295,
+            "line": 2449,
             "path": "paper/reasoning-parts/erdos269/core.tex"
           },
           "long_claim": "erdos269-running-lcm-reasoning-surface#long269:res:all-scale-lattice"
         },
         {
           "location": {
-            "end_line": 2332,
+            "end_line": 2486,
             "label": "long269:res:actual-cancellation",
-            "line": 2320,
+            "line": 2474,
             "path": "paper/reasoning-parts/erdos269/core.tex"
           },
           "long_claim": "erdos269-running-lcm-reasoning-surface#long269:res:actual-cancellation"
         },
         {
           "location": {
-            "end_line": 2368,
+            "end_line": 2522,
             "label": "long269:res:exact-denominator",
-            "line": 2354,
+            "line": 2508,
             "path": "paper/reasoning-parts/erdos269/core.tex"
           },
           "long_claim": "erdos269-running-lcm-reasoning-surface#long269:res:exact-denominator"
         },
         {
           "location": {
-            "end_line": 2391,
+            "end_line": 2545,
             "label": "long269:res:pinning",
-            "line": 2385,
+            "line": 2539,
             "path": "paper/reasoning-parts/erdos269/core.tex"
           },
           "long_claim": "erdos269-running-lcm-reasoning-surface#long269:res:pinning"
         },
         {
           "location": {
-            "end_line": 2436,
+            "end_line": 2590,
             "label": "long269:res:jump-constrained-bound",
-            "line": 2429,
+            "line": 2583,
             "path": "paper/reasoning-parts/erdos269/core.tex"
           },
           "long_claim": "erdos269-running-lcm-reasoning-surface#long269:res:jump-constrained-bound"
         },
         {
           "location": {
-            "end_line": 2632,
+            "end_line": 2786,
             "label": "long269:res:consumer",
-            "line": 2629,
+            "line": 2783,
             "path": "paper/reasoning-parts/erdos269/core.tex"
           },
           "long_claim": "erdos269-running-lcm-reasoning-surface#long269:res:consumer"
         },
         {
           "location": {
-            "end_line": 2690,
+            "end_line": 2844,
             "label": "long269:res:actual-escape-endpoint",
-            "line": 2679,
+            "line": 2833,
             "path": "paper/reasoning-parts/erdos269/core.tex"
           },
           "long_claim": "erdos269-running-lcm-reasoning-surface#long269:res:actual-escape-endpoint"
         },
         {
           "location": {
-            "end_line": 2758,
+            "end_line": 2912,
             "label": "long269:res:residue-limit",
-            "line": 2741,
+            "line": 2895,
             "path": "paper/reasoning-parts/erdos269/core.tex"
           },
           "long_claim": "erdos269-running-lcm-reasoning-surface#long269:res:residue-limit"
         },
         {
           "location": {
-            "end_line": 2876,
+            "end_line": 3030,
             "label": "long269:res:window-growth",
-            "line": 2866,
+            "line": 3020,
             "path": "paper/reasoning-parts/erdos269/core.tex"
           },
           "long_claim": "erdos269-running-lcm-reasoning-surface#long269:res:window-growth"
         },
         {
           "location": {
-            "end_line": 2890,
+            "end_line": 3044,
             "label": "long269:res:no-bounded-length",
-            "line": 2887,
+            "line": 3041,
             "path": "paper/reasoning-parts/erdos269/core.tex"
           },
           "long_claim": "erdos269-running-lcm-reasoning-surface#long269:res:no-bounded-length"
         },
         {
           "location": {
-            "end_line": 3143,
+            "end_line": 3298,
             "label": "long269:res:weighted-shift-identity",
-            "line": 3119,
+            "line": 3274,
             "path": "paper/reasoning-parts/erdos269/core.tex"
           },
           "long_claim": "erdos269-running-lcm-reasoning-surface#long269:res:weighted-shift-identity"
         },
         {
           "location": {
-            "end_line": 3221,
+            "end_line": 3376,
             "label": "long269:res:strip-decomposition",
-            "line": 3203,
+            "line": 3358,
             "path": "paper/reasoning-parts/erdos269/core.tex"
           },
           "long_claim": "erdos269-running-lcm-reasoning-surface#long269:res:strip-decomposition"
         },
         {
           "location": {
-            "end_line": 3367,
+            "end_line": 3522,
             "label": "long269:res:fixed-base-recoding",
-            "line": 3353,
+            "line": 3508,
             "path": "paper/reasoning-parts/erdos269/core.tex"
           },
           "long_claim": "erdos269-running-lcm-reasoning-surface#long269:res:fixed-base-recoding"
         },
         {
           "location": {
-            "end_line": 3490,
+            "end_line": 3645,
             "label": "long269:res:tails-equivalence",
-            "line": 3486,
+            "line": 3641,
             "path": "paper/reasoning-parts/erdos269/core.tex"
           },
           "long_claim": "erdos269-running-lcm-reasoning-surface#long269:res:tails-equivalence"
         },
         {
           "location": {
-            "end_line": 3923,
+            "end_line": 4077,
             "label": "long269:long:denominator-reduction",
-            "line": 3915,
+            "line": 4069,
             "path": "paper/reasoning-parts/erdos269/core.tex"
           },
           "long_claim": "erdos269-running-lcm-reasoning-surface#long269:long:denominator-reduction"
         },
         {
           "location": {
-            "end_line": 3989,
+            "end_line": 4143,
             "label": "long269:long:windowconsumer",
-            "line": 3980,
+            "line": 4134,
             "path": "paper/reasoning-parts/erdos269/core.tex"
           },
           "long_claim": "erdos269-running-lcm-reasoning-surface#long269:long:windowconsumer"
         },
         {
           "location": {
-            "end_line": 608,
+            "end_line": 629,
             "label": "long269:res:distinct-height-all",
-            "line": 605,
+            "line": 626,
             "path": "paper/reasoning-parts/erdos269/core.tex"
           },
           "long_claim": "erdos269-running-lcm-reasoning-surface#long269:res:distinct-height-all"
         },
         {
           "location": {
-            "end_line": 948,
+            "end_line": 969,
             "label": "long269:res:distinct-height-blocks",
-            "line": 931,
+            "line": 952,
             "path": "paper/reasoning-parts/erdos269/core.tex"
           },
           "long_claim": "erdos269-running-lcm-reasoning-surface#long269:res:distinct-height-blocks"
         },
         {
           "location": {
-            "end_line": 651,
+            "end_line": 672,
             "label": "long269:res:dp-integral-tails",
-            "line": 648,
+            "line": 669,
             "path": "paper/reasoning-parts/erdos269/core.tex"
           },
           "long_claim": "erdos269-running-lcm-reasoning-surface#long269:res:dp-integral-tails"
         },
         {
           "location": {
-            "end_line": 674,
+            "end_line": 695,
             "label": "long269:res:dp-blocks",
-            "line": 664,
+            "line": 685,
             "path": "paper/reasoning-parts/erdos269/core.tex"
           },
           "long_claim": "erdos269-running-lcm-reasoning-surface#long269:res:dp-blocks"
         },
         {
           "location": {
-            "end_line": 695,
+            "end_line": 716,
             "label": "long269:res:dp-short",
-            "line": 692,
+            "line": 713,
             "path": "paper/reasoning-parts/erdos269/core.tex"
           },
           "long_claim": "erdos269-running-lcm-reasoning-surface#long269:res:dp-short"
         },
         {
           "location": {
-            "end_line": 749,
+            "end_line": 770,
             "label": "long269:res:dp-two-walls",
-            "line": 746,
+            "line": 767,
             "path": "paper/reasoning-parts/erdos269/core.tex"
           },
           "long_claim": "erdos269-running-lcm-reasoning-surface#long269:res:dp-two-walls"
         },
         {
           "location": {
-            "end_line": 1024,
+            "end_line": 1045,
             "label": "long269:res:distinct-height-criterion",
-            "line": 1017,
+            "line": 1038,
             "path": "paper/reasoning-parts/erdos269/core.tex"
           },
           "long_claim": "erdos269-running-lcm-reasoning-surface#long269:res:distinct-height-criterion"
         },
         {
           "location": {
-            "end_line": 1094,
+            "end_line": 1115,
             "label": "long269:res:distinct-height-sets",
-            "line": 1087,
+            "line": 1108,
             "path": "paper/reasoning-parts/erdos269/core.tex"
           },
           "long_claim": "erdos269-running-lcm-reasoning-surface#long269:res:distinct-height-sets"
         },
         {
           "location": {
-            "end_line": 1256,
+            "end_line": 1277,
             "label": "long269:res:single-prime-identities",
-            "line": 1242,
+            "line": 1263,
             "path": "paper/reasoning-parts/erdos269/core.tex"
           },
           "long_claim": "erdos269-running-lcm-reasoning-surface#long269:res:single-prime-identities"
         },
         {
           "location": {
-            "end_line": 1279,
+            "end_line": 1303,
             "label": "long269:res:single-prime-subsums",
-            "line": 1276,
+            "line": 1300,
             "path": "paper/reasoning-parts/erdos269/core.tex"
           },
           "long_claim": "erdos269-running-lcm-reasoning-surface#long269:res:single-prime-subsums"
         },
         {
           "location": {
-            "end_line": 1426,
+            "end_line": 1410,
             "label": "long269:lem:late-swap",
-            "line": 1416,
+            "line": 1400,
             "path": "paper/reasoning-parts/erdos269/core.tex"
           },
           "long_claim": "erdos269-running-lcm-reasoning-surface#long269:lem:late-swap"
         },
         {
           "location": {
-            "end_line": 1476,
+            "end_line": 1460,
             "label": "long269:lem:clock-swaps",
-            "line": 1473,
+            "line": 1457,
             "path": "paper/reasoning-parts/erdos269/core.tex"
           },
           "long_claim": "erdos269-running-lcm-reasoning-surface#long269:lem:clock-swaps"
         },
         {
           "location": {
-            "end_line": 1535,
+            "end_line": 1519,
             "label": "long269:thm:clock-relations",
-            "line": 1517,
+            "line": 1501,
             "path": "paper/reasoning-parts/erdos269/core.tex"
           },
           "long_claim": "erdos269-running-lcm-reasoning-surface#long269:thm:clock-relations"
         },
         {
           "location": {
-            "end_line": 1818,
+            "end_line": 1888,
             "label": "long269:lem:staircase-smith",
-            "line": 1814,
+            "line": 1884,
             "path": "paper/reasoning-parts/erdos269/core.tex"
           },
           "long_claim": "erdos269-running-lcm-reasoning-surface#long269:lem:staircase-smith"
@@ -12343,17 +12343,17 @@
             },
             {
               "id": "long269:sec:rank",
-              "line": 937,
+              "line": 951,
               "title": "Separation of the three-prime kernel"
             },
             {
               "id": "long269:sec:open",
-              "line": 1957,
-              "title": "The remaining arithmetic questions"
+              "line": 2081,
+              "title": "What the residue criterion tells us"
             },
             {
               "id": "sec:erdos-269-complete-family-map",
-              "line": 2645,
+              "line": 2767,
               "title": "Dependencies and remaining questions"
             }
           ],
@@ -12377,339 +12377,369 @@
             "title": "Two sums from running least common multiples"
           },
           {
+            "id": "what-changes-at-a-third-prime",
+            "level": 4,
+            "line": 30,
+            "title": "What changes at a third prime?"
+          },
+          {
+            "id": "what-is-known-about-the-values",
+            "level": 4,
+            "line": 49,
+            "title": "What is known about the values?"
+          },
+          {
             "id": "long269:sec:distinct-235",
             "level": 1,
-            "line": 71,
+            "line": 87,
             "title": "Recovering the prime-power jumps"
           },
           {
             "id": "long269:sec:lcm",
             "level": 1,
-            "line": 187,
+            "line": 203,
             "title": "Intervals of constancy of the running LCM"
           },
           {
             "id": "long269:sec:two-prime",
             "level": 1,
-            "line": 296,
+            "line": 312,
             "title": "The two-prime Hecke–Mahler reduction"
           },
           {
             "id": "long269:sec:distinct",
             "level": 1,
-            "line": 380,
+            "line": 403,
             "title": "The sums over distinct running LCMs"
           },
           {
             "id": "long269:sec:distinct-all",
             "level": 2,
-            "line": 404,
+            "line": 427,
             "title": "Proof for an arbitrary finite prime set"
           },
           {
             "id": "long269:sec:words",
             "level": 4,
-            "line": 422,
+            "line": 445,
             "title": "Words and tails."
           },
           {
             "id": "long269:sec:flow",
             "level": 4,
-            "line": 501,
+            "line": 524,
             "title": "The logarithmic flow."
           },
           {
             "id": "long269:sec:tail-comparison",
             "level": 4,
-            "line": 536,
+            "line": 559,
             "title": "Comparison of two tails."
           },
           {
             "id": "reversals-near-the-origin.",
             "level": 4,
-            "line": 576,
+            "line": 599,
             "title": "Reversals near the origin."
           },
           {
             "id": "exact-illustrations.",
             "level": 4,
-            "line": 586,
+            "line": 609,
             "title": "Exact illustrations."
           },
           {
             "id": "long269:sec:distinct-blocks",
             "level": 2,
-            "line": 592,
+            "line": 615,
             "title": "Blocks and affine maps"
           },
           {
             "id": "long269:sec:distinct-criterion",
             "level": 2,
-            "line": 637,
+            "line": 660,
             "title": "A decoding criterion for every finite set of primes"
           },
           {
             "id": "long269:sec:distinct-certificates",
             "level": 2,
-            "line": 675,
+            "line": 698,
             "title": "Certificates for three and four primes"
           },
           {
             "id": "long269:sec:distinct-stop",
             "level": 2,
-            "line": 725,
+            "line": 748,
             "title": "Repeated tails and prime-power subseries"
           },
           {
             "id": "prime-power-subseries.",
             "level": 4,
-            "line": 738,
+            "line": 761,
             "title": "Prime-power subseries."
           },
           {
             "id": "long269:sec:clock-transfer",
             "level": 1,
-            "line": 828,
+            "line": 842,
             "title": "Words obtained from a linear flow"
           },
           {
             "id": "long269:sec:rank",
             "level": 1,
-            "line": 937,
+            "line": 951,
             "title": "Separation of the three-prime kernel"
+          },
+          {
+            "id": "from-a-product-to-a-sum-of-products.",
+            "level": 4,
+            "line": 1026,
+            "title": "From a product to a sum of products."
           },
           {
             "id": "scope-of-the-rank-theorem.",
             "level": 4,
-            "line": 1100,
+            "line": 1172,
             "title": "Scope of the rank theorem."
           },
           {
             "id": "long269:sec:selected-kernel-height",
             "level": 2,
-            "line": 1106,
+            "line": 1178,
             "title": "Smith factors of the selected staircase"
           },
           {
             "id": "long269:sec:approximation",
             "level": 2,
-            "line": 1144,
+            "line": 1216,
             "title": "Uniform approximation of the rescaled kernel"
+          },
+          {
+            "id": "adding-primes-and-summing-over-one-exponent",
+            "level": 2,
+            "line": 1285,
+            "title": "Adding primes and summing over one exponent"
           },
           {
             "id": "long269:sec:blocks",
             "level": 1,
-            "line": 1213,
+            "line": 1337,
             "title": "The recurrence for tails between powers of two"
           },
           {
             "id": "long269:sec:actual-orbit",
             "level": 1,
-            "line": 1389,
+            "line": 1513,
             "title": "Bounding the tails and clearing a rational denominator"
           },
           {
             "id": "long269:sec:smaller-bound",
             "level": 2,
-            "line": 1562,
+            "line": 1686,
             "title": "A bound using the order of the jumps"
           },
           {
             "id": "relation-to-cantor-series-criteria.",
             "level": 4,
-            "line": 1599,
+            "line": 1723,
             "title": "Relation to Cantor-series criteria."
           },
           {
             "id": "long269:sec:escape",
             "level": 1,
-            "line": 1648,
+            "line": 1772,
             "title": "A residue criterion and the bounds it allows"
           },
           {
             "id": "the-exact-growth-restriction-on-a-dominating-bound.",
             "level": 4,
-            "line": 1790,
+            "line": 1914,
             "title": "The exact growth restriction on a dominating bound."
           },
           {
             "id": "how-fast-the-product-of-the-bases-grows",
             "level": 2,
-            "line": 1834,
+            "line": 1958,
             "title": "How fast the product of the bases grows"
           },
           {
             "id": "long269:sec:evidence",
             "level": 1,
-            "line": 1880,
+            "line": 2004,
             "title": "Finite computations and their limits"
           },
           {
             "id": "checking-individual-segments",
             "level": 2,
-            "line": 1886,
+            "line": 2010,
             "title": "Checking individual segments"
           },
           {
             "id": "finite-denominator-bounds",
             "level": 2,
-            "line": 1903,
+            "line": 2027,
             "title": "Finite denominator bounds"
           },
           {
             "id": "a-denominator-bound-from-twelve-blocks.",
             "level": 4,
-            "line": 1907,
+            "line": 2031,
             "title": "A denominator bound from twelve blocks."
           },
           {
             "id": "long269:res:lead-block-exclusion",
             "level": 4,
-            "line": 1932,
+            "line": 2056,
             "title": "A denominator bound from 128 consecutive blocks."
           },
           {
             "id": "long269:res:cf-exclusion",
             "level": 4,
-            "line": 1949,
+            "line": 2073,
             "title": "Continued-fraction exclusion."
           },
           {
             "id": "long269:sec:open",
             "level": 1,
-            "line": 1957,
-            "title": "The remaining arithmetic questions"
+            "line": 2081,
+            "title": "What the residue criterion tells us"
           },
           {
             "id": "long269:sec:weighted-shifts",
             "level": 2,
-            "line": 1967,
+            "line": 2091,
             "title": "An exact weighted-shift identity for the repeated series"
           },
           {
             "id": "long269:sec:boundary-difference",
             "level": 2,
-            "line": 2022,
+            "line": 2146,
             "title": "Boundary terms in weighted finite differences"
           },
           {
             "id": "what-the-heckemahler-comparison-does-and-does-not-supply.",
             "level": 4,
-            "line": 2097,
+            "line": 2221,
             "title": "What the Hecke–Mahler comparison does and does not supply."
           },
           {
             "id": "why-a-finite-alphabet-of-bases-is-not-enough.",
             "level": 4,
-            "line": 2112,
+            "line": 2236,
             "title": "Why a finite alphabet of bases is not enough."
           },
           {
             "id": "long269:sec:function-representation",
             "level": 2,
-            "line": 2219,
+            "line": 2343,
             "title": "Function-theoretic representations"
           },
           {
             "id": "the-cited-value-theorems-and-their-hypotheses.",
             "level": 4,
-            "line": 2242,
+            "line": 2366,
             "title": "The cited value theorems and their hypotheses."
           },
           {
             "id": "long269:sec:carry-hypotheses",
             "level": 2,
-            "line": 2254,
+            "line": 2378,
             "title": "Hypotheses for auxiliary integer recurrences"
           },
           {
             "id": "long269:sec:remaining-question",
             "level": 2,
-            "line": 2291,
-            "title": "The unresolved repeated-sum question"
+            "line": 2415,
+            "title": "Consequences for the repeated sum"
           },
           {
             "id": "long269:sec:proof-sources",
             "level": 2,
-            "line": 2301,
+            "line": 2423,
             "title": "Verification and reproducibility"
           },
           {
             "id": "proof-sources.",
             "level": 4,
-            "line": 2307,
+            "line": 2429,
             "title": "Proof sources."
           },
           {
             "id": "artefact-and-data-availability.",
             "level": 4,
-            "line": 2321,
+            "line": 2441,
             "title": "Artefact and data availability."
           },
           {
             "id": "funding-and-competing-interests.",
             "level": 4,
-            "line": 2327,
+            "line": 2447,
             "title": "Funding and competing interests."
           },
           {
             "id": "authorship-and-review.",
             "level": 4,
-            "line": 2333,
+            "line": 2453,
             "title": "Authorship and review."
           },
           {
             "id": "acknowledgements.",
             "level": 4,
-            "line": 2339,
+            "line": 2459,
             "title": "Acknowledgements."
           },
           {
             "id": "long269:long:extended",
             "level": 1,
-            "line": 2345,
+            "line": 2465,
             "title": "Further examples, conditional lemmas and source references"
           },
           {
             "id": "long269:long:history",
             "level": 2,
-            "line": 2351,
+            "line": 2471,
             "title": "The historical and catalogue record"
+          },
+          {
+            "id": "the-empty-prefix.",
+            "level": 4,
+            "line": 2483,
+            "title": "The empty prefix."
           },
           {
             "id": "long269:long:general-carries",
             "level": 2,
-            "line": 2365,
+            "line": 2493,
             "title": "Integer recurrences in their general form"
           },
           {
             "id": "long269:long:finite-geometry",
             "level": 2,
-            "line": 2447,
+            "line": 2575,
             "title": "Worked finite examples"
           },
           {
             "id": "long269:long:experiments",
             "level": 2,
-            "line": 2471,
+            "line": 2599,
             "title": "The finite-scan histogram"
           },
           {
             "id": "long269:long:sources",
             "level": 2,
-            "line": 2501,
+            "line": 2629,
             "title": "Source inventory"
           },
           {
             "id": "sec:erdos-269-complete-family-map",
             "level": 1,
-            "line": 2645,
+            "line": 2767,
             "title": "Dependencies and remaining questions"
           },
           {
             "id": "long269:sec:coverage",
             "level": 2,
-            "line": 2671,
+            "line": 2794,
             "title": "The formal two-prime reduction"
           }
         ],

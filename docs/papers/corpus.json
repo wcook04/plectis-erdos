@@ -5772,12 +5772,12 @@
       "paper_id": "erdos269-running-lcm-reasoning-surface",
       "title": "Running least common multiples: distinct values and multiplicities",
       "title_source": "manuscript",
-      "question_this_paper_answers": "What infinite-rank and tail-arithmetic facts are proved for the three-prime running LCM, and which residue windows remain open?",
+      "question_this_paper_answers": "Why does Steve Fan\u2019s two-prime factorisation fail at three primes, even after summing over one exponent?",
       "subject": "Erd\u0151s #269",
       "subject_kind": "problem",
       "form": "Reasoning surface",
-      "owns": "the complete problem-specific reasoning surface for Erd\u0151s #269, including all registered result families and their boundaries",
-      "not_authority_for": "the validity of claims tagged Lean, which belongs to the cited kernel-checked source, or a solution to Erd\u0151s #269, which remains open",
+      "owns": "the reasoning surface for Erd\u0151s #269, including distinct-height irrationality, infinite-rank kernels and the residue criterion for the sum with multiplicities",
+      "not_authority_for": "the validity of the linked Lean proofs or the verification of JenW1N\u2019s separate proof of Erd\u0151s #269",
       "publication_state": "active",
       "publication_class": "reasoning_surface",
       "publication_class_basis": "owns names 'reasoning surface'",
@@ -5805,12 +5805,12 @@
       "copyright": "2026 Will Cook",
       "local_full_text": "docs/papers/full-text/erdos269-running-lcm-reasoning-surface.md",
       "local_source": "paper/269/erdos269-running-lcm-reasoning-surface.tex",
-      "source_sha256": "sha256:27b68b4b0cf24ce2b4ca045ed96a303fc713164e33a2e646792c62fcddfa4f4c",
+      "source_sha256": "sha256:28457f5d57b1dcb3a8e87900d1aa2db1db89fb0190141435441dca7c417bc768",
       "canonical_source_commit": null,
       "canonical_source_pin_status": "local_unpublished",
       "canonical_source_url": null,
       "canonical_source_raw_url": null,
-      "section_count": 58,
+      "section_count": 63,
       "sections": [
         {
           "level": 1,
@@ -5825,346 +5825,376 @@
           "line": 13
         },
         {
+          "level": 4,
+          "id": "what-changes-at-a-third-prime",
+          "title": "What changes at a third prime?",
+          "line": 30
+        },
+        {
+          "level": 4,
+          "id": "what-is-known-about-the-values",
+          "title": "What is known about the values?",
+          "line": 49
+        },
+        {
           "level": 1,
           "id": "long269:sec:distinct-235",
           "title": "Recovering the prime-power jumps",
-          "line": 71
+          "line": 87
         },
         {
           "level": 1,
           "id": "long269:sec:lcm",
           "title": "Intervals of constancy of the running LCM",
-          "line": 187
+          "line": 203
         },
         {
           "level": 1,
           "id": "long269:sec:two-prime",
           "title": "The two-prime Hecke\u2013Mahler reduction",
-          "line": 296
+          "line": 312
         },
         {
           "level": 1,
           "id": "long269:sec:distinct",
           "title": "The sums over distinct running LCMs",
-          "line": 380
+          "line": 403
         },
         {
           "level": 2,
           "id": "long269:sec:distinct-all",
           "title": "Proof for an arbitrary finite prime set",
-          "line": 404
+          "line": 427
         },
         {
           "level": 4,
           "id": "long269:sec:words",
           "title": "Words and tails.",
-          "line": 422
+          "line": 445
         },
         {
           "level": 4,
           "id": "long269:sec:flow",
           "title": "The logarithmic flow.",
-          "line": 501
+          "line": 524
         },
         {
           "level": 4,
           "id": "long269:sec:tail-comparison",
           "title": "Comparison of two tails.",
-          "line": 536
+          "line": 559
         },
         {
           "level": 4,
           "id": "reversals-near-the-origin.",
           "title": "Reversals near the origin.",
-          "line": 576
+          "line": 599
         },
         {
           "level": 4,
           "id": "exact-illustrations.",
           "title": "Exact illustrations.",
-          "line": 586
+          "line": 609
         },
         {
           "level": 2,
           "id": "long269:sec:distinct-blocks",
           "title": "Blocks and affine maps",
-          "line": 592
+          "line": 615
         },
         {
           "level": 2,
           "id": "long269:sec:distinct-criterion",
           "title": "A decoding criterion for every finite set of primes",
-          "line": 637
+          "line": 660
         },
         {
           "level": 2,
           "id": "long269:sec:distinct-certificates",
           "title": "Certificates for three and four primes",
-          "line": 675
+          "line": 698
         },
         {
           "level": 2,
           "id": "long269:sec:distinct-stop",
           "title": "Repeated tails and prime-power subseries",
-          "line": 725
+          "line": 748
         },
         {
           "level": 4,
           "id": "prime-power-subseries.",
           "title": "Prime-power subseries.",
-          "line": 738
+          "line": 761
         },
         {
           "level": 1,
           "id": "long269:sec:clock-transfer",
           "title": "Words obtained from a linear flow",
-          "line": 828
+          "line": 842
         },
         {
           "level": 1,
           "id": "long269:sec:rank",
           "title": "Separation of the three-prime kernel",
-          "line": 937
+          "line": 951
+        },
+        {
+          "level": 4,
+          "id": "from-a-product-to-a-sum-of-products.",
+          "title": "From a product to a sum of products.",
+          "line": 1026
         },
         {
           "level": 4,
           "id": "scope-of-the-rank-theorem.",
           "title": "Scope of the rank theorem.",
-          "line": 1100
+          "line": 1172
         },
         {
           "level": 2,
           "id": "long269:sec:selected-kernel-height",
           "title": "Smith factors of the selected staircase",
-          "line": 1106
+          "line": 1178
         },
         {
           "level": 2,
           "id": "long269:sec:approximation",
           "title": "Uniform approximation of the rescaled kernel",
-          "line": 1144
+          "line": 1216
+        },
+        {
+          "level": 2,
+          "id": "adding-primes-and-summing-over-one-exponent",
+          "title": "Adding primes and summing over one exponent",
+          "line": 1285
         },
         {
           "level": 1,
           "id": "long269:sec:blocks",
           "title": "The recurrence for tails between powers of two",
-          "line": 1213
+          "line": 1337
         },
         {
           "level": 1,
           "id": "long269:sec:actual-orbit",
           "title": "Bounding the tails and clearing a rational denominator",
-          "line": 1389
+          "line": 1513
         },
         {
           "level": 2,
           "id": "long269:sec:smaller-bound",
           "title": "A bound using the order of the jumps",
-          "line": 1562
+          "line": 1686
         },
         {
           "level": 4,
           "id": "relation-to-cantor-series-criteria.",
           "title": "Relation to Cantor-series criteria.",
-          "line": 1599
+          "line": 1723
         },
         {
           "level": 1,
           "id": "long269:sec:escape",
           "title": "A residue criterion and the bounds it allows",
-          "line": 1648
+          "line": 1772
         },
         {
           "level": 4,
           "id": "the-exact-growth-restriction-on-a-dominating-bound.",
           "title": "The exact growth restriction on a dominating bound.",
-          "line": 1790
+          "line": 1914
         },
         {
           "level": 2,
           "id": "how-fast-the-product-of-the-bases-grows",
           "title": "How fast the product of the bases grows",
-          "line": 1834
+          "line": 1958
         },
         {
           "level": 1,
           "id": "long269:sec:evidence",
           "title": "Finite computations and their limits",
-          "line": 1880
+          "line": 2004
         },
         {
           "level": 2,
           "id": "checking-individual-segments",
           "title": "Checking individual segments",
-          "line": 1886
+          "line": 2010
         },
         {
           "level": 2,
           "id": "finite-denominator-bounds",
           "title": "Finite denominator bounds",
-          "line": 1903
+          "line": 2027
         },
         {
           "level": 4,
           "id": "a-denominator-bound-from-twelve-blocks.",
           "title": "A denominator bound from twelve blocks.",
-          "line": 1907
+          "line": 2031
         },
         {
           "level": 4,
           "id": "long269:res:lead-block-exclusion",
           "title": "A denominator bound from 128 consecutive blocks.",
-          "line": 1932
+          "line": 2056
         },
         {
           "level": 4,
           "id": "long269:res:cf-exclusion",
           "title": "Continued-fraction exclusion.",
-          "line": 1949
+          "line": 2073
         },
         {
           "level": 1,
           "id": "long269:sec:open",
-          "title": "The remaining arithmetic questions",
-          "line": 1957
+          "title": "What the residue criterion tells us",
+          "line": 2081
         },
         {
           "level": 2,
           "id": "long269:sec:weighted-shifts",
           "title": "An exact weighted-shift identity for the repeated series",
-          "line": 1967
+          "line": 2091
         },
         {
           "level": 2,
           "id": "long269:sec:boundary-difference",
           "title": "Boundary terms in weighted finite differences",
-          "line": 2022
+          "line": 2146
         },
         {
           "level": 4,
           "id": "what-the-heckemahler-comparison-does-and-does-not-supply.",
           "title": "What the Hecke\u2013Mahler comparison does and does not supply.",
-          "line": 2097
+          "line": 2221
         },
         {
           "level": 4,
           "id": "why-a-finite-alphabet-of-bases-is-not-enough.",
           "title": "Why a finite alphabet of bases is not enough.",
-          "line": 2112
+          "line": 2236
         },
         {
           "level": 2,
           "id": "long269:sec:function-representation",
           "title": "Function-theoretic representations",
-          "line": 2219
+          "line": 2343
         },
         {
           "level": 4,
           "id": "the-cited-value-theorems-and-their-hypotheses.",
           "title": "The cited value theorems and their hypotheses.",
-          "line": 2242
+          "line": 2366
         },
         {
           "level": 2,
           "id": "long269:sec:carry-hypotheses",
           "title": "Hypotheses for auxiliary integer recurrences",
-          "line": 2254
+          "line": 2378
         },
         {
           "level": 2,
           "id": "long269:sec:remaining-question",
-          "title": "The unresolved repeated-sum question",
-          "line": 2291
+          "title": "Consequences for the repeated sum",
+          "line": 2415
         },
         {
           "level": 2,
           "id": "long269:sec:proof-sources",
           "title": "Verification and reproducibility",
-          "line": 2301
+          "line": 2423
         },
         {
           "level": 4,
           "id": "proof-sources.",
           "title": "Proof sources.",
-          "line": 2307
+          "line": 2429
         },
         {
           "level": 4,
           "id": "artefact-and-data-availability.",
           "title": "Artefact and data availability.",
-          "line": 2321
+          "line": 2441
         },
         {
           "level": 4,
           "id": "funding-and-competing-interests.",
           "title": "Funding and competing interests.",
-          "line": 2327
+          "line": 2447
         },
         {
           "level": 4,
           "id": "authorship-and-review.",
           "title": "Authorship and review.",
-          "line": 2333
+          "line": 2453
         },
         {
           "level": 4,
           "id": "acknowledgements.",
           "title": "Acknowledgements.",
-          "line": 2339
+          "line": 2459
         },
         {
           "level": 1,
           "id": "long269:long:extended",
           "title": "Further examples, conditional lemmas and source references",
-          "line": 2345
+          "line": 2465
         },
         {
           "level": 2,
           "id": "long269:long:history",
           "title": "The historical and catalogue record",
-          "line": 2351
+          "line": 2471
+        },
+        {
+          "level": 4,
+          "id": "the-empty-prefix.",
+          "title": "The empty prefix.",
+          "line": 2483
         },
         {
           "level": 2,
           "id": "long269:long:general-carries",
           "title": "Integer recurrences in their general form",
-          "line": 2365
+          "line": 2493
         },
         {
           "level": 2,
           "id": "long269:long:finite-geometry",
           "title": "Worked finite examples",
-          "line": 2447
+          "line": 2575
         },
         {
           "level": 2,
           "id": "long269:long:experiments",
           "title": "The finite-scan histogram",
-          "line": 2471
+          "line": 2599
         },
         {
           "level": 2,
           "id": "long269:long:sources",
           "title": "Source inventory",
-          "line": 2501
+          "line": 2629
         },
         {
           "level": 1,
           "id": "sec:erdos-269-complete-family-map",
           "title": "Dependencies and remaining questions",
-          "line": 2645
+          "line": 2767
         },
         {
           "level": 2,
           "id": "long269:sec:coverage",
           "title": "The formal two-prime reduction",
-          "line": 2671
+          "line": 2794
         }
       ],
-      "citations_rendered": 59,
+      "citations_rendered": 69,
       "local_pdf": "paper/269/erdos269-running-lcm-reasoning-surface.pdf",
-      "pdf_sha256": "sha256:39a6cee1ba4d19ffc8f35e8725f41006ced21d23c80e982d73dd53ba45a40431",
-      "pdf_byte_count": 430215,
+      "pdf_sha256": "sha256:96a419c3f3e0573c5a8eaa2f95eaf0ecb0993e008e3ee1145bb04ebdf3aa4b6b",
+      "pdf_byte_count": 441704,
       "first_pass": {
         "stated_by_the_paper": false,
         "provenance": "editorial selection for this guide",
@@ -6177,17 +6207,17 @@
           {
             "id": "long269:sec:rank",
             "title": "Separation of the three-prime kernel",
-            "line": 937
+            "line": 951
           },
           {
             "id": "long269:sec:open",
-            "title": "The remaining arithmetic questions",
-            "line": 1957
+            "title": "What the residue criterion tells us",
+            "line": 2081
           },
           {
             "id": "sec:erdos-269-complete-family-map",
             "title": "Dependencies and remaining questions",
-            "line": 2645
+            "line": 2767
           }
         ],
         "unresolved_count": 0
@@ -6197,12 +6227,12 @@
       "paper_id": "erdos-269-three-prime-running-lcm",
       "title": "Distinct running least common multiples",
       "title_source": "manuscript",
-      "question_this_paper_answers": "Why are distinct-height running-LCM sums irrational for finite prime sets of size at least two, and what remains open for the repeated-value Erd\u0151s #269 sum?",
+      "question_this_paper_answers": "Why is the sum over distinct running LCMs of the 5-smooth integers irrational?",
       "subject": "Erd\u0151s #269",
       "subject_kind": "problem",
       "form": "Problem note",
-      "owns": "the problem-specific exposition for Erd\u0151s #269: the ordinary distinct-height irrationality theorem for finite prime sets of size at least two, its Lean-checked {2,3,5} instance, single-prime subsums, three-prime kernel rank and non-separability, and the repeated-value tail criterion with its remaining cofinal escape condition",
-      "not_authority_for": "the validity of claims tagged Lean, which belongs to the cited kernel-checked source, or a solution to Erd\u0151s #269, which remains open",
+      "owns": "the exposition for Erd\u0151s #269 covering the five-map proof for distinct running LCMs over {2,3,5} and the residue criterion for the sum with multiplicities",
+      "not_authority_for": "the validity of the linked Lean proofs or the verification of JenW1N\u2019s separate proof of Erd\u0151s #269",
       "publication_state": "active",
       "publication_class": "problem_paper",
       "publication_class_basis": "owns names 'exposition for erd\u0151s'",
@@ -6256,7 +6286,7 @@
       "copyright": "2026 Will Cook",
       "local_full_text": "docs/papers/full-text/erdos-269-three-prime-running-lcm.md",
       "local_source": "paper/269/erdos-269-three-prime-running-lcm.tex",
-      "source_sha256": "sha256:ac61a4c170358ab7006ac37c42a8201bd1c4dc8502d010204fcff66995fc1e2f",
+      "source_sha256": "sha256:83d787f8ccf0423cc54302a714d390b6de74c9053e29420d9fa596a4d69020ad",
       "canonical_source_commit": null,
       "canonical_source_pin_status": "local_unpublished",
       "canonical_source_url": null,
@@ -6360,10 +6390,10 @@
           "line": 727
         }
       ],
-      "citations_rendered": 23,
+      "citations_rendered": 25,
       "local_pdf": "paper/269/erdos-269-three-prime-running-lcm.pdf",
-      "pdf_sha256": "sha256:4b8ac179046df934ccc7aee723be8994507e1978505b4475ab81329a50ae4dab",
-      "pdf_byte_count": 135503,
+      "pdf_sha256": "sha256:dcce2a1df28a517eaeeaddb9205f97af42e4918cd4fda4cb09b310a7e0c3d16b",
+      "pdf_byte_count": 136325,
       "first_pass": {
         "stated_by_the_paper": false,
         "provenance": "editorial selection for this guide",

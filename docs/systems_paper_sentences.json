@@ -65,9 +65,9 @@
       "id": "corpus",
       "path": "docs/papers/corpus.json",
       "start_line": 1,
-      "end_line": 9540,
-      "sha256": "2147734a5b917e431a35a2a96792bfad29ca8136e23ec80954186d9a851aa3de",
-      "excerpt_sha256": "2147734a5b917e431a35a2a96792bfad29ca8136e23ec80954186d9a851aa3de",
+      "end_line": 9570,
+      "sha256": "d012567f53ac4f1fd02ac62078df4ad3c0266bd3db278cfae18114a1bea22351",
+      "excerpt_sha256": "d012567f53ac4f1fd02ac62078df4ad3c0266bd3db278cfae18114a1bea22351",
       "kind": "source",
       "custody_note": "Reviewed acknowledgement withdrawal on 10 October 2026: corpus source/PDF digests and generated section coordinates refreshed after withdrawing pending-consent personal acknowledgements. The inventory, paper roles, citation identities, mathematical claims and authority ceilings are unchanged. Reviewed GitHub paper-navigation repair on 10 October 2026: only generated section and first-pass line coordinates changed. The full paper inventory, manuscript/PDF hashes, published source pins, citation identities, paper roles, authority ceilings and both cited identification warrants are unchanged; no Lean or Comparator execution is claimed. Reviewed inline-label, table and source-preserving display-layout conversion on 10 October 2026: corpus changes are 206 section/first-pass line coordinates only. Inventory, source/PDF hashes, published pins, citation identities, roles, authority ceilings and both identification warrants remain unchanged; two source-backed #249 inequalities are restored in the Markdown, with no manuscript, proof or evidence promotion. Reviewed expository-paper registration on 11 October 2026: one row is added for erdos257-expository-sums-never-fractions (form 'Expository paper', class expository_paper), with its paper id, count and class added to the corpus header and taxonomy summary. The only other row that changed is the systems paper's own, whose source digest, PDF digest and PDF byte count moved because its generated registered-paper count went from 24 to 25. Every other row, citation identity, role, authority ceiling and both identification warrants are unchanged; no Lean or Comparator execution is claimed. Reviewed expository-paper revision on 17 October 2026: only the erdos257-expository-sums-never-fractions row changed, carrying the reviewed 12 October manuscript (title 'Why certain sums of 1/(2^n-1) are irrational', its citation text, source and PDF digests, PDF byte count, sections, first-pass and citation coordinates). The inventory, the registered-paper count of 25, every other row, citation identity, role, authority ceiling and both identification warrants are unchanged; no Lean or Comparator execution is claimed. Regenerated 3 November 2026 by the corpus and attribution builders after the #257 register line edit; whole-file binding refreshed."
     },
@@ -95,8 +95,8 @@
       "path": "docs/paper_lean_coverage.json",
       "start_line": 1,
       "end_line": 29162,
-      "sha256": "4a8bd134b024e5d82b013056649267151fb5b7e526268669a079a117a6287aaa",
-      "excerpt_sha256": "4a8bd134b024e5d82b013056649267151fb5b7e526268669a079a117a6287aaa",
+      "sha256": "22a31fc08136d42bf418793462e71cf07b0b1d9f627dd8a9c476141b240bf215",
+      "excerpt_sha256": "22a31fc08136d42bf418793462e71cf07b0b1d9f627dd8a9c476141b240bf215",
       "kind": "source",
       "custody_note": "Reviewed 10 October 2026 after acknowledgement withdrawal: exactly ten source coordinates and the coverage content digest changed; statement hashes, supports, all evidence statuses and counts are unchanged."
     },
@@ -106,8 +106,8 @@
       "start_line": 1,
       "end_line": 29162,
       "kind": "supplied_snapshot",
-      "sha256": "4a8bd134b024e5d82b013056649267151fb5b7e526268669a079a117a6287aaa",
-      "excerpt_sha256": "4a8bd134b024e5d82b013056649267151fb5b7e526268669a079a117a6287aaa",
+      "sha256": "22a31fc08136d42bf418793462e71cf07b0b1d9f627dd8a9c476141b240bf215",
+      "excerpt_sha256": "22a31fc08136d42bf418793462e71cf07b0b1d9f627dd8a9c476141b240bf215",
       "custody_note": "Reviewed 10 October 2026 after acknowledgement withdrawal: exactly ten source coordinates and the coverage content digest changed; statement hashes, supports, all evidence statuses and counts are unchanged."
     },
     {
@@ -116,8 +116,8 @@
       "start_line": 1,
       "end_line": 29162,
       "kind": "supplied_snapshot",
-      "sha256": "4a8bd134b024e5d82b013056649267151fb5b7e526268669a079a117a6287aaa",
-      "excerpt_sha256": "4a8bd134b024e5d82b013056649267151fb5b7e526268669a079a117a6287aaa",
+      "sha256": "22a31fc08136d42bf418793462e71cf07b0b1d9f627dd8a9c476141b240bf215",
+      "excerpt_sha256": "22a31fc08136d42bf418793462e71cf07b0b1d9f627dd8a9c476141b240bf215",
       "custody_note": "Reviewed 10 October 2026 after acknowledgement withdrawal: exactly ten source coordinates and the coverage content digest changed; statement hashes, supports, all evidence statuses and counts are unchanged."
     },
     {
@@ -126,8 +126,8 @@
       "start_line": 1,
       "end_line": 29162,
       "kind": "supplied_snapshot",
-      "sha256": "4a8bd134b024e5d82b013056649267151fb5b7e526268669a079a117a6287aaa",
-      "excerpt_sha256": "4a8bd134b024e5d82b013056649267151fb5b7e526268669a079a117a6287aaa",
+      "sha256": "22a31fc08136d42bf418793462e71cf07b0b1d9f627dd8a9c476141b240bf215",
+      "excerpt_sha256": "22a31fc08136d42bf418793462e71cf07b0b1d9f627dd8a9c476141b240bf215",
       "custody_note": "Reviewed 10 October 2026 after acknowledgement withdrawal: exactly ten source coordinates and the coverage content digest changed; statement hashes, supports, all evidence statuses and counts are unchanged."
     },
     {
@@ -143,10 +143,10 @@
       "id": "credit-registry",
       "path": "docs/research-commons/source-attributions.json",
       "start_line": 1,
-      "end_line": 36487,
+      "end_line": 36557,
       "kind": "supplied_snapshot",
-      "sha256": "52da3844bdb9dc1bd351588f51cdf869d5523b0530c19a2716fe192ea241a568",
-      "excerpt_sha256": "52da3844bdb9dc1bd351588f51cdf869d5523b0530c19a2716fe192ea241a568",
+      "sha256": "2ed819be94dd104ebe181c737a3416cafd40dc2c0ce3e298af6ed3b082112778",
+      "excerpt_sha256": "2ed819be94dd104ebe181c737a3416cafd40dc2c0ce3e298af6ed3b082112778",
       "custody_note": "Reviewed 10 October 2026: every attribution content field and cited excerpt digest is unchanged; only line_start/line_end coordinates moved after acknowledgement withdrawal and the consent-rule insertion. Regenerated 3 November 2026 by the corpus and attribution builders after the #257 register line edit; whole-file binding refreshed."
     },
     {
@@ -479,8 +479,8 @@
       "start_line": 1,
       "end_line": 147,
       "kind": "source",
-      "sha256": "fed7428c2048d573586a786340882c416ed8cc932be433da756a69cbc9b93eee",
-      "excerpt_sha256": "fed7428c2048d573586a786340882c416ed8cc932be433da756a69cbc9b93eee",
+      "sha256": "0ec56381eb34ba611394f5ebe55e0f5047893e4da55e9900cee398c8bd0b9254",
+      "excerpt_sha256": "0ec56381eb34ba611394f5ebe55e0f5047893e4da55e9900cee398c8bd0b9254",
       "custody_note": "Reviewed 12 October 2026 after adding the introductory #257 paper and current video links. The four reader-guide warrants still hold: paper-first reading, selected-result conditions, examples and hypothesis changes at reader-selected depth, and one-problem/cross-paper routes. Removed only repeated encouragement following the synthesis link to preserve the reader budget. No systems-paper sentence, mathematical claim, or execution evidence changed. On 21 October 2026, Codex rechecked this binding after replacing only the #257 video URL with the current public edition. The reader-guide warrants and all other source text are unchanged. Later on 21 October 2026, Codex refreshed this binding for the webcam-corrected video edition; only the #257 YouTube URL changed. The four reader-guide warrants and all prose remain unchanged. On 22 October 2026, Codex rebound the unchanged reader-guide warrants to the face-safe corrected #257 upload; only its video URL changed."
     },
     {
@@ -529,8 +529,8 @@
       "start_line": 1,
       "end_line": 327,
       "kind": "source",
-      "sha256": "0d538f9b7faca90b61eefeea93937edc49afb427165ef82f0fff549a82410466",
-      "excerpt_sha256": "0d538f9b7faca90b61eefeea93937edc49afb427165ef82f0fff549a82410466"
+      "sha256": "9575c99be768f2771433935a6fcf1dddc1e5988141533950afa86e39b2084ed2",
+      "excerpt_sha256": "9575c99be768f2771433935a6fcf1dddc1e5988141533950afa86e39b2084ed2"
     },
     {
       "id": "return-protocol",
@@ -564,9 +564,9 @@
       "kind": "source",
       "path": "docs/ARCHITECTURE.md",
       "start_line": 1,
-      "end_line": 314,
-      "sha256": "e79a63ea29765fcba7455a5486d444436eced30378e797132a31e949a1d14f81",
-      "excerpt_sha256": "e79a63ea29765fcba7455a5486d444436eced30378e797132a31e949a1d14f81",
+      "end_line": 313,
+      "sha256": "16cc6f22b6faa2843bcadaa0e30b2255f0109919fdc56ce92e83d05a8c947ea0",
+      "excerpt_sha256": "16cc6f22b6faa2843bcadaa0e30b2255f0109919fdc56ce92e83d05a8c947ea0",
       "custody": "Current public architecture guide inspected after reader-entry reorganization and addition of the Formal Conjectures source owner on 8 October 2026. Routing, authority, evidence responsibilities and validation boundaries retained; this binding covers the full guide. No new mathematical or performance claim."
     },
     {
@@ -866,7 +866,7 @@
       "path": "docs/research-commons/source-attributions.json",
       "start_line": 16125,
       "end_line": 16173,
-      "sha256": "52da3844bdb9dc1bd351588f51cdf869d5523b0530c19a2716fe192ea241a568",
+      "sha256": "2ed819be94dd104ebe181c737a3416cafd40dc2c0ce3e298af6ed3b082112778",
       "excerpt_sha256": "8e826af82fe4e34d97e2987871af9dbcdac012c299aeca4bd95c0c6e87bf7d2c",
       "custody": "Public attribution inventory, marked bibliography_only. Used for feature attribution, not for its conflicting first-publication chronology. Direct claims are checked against the enclosed original v2 in this pass.",
       "custody_note": "Reviewed 10 October 2026: the cited excerpt is byte-identical to the starting public main; surrounding attribution coordinates changed."
@@ -902,11 +902,12 @@
     {
       "id": "r14p3-269-introduction",
       "path": "paper/269/erdos-269-three-prime-running-lcm.tex",
-      "start_line": 49,
-      "end_line": 140,
+      "start_line": 58,
+      "end_line": 75,
       "kind": "source",
-      "sha256": "ac61a4c170358ab7006ac37c42a8201bd1c4dc8502d010204fcff66995fc1e2f",
-      "excerpt_sha256": "4ac290a9d05846bfc3c473a2c22784b90369a58af0a2d76aa83f6c69a9fee9a6"
+      "sha256": "83d787f8ccf0423cc54302a714d390b6de74c9053e29420d9fa596a4d69020ad",
+      "excerpt_sha256": "a44b19386e5289381b19c93335c4fad383acac073e2da636e1c09d835707809a",
+      "custody_note": "13 December 2026. The revised introduction retains the repeated 60 and defines both sums in this passage."
     },
     {
       "id": "r14p3-249-introduction",
@@ -950,8 +951,9 @@
       "start_line": 1,
       "end_line": 42,
       "kind": "source",
-      "sha256": "4b2947142ea31b0a1aeb69a516296320d7d579cfd6ac739da4adc9a319bc934f",
-      "excerpt_sha256": "8ae455f30db225c2403202b65aa4c23e947cb95b29ab8a7785bcefdab2bdc670"
+      "sha256": "8afdaac0a93ba96362b130f4d4d5145fbab04b4c81393de657651e5dca1b787e",
+      "excerpt_sha256": "ed5a125ad8e1e6847d9208fd817c6d0fdd359d00a4da34140da035ca831b6255",
+      "custody_note": "13 December 2026. The opening still credits ani for the construction and records the historical review boundary. The seven remaining targets refer to local Lean coverage. JenW1N’s independent proof settles the mathematical question for #269."
     }
   ],
   "sentences": [
